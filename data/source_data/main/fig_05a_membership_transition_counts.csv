@@ -1,0 +1,15 @@
+scenario_id,ladcd,ladnm,reference_hidden,state_hidden,retained,entering,exiting,entering_from_below_both,exiting_to_high_visible,jaccard_vs_reference
+gas_3x,E06000023,"Bristol, City of",38,38,34,4,4,4,0,0.80952380952381
+gas_3x,E08000003,Manchester,33,32,32,0,1,0,0,0.96969696969697
+gas_3x,E08000012,Liverpool,24,23,21,2,3,2,0,0.807692307692308
+gas_3x,E08000025,Birmingham,39,39,38,1,1,1,0,0.95
+gas_3x,E08000029,Solihull,26,27,25,2,1,2,0,0.892857142857143
+gas_3x,E09000033,Westminster,22,22,21,1,1,1,0,0.91304347826087
+gas_3x,ALL,Six areas,182,181,171,10,11,10,0,0.890625
+electricity_3x,E06000023,"Bristol, City of",38,38,27,11,11,11,0,0.551020408163265
+electricity_3x,E08000003,Manchester,33,42,27,15,6,15,0,0.5625
+electricity_3x,E08000012,Liverpool,24,31,17,14,7,14,0,0.447368421052632
+electricity_3x,E08000025,Birmingham,39,59,29,30,10,30,0,0.420289855072464
+electricity_3x,E08000029,Solihull,26,25,18,7,8,7,0,0.545454545454545
+electricity_3x,E09000033,Westminster,22,22,16,6,6,6,0,0.571428571428571
+electricity_3x,ALL,Six areas,182,217,134,83,48,83,0,0.505660377358491

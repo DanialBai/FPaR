@@ -1,0 +1,1660 @@
+{
+  "data/source_data/main/fig_03a_f_parametric_surface.csv": {
+    "repository": "writing",
+    "path": "paper1/figures/source_data/fig_03a_f_parametric_surface.csv",
+    "sha256": "d19b1afdffa4d87fd296d29d5a376ee49141bbcd1fc4b9e16ffb465afb8f55da"
+  },
+  "data/source_data/main/fig_03a_f_historical_coordinates.csv": {
+    "repository": "writing",
+    "path": "paper1/figures/source_data/fig_03a_f_historical_coordinates.csv",
+    "sha256": "50d700fa91cfed0690010da02ebbda95bb202675075372cff3c5bca04d296633"
+  },
+  "data/source_data/main/fig_02a_full_tariff_scenarios.csv": {
+    "repository": "writing",
+    "path": "paper1/figures/source_data/fig_02a_full_tariff_scenarios.csv",
+    "sha256": "d36cc657bae19fae2b26c2f7d2ed03f3369415881dcc1d260f6a077c07194687"
+  },
+  "data/source_data/main/fig_02b_first_crossing_ladder.csv": {
+    "repository": "writing",
+    "path": "paper1/figures/source_data/fig_02b_first_crossing_ladder.csv",
+    "sha256": "6a4c3c259b1d5fd29d0952b44a8627851991e9da5d50545b21e6d1386e06e0dc"
+  },
+  "data/source_data/main/fig_02c_quintile_scenario_response.csv": {
+    "repository": "writing",
+    "path": "paper1/figures/source_data/fig_02c_quintile_scenario_response.csv",
+    "sha256": "f4ce1a3085a36d1e6455da79aa9f8f6dff9ed76fcd6ec5bde3e2c3f097330260"
+  },
+  "data/source_data/main/fig_02c_quintile_definitions.csv": {
+    "repository": "writing",
+    "path": "paper1/figures/source_data/fig_02c_quintile_definitions.csv",
+    "sha256": "6cb8c57af436662e830123399930e6db122e59e524c8e5c86cd2f1c145b49608"
+  },
+  "data/source_data/main/fig_02d_s0_s3_transition.csv": {
+    "repository": "writing",
+    "path": "paper1/figures/source_data/fig_02d_s0_s3_transition.csv",
+    "sha256": "69faa56eb8d016c1c3e6bb1b09c0a343d7cdb981d47cfd9d46c926aac9d25b6b"
+  },
+  "data/source_data/main/fig_03_hidden_exposure_divergence.csv": {
+    "repository": "writing",
+    "path": "paper1/figures/source_data/fig_03_hidden_exposure_divergence.csv",
+    "sha256": "2e24ad070c275edbe32f5a8c853559e8558d9fd9c127a8e2fc7587f0c4860756"
+  },
+  "data/source_data/main/fig_04a_spatial_misalignment.csv": {
+    "repository": "writing",
+    "path": "paper1/figures/source_data/fig_04a_spatial_misalignment.csv",
+    "sha256": "e48565f469f1785740398cf6899329ea2864a12b716cd42479a0a6503edc67b2"
+  },
+  "data/source_data/main/fig_04b_spatial_autocorrelation.csv": {
+    "repository": "writing",
+    "path": "paper1/figures/source_data/fig_04b_spatial_autocorrelation.csv",
+    "sha256": "38eb6d163593a2ec734cb5c5300e289b75b8bd5fbe7b2f7f5992a52df2036027"
+  },
+  "data/source_data/main/fig_04c_study_area_locator.csv": {
+    "repository": "writing",
+    "path": "paper1/figures/source_data/fig_04c_study_area_locator.csv",
+    "sha256": "224f991a6ffbb1b65fba3a051ded8c61f500b74ba4514c9e813db03da059842d"
+  },
+  "data/source_data/main/fig_05a_membership_transition_counts.csv": {
+    "repository": "writing",
+    "path": "paper1/figures/source_data/fig_05a_membership_transition_counts.csv",
+    "sha256": "8adf591df91b5bf3eadfa2b10ae94a791b849fec96fbcf9dc69201216501a9f1"
+  },
+  "data/source_data/main/fig_05bc_reclassification_geometry.csv": {
+    "repository": "writing",
+    "path": "paper1/figures/source_data/fig_05bc_reclassification_geometry.csv",
+    "sha256": "2082902bc657c470deaceb586344cfaac38e19c6a1b3ad1d683bdcdae1c4c830"
+  },
+  "data/source_data/main/fig_05d_transition_group_profiles.csv": {
+    "repository": "writing",
+    "path": "paper1/figures/source_data/fig_05d_transition_group_profiles.csv",
+    "sha256": "a8870d4d23246007f33856ac48c5e5fc043611e2ff3d0c888479a9ffce46e940"
+  },
+  "data/source_data/main/fig_05a_block_contributions.csv": {
+    "repository": "writing",
+    "path": "paper1/figures/source_data/fig_05a_block_contributions.csv",
+    "sha256": "866d4c0f93c84397486b043c3506448505b3b8f1a58be2fa6e95cd8403d7da99"
+  },
+  "data/source_data/main/fig_05b_city_housing_income.csv": {
+    "repository": "writing",
+    "path": "paper1/figures/source_data/fig_05b_city_housing_income.csv",
+    "sha256": "95103a09f2bc58feb25d63f9e0c81d41bd2f79d4b16e41741f410bc966a4f004"
+  },
+  "data/source_data/main/fig_05c_common_price_costs.csv": {
+    "repository": "writing",
+    "path": "paper1/figures/source_data/fig_05c_common_price_costs.csv",
+    "sha256": "2e152e8026335d559436d7ff903f10b4777089c85ec9c2f6e75a71e5dbfe63b1"
+  },
+  "data/source_data/main/table_01_area_context_response.csv": {
+    "repository": "writing",
+    "path": "paper1/figures/source_data/table_01_area_context_response.csv",
+    "sha256": "15f3fb2e13d35b815fe211defe790907ed91ddfcc09ea20b8ea6f1e086c8470d"
+  },
+  "data/source_data/main/fig_s04a_lsoa_fpar_distribution.csv": {
+    "repository": "writing",
+    "path": "paper1/figures/source_data/fig_s04a_lsoa_fpar_distribution.csv",
+    "sha256": "4c1a983f44bac189bfb9d4ac4c6a56e78b16aceaecbd430c573372d474f9b23d"
+  },
+  "data/source_data/main/fig_s04b_burden_components.csv": {
+    "repository": "writing",
+    "path": "paper1/figures/source_data/fig_s04b_burden_components.csv",
+    "sha256": "d1c3d58640598490c797ec0036ef53715310c40bd6c38adbb05085f371fe22a0"
+  },
+  "data/source_data/main/fig_s04c_eg_gas_house_archetypes.csv": {
+    "repository": "writing",
+    "path": "paper1/figures/source_data/fig_s04c_eg_gas_house_archetypes.csv",
+    "sha256": "b85895287d3147ebe892a562613e2e99727a5bf69159dbb3a4f64b424e2c6b6e"
+  },
+  "data/source_data/supplementary/canonical_archetype_risk_summary.csv": {
+    "repository": "writing",
+    "path": "paper1/supplementary/source_data/canonical_archetype_risk_summary.csv",
+    "sha256": "60391c51b23c11b9f547cedd43f3ff904d2818455fccbd5077da430f41fad110"
+  },
+  "data/source_data/supplementary/canonical_lsoa_diagnostics.csv": {
+    "repository": "writing",
+    "path": "paper1/supplementary/source_data/canonical_lsoa_diagnostics.csv",
+    "sha256": "ecd17e08fdf60b642df5dfd6b3d0f219f5e8a41520a50475ee461acd5cceeeff"
+  },
+  "data/source_data/supplementary/canonical_run_qa_ledger.csv": {
+    "repository": "writing",
+    "path": "paper1/supplementary/source_data/canonical_run_qa_ledger.csv",
+    "sha256": "7c663698f7627fdc2e04c6ede72295902c98d5798cf20aeaba16107c31bd23b3"
+  },
+  "data/source_data/supplementary/fig_s05a_official_fp_unit_grid.csv": {
+    "repository": "writing",
+    "path": "paper1/supplementary/source_data/fig_s05a_official_fp_unit_grid.csv",
+    "sha256": "e5bbe8e4d8ec9488ab48a3cbfda317641594044c4e5413d00a898c78ab9d986d"
+  },
+  "data/source_data/supplementary/fig_s05b_carrier_channel_grid.csv": {
+    "repository": "writing",
+    "path": "paper1/supplementary/source_data/fig_s05b_carrier_channel_grid.csv",
+    "sha256": "77dffbdefe5bf06d68ec1a11df0ff69e0856c3771e259b7f5e6c46eb3a583c44"
+  },
+  "data/source_data/supplementary/fig_s05c_standing_quintile_grid.csv": {
+    "repository": "writing",
+    "path": "paper1/supplementary/source_data/fig_s05c_standing_quintile_grid.csv",
+    "sha256": "00d99e4caf0f924cddcf2260f18f658ab9b5b647b720b0de58cead82a0de6229"
+  },
+  "data/source_data/supplementary/fig_s06a_dual_fuel_cap_context.csv": {
+    "repository": "writing",
+    "path": "paper1/supplementary/source_data/fig_s06a_dual_fuel_cap_context.csv",
+    "sha256": "567e815d550379b24b6eb1dd8b818153796ca6b73bc339d0830385e99df3dd7d"
+  },
+  "data/source_data/supplementary/fig_s06b_unit_rate_context.csv": {
+    "repository": "writing",
+    "path": "paper1/supplementary/source_data/fig_s06b_unit_rate_context.csv",
+    "sha256": "7811fe7fe16a5767467580eef0759f83f7f8e7af759e4c9504af1d8a0a77497e"
+  },
+  "data/source_data/supplementary/fig_s06c_standing_charge_context.csv": {
+    "repository": "writing",
+    "path": "paper1/supplementary/source_data/fig_s06c_standing_charge_context.csv",
+    "sha256": "d8af0725079acf3b36a924c477d69f7f698bbe85f3771c9d0ba421fc5d8163a8"
+  },
+  "data/source_data/supplementary/fig_s06d_heating_oil_branch.csv": {
+    "repository": "writing",
+    "path": "paper1/supplementary/source_data/fig_s06d_heating_oil_branch.csv",
+    "sha256": "b5e52f9a386022c89bd43de81cb890c0efff2f53a2851649d7969b5ab9aa663c"
+  },
+  "data/source_data/supplementary/fig_s07_hidden_visibility_entry_stage.csv": {
+    "repository": "writing",
+    "path": "paper1/supplementary/source_data/fig_s07_hidden_visibility_entry_stage.csv",
+    "sha256": "3703b082bbd3ea3c8a53415de139fad7deabdd0bba2f8c2b9f4240784ea042fd"
+  },
+  "data/source_data/supplementary/fig_s08a_fixed_charge_surface.csv": {
+    "repository": "writing",
+    "path": "paper1/supplementary/source_data/fig_s08a_fixed_charge_surface.csv",
+    "sha256": "458071e6676d2c476d8cb59a5f00cd10242109304e71a6e6ec3ed8243a8ba709"
+  },
+  "data/source_data/supplementary/fig_s08b_lsoa_critical_multipliers.csv": {
+    "repository": "writing",
+    "path": "paper1/supplementary/source_data/fig_s08b_lsoa_critical_multipliers.csv",
+    "sha256": "4c4d1d6ec39c858581c47551e3469ef6a71e7cdb053b2c7511f1aafec883be55"
+  },
+  "data/source_data/supplementary/fig_s08c_proportional_invariance.csv": {
+    "repository": "writing",
+    "path": "paper1/supplementary/source_data/fig_s08c_proportional_invariance.csv",
+    "sha256": "7ea2d53fd42a334ce1b7bb897fd479f254e08eb231a5b690ebdbccef4a8008bc"
+  },
+  "data/source_data/supplementary/fig_s08d_fpar_weight_sensitivity.csv": {
+    "repository": "writing",
+    "path": "paper1/supplementary/source_data/fig_s08d_fpar_weight_sensitivity.csv",
+    "sha256": "531194cc99dc3e691b1746c3a895a94a04f835f9b52af3b1abfe893a451cb74d"
+  },
+  "data/source_data/supplementary/fig_s09a_lsoa_residual_income_fuel_poverty.csv": {
+    "repository": "writing",
+    "path": "paper1/supplementary/source_data/fig_s09a_lsoa_residual_income_fuel_poverty.csv",
+    "sha256": "9567d66de196150d407fffa4361ef6e201a87427772f7b454ba4acd4439b349c"
+  },
+  "data/source_data/supplementary/fig_s09b_association_models.csv": {
+    "repository": "writing",
+    "path": "paper1/supplementary/source_data/fig_s09b_association_models.csv",
+    "sha256": "db7065f0f3e4e912c97f3d0eff2abc9947994d41b369af0fc0d54c3eeea76dab"
+  },
+  "data/source_data/supplementary/fig_s10a_continuous_misalignment.csv": {
+    "repository": "writing",
+    "path": "paper1/supplementary/source_data/fig_s10a_continuous_misalignment.csv",
+    "sha256": "3c1245ffbef22b08199365e57020d07496b38d5e80124e154a8053d3838df759"
+  },
+  "data/source_data/supplementary/fig_s10b_spatial_autocorrelation.csv": {
+    "repository": "writing",
+    "path": "paper1/supplementary/source_data/fig_s10b_spatial_autocorrelation.csv",
+    "sha256": "38eb6d163593a2ec734cb5c5300e289b75b8bd5fbe7b2f7f5992a52df2036027"
+  },
+  "data/source_data/supplementary/fig_s10c_study_area_locator.csv": {
+    "repository": "writing",
+    "path": "paper1/supplementary/source_data/fig_s10c_study_area_locator.csv",
+    "sha256": "224f991a6ffbb1b65fba3a051ded8c61f500b74ba4514c9e813db03da059842d"
+  },
+  "data/source_data/supplementary/figure5_city_group_contrasts.csv": {
+    "repository": "writing",
+    "path": "paper1/supplementary/source_data/figure5_city_group_contrasts.csv",
+    "sha256": "cb1282bb72479c5b0af66b110e7047269948068802914b1aa56934d66e5adb97"
+  },
+  "data/source_data/supplementary/figure5_city_group_profiles.csv": {
+    "repository": "writing",
+    "path": "paper1/supplementary/source_data/figure5_city_group_profiles.csv",
+    "sha256": "ac83adb838310c20963773e9bf881a434a862f247aece91924b7d59dfa7e617e"
+  },
+  "data/source_data/supplementary/figure5_city_profile_sensitivities.csv": {
+    "repository": "writing",
+    "path": "paper1/supplementary/source_data/figure5_city_profile_sensitivities.csv",
+    "sha256": "3b4229dcecb2df12053386b483bd2286858db107911f6f3a6a437d32d97e10b5"
+  },
+  "data/source_data/supplementary/figure5_high_exposure_overlap.csv": {
+    "repository": "writing",
+    "path": "paper1/supplementary/source_data/figure5_high_exposure_overlap.csv",
+    "sha256": "9ca37ac61268d4c889c721edc96758c50e2dd7236ad06b878be27b0fda52a29c"
+  },
+  "data/source_data/supplementary/figure5_lsoa_city_mechanisms.csv": {
+    "repository": "writing",
+    "path": "paper1/supplementary/source_data/figure5_lsoa_city_mechanisms.csv",
+    "sha256": "73a79599eab56f8a83a66d0251f965279febd9cdd2396ed92767ad7321d24817"
+  },
+  "data/source_data/supplementary/figure5_lsoa_price_accounting.csv": {
+    "repository": "writing",
+    "path": "paper1/supplementary/source_data/figure5_lsoa_price_accounting.csv",
+    "sha256": "642c1694ae8f4fec46aeccebd63d47c5023cba53b14a76c2878d117bd5f7d8d6"
+  },
+  "data/source_data/supplementary/figure5_risk_conditioned_hidden_visible.csv": {
+    "repository": "writing",
+    "path": "paper1/supplementary/source_data/figure5_risk_conditioned_hidden_visible.csv",
+    "sha256": "2c1da45cf35f6dc5b6be78b3983d5a9cbc0207a32bc831732703a874105874ea"
+  },
+  "data/source_data/supplementary/figure_s01_method_version_composition.csv": {
+    "repository": "writing",
+    "path": "paper1/supplementary/source_data/figure_s01_method_version_composition.csv",
+    "sha256": "5448c021b9a84e23f5f9a07480fb26a2e856ad00e4ec2a9028d5e44eda4573f6"
+  },
+  "data/source_data/supplementary/figure_s02_lad_scenario_response.csv": {
+    "repository": "writing",
+    "path": "paper1/supplementary/source_data/figure_s02_lad_scenario_response.csv",
+    "sha256": "ed91298d0d31c472f8df3bb9c516915f7983d543d45099af8771b0d091a35648"
+  },
+  "data/source_data/supplementary/figure_s03_classification_sensitivity.csv": {
+    "repository": "writing",
+    "path": "paper1/supplementary/source_data/figure_s03_classification_sensitivity.csv",
+    "sha256": "a6512a590b58cff52a70942d148ef57599978248f1299bef50caea34e7ed113c"
+  },
+  "data/source_data/supplementary/full_class_comparator_mechanism_profiles.csv": {
+    "repository": "writing",
+    "path": "paper1/supplementary/source_data/full_class_comparator_mechanism_profiles.csv",
+    "sha256": "dee8bdb588fc03752faa2a3ff62e8dae97c812e24d0e68131826e7ccc4861521"
+  },
+  "data/source_data/supplementary/hidden_membership_lsoa_reclassification_geometry.csv": {
+    "repository": "writing",
+    "path": "paper1/supplementary/source_data/hidden_membership_lsoa_reclassification_geometry.csv",
+    "sha256": "4c2f2f2f03a6b50043a0d0f79d27eb37b991fd63eff31561f655f40fa6018333"
+  },
+  "data/source_data/supplementary/hidden_membership_lsoa_transition_labels.csv": {
+    "repository": "writing",
+    "path": "paper1/supplementary/source_data/hidden_membership_lsoa_transition_labels.csv",
+    "sha256": "22e21749374e1702570005c96452abf382849c7fb630d3c108da93666b836113"
+  },
+  "data/source_data/supplementary/hidden_membership_membership_transition_counts.csv": {
+    "repository": "writing",
+    "path": "paper1/supplementary/source_data/hidden_membership_membership_transition_counts.csv",
+    "sha256": "80a06c1f46f96d5d757e33f2371de468533e482971ca92c2f837cadf3608df06"
+  },
+  "data/source_data/supplementary/hidden_membership_transition_group_contrasts.csv": {
+    "repository": "writing",
+    "path": "paper1/supplementary/source_data/hidden_membership_transition_group_contrasts.csv",
+    "sha256": "ad7698d6bc0e8223c5d23475aa5869480af349fd90627c840b36c1467691dfa8"
+  },
+  "data/source_data/supplementary/hidden_membership_transition_group_profiles.csv": {
+    "repository": "writing",
+    "path": "paper1/supplementary/source_data/hidden_membership_transition_group_profiles.csv",
+    "sha256": "68cc78fbb84fb3edf0bddfc836ce923f40e7ffe301b66cc78049ab8a08677311"
+  },
+  "data/source_data/supplementary/price_space_composition_robustness.csv": {
+    "repository": "writing",
+    "path": "paper1/supplementary/source_data/price_space_composition_robustness.csv",
+    "sha256": "b622593d5bee58b0e44c6162018c37e56786eede76fb4ab8cdc5aecf94a15c63"
+  },
+  "data/source_data/supplementary/price_space_current_relative_lsoa_headroom.csv": {
+    "repository": "writing",
+    "path": "paper1/supplementary/source_data/price_space_current_relative_lsoa_headroom.csv",
+    "sha256": "c98308838c568543896f1a7c21eda30f5272dabeee072e4434351613a7d30a99"
+  },
+  "data/source_data/supplementary/price_space_fixed_reference_group_response.csv": {
+    "repository": "writing",
+    "path": "paper1/supplementary/source_data/price_space_fixed_reference_group_response.csv",
+    "sha256": "ef846c77f17f3fdb9b6a64fa2cc461baf0591f0f80c7303dd34c0481270ed5fd"
+  },
+  "data/source_data/supplementary/price_space_S6c_correction_summary.csv": {
+    "repository": "writing",
+    "path": "paper1/supplementary/source_data/price_space_S6c_correction_summary.csv",
+    "sha256": "3c3b5115edbc59e5503b867480df6a048d885a960c1ae29d385da4a592e0bb58"
+  },
+  "data/source_data/supplementary/price_space_scenario_lsoa.csv": {
+    "repository": "writing",
+    "path": "paper1/supplementary/source_data/price_space_scenario_lsoa.csv",
+    "sha256": "6052dbedd4e2491d98947dd03b3c52a834ac2ef331871764dd1e399e258aed06"
+  },
+  "data/source_data/supplementary/price_space_scenario_risk_coverage.csv": {
+    "repository": "writing",
+    "path": "paper1/supplementary/source_data/price_space_scenario_risk_coverage.csv",
+    "sha256": "923ca0298c617e778970895f34befa2f0bdf829cd6344558c0829c27eab5ff5e"
+  },
+  "data/source_data/supplementary/price_space_scenario_summary.csv": {
+    "repository": "writing",
+    "path": "paper1/supplementary/source_data/price_space_scenario_summary.csv",
+    "sha256": "865f26850559e42641c43c1701e2544589e46011b710be25f4fcc402678e87c2"
+  },
+  "data/source_data/supplementary/table_classification_agreement_benchmark.csv": {
+    "repository": "writing",
+    "path": "paper1/supplementary/source_data/table_classification_agreement_benchmark.csv",
+    "sha256": "5e2f063300a0fc870b9339612000848c6425756b75a32ad49e2525216e9de76d"
+  },
+  "data/source_data/supplementary/table_dynamic_visibility_gap.csv": {
+    "repository": "writing",
+    "path": "paper1/supplementary/source_data/table_dynamic_visibility_gap.csv",
+    "sha256": "0a2324d87b6f2813fd65fbfd561d23656af4aa871b05f333bccdb6597d6504be"
+  },
+  "data/source_data/supplementary/table_four_block_cv_decomposition.csv": {
+    "repository": "writing",
+    "path": "paper1/supplementary/source_data/table_four_block_cv_decomposition.csv",
+    "sha256": "db430caf0b9784f9e7bc734c91d58eaba1781b6a3d43a6519c16f2a029b79d6a"
+  },
+  "data/source_data/supplementary/table_hidden_fixed_group_entry.csv": {
+    "repository": "writing",
+    "path": "paper1/supplementary/source_data/table_hidden_fixed_group_entry.csv",
+    "sha256": "ae6b4a339552321a6009d12ddd2c1b82ed158986a51146107e23a5f4814a9841"
+  },
+  "data/source_data/supplementary/table_income_geography_conversion.csv": {
+    "repository": "writing",
+    "path": "paper1/supplementary/source_data/table_income_geography_conversion.csv",
+    "sha256": "c39d2cc0aa43ed6ce83e707d55c6dd1adb4a98543bf9ffda4ffff8d8c80c9189"
+  },
+  "data/source_data/supplementary/table_income_mqd_fit_diagnostics.csv": {
+    "repository": "writing",
+    "path": "paper1/supplementary/source_data/table_income_mqd_fit_diagnostics.csv",
+    "sha256": "7e6a53ecd96e158210b7c7163e820b82bc6612d77c88baefc69c55990766a1b8"
+  },
+  "data/source_data/supplementary/table_income_msoa_mean_calibration.csv": {
+    "repository": "writing",
+    "path": "paper1/supplementary/source_data/table_income_msoa_mean_calibration.csv",
+    "sha256": "3e833f508b78209dc509ee9da9dce9f1c293249281e0b794b20268af2a3f6c99"
+  },
+  "data/source_data/supplementary/table_lad_central_risk.csv": {
+    "repository": "writing",
+    "path": "paper1/supplementary/source_data/table_lad_central_risk.csv",
+    "sha256": "66f596a925aedfdab5deaa811a909e31b200a777f2c57536600640bd69def406"
+  },
+  "data/source_data/supplementary/table_lad_eligibility.csv": {
+    "repository": "writing",
+    "path": "paper1/supplementary/source_data/table_lad_eligibility.csv",
+    "sha256": "87352f2c3891ea0e7c4e44ecb74a0ead544bcadee51d45505bf1fb4c0b886dfd"
+  },
+  "data/source_data/supplementary/table_lad_hidden_exposure.csv": {
+    "repository": "writing",
+    "path": "paper1/supplementary/source_data/table_lad_hidden_exposure.csv",
+    "sha256": "5613a04f7c09edb1dd67e2a3db8c1b984a8933435e14ec9bf638c68ce034f58b"
+  },
+  "data/source_data/supplementary/table_lad_oil_branch.csv": {
+    "repository": "writing",
+    "path": "paper1/supplementary/source_data/table_lad_oil_branch.csv",
+    "sha256": "7bbae87d335013ff97a769dee23551b166968139d1fdf774078a2f4d6e9cb6ea"
+  },
+  "data/source_data/supplementary/table_main_risk_coverage_landmarks.csv": {
+    "repository": "writing",
+    "path": "paper1/supplementary/source_data/table_main_risk_coverage_landmarks.csv",
+    "sha256": "af1e019558a1d70c3e8541931104b195fcddb3240f9a78aef5d3e5cf3db4accb"
+  },
+  "data/source_data/supplementary/table_pooled_scenario_response.csv": {
+    "repository": "writing",
+    "path": "paper1/supplementary/source_data/table_pooled_scenario_response.csv",
+    "sha256": "e79b319a8cb3b8761fdd816824443d1bf707d68554547fc62dd1f77d0d5d9853"
+  },
+  "data/source_data/supplementary/table_residual_income_fuel_poverty_models.csv": {
+    "repository": "writing",
+    "path": "paper1/supplementary/source_data/table_residual_income_fuel_poverty_models.csv",
+    "sha256": "6838709aad17abd7b4ee084928c640b9f0fc0c15a75df37fe57b2d6d31d0c113"
+  },
+  "data/source_data/supplementary/table_risk_coverage_frontier_0_100.csv": {
+    "repository": "writing",
+    "path": "paper1/supplementary/source_data/table_risk_coverage_frontier_0_100.csv",
+    "sha256": "c1cf268020a9a3f7986450b80cc8c09768dc7ff209acb2c5094dbb2c1118adc6"
+  },
+  "data/source_data/supplementary/table_risk_coverage_frontier_lad_0_100.csv": {
+    "repository": "writing",
+    "path": "paper1/supplementary/source_data/table_risk_coverage_frontier_lad_0_100.csv",
+    "sha256": "a84b043cea593e8c2a4bc33fdbc1b7475a79a2edb69d9be4a0841da6c060d66c"
+  },
+  "data/source_data/supplementary/table_risk_coverage_frontier_pooled_sensitivity.csv": {
+    "repository": "writing",
+    "path": "paper1/supplementary/source_data/table_risk_coverage_frontier_pooled_sensitivity.csv",
+    "sha256": "7f3b6cf2a52278ebce72db7ba60548e30974ea94498a02315feeaa4dab630905"
+  },
+  "data/source_data/supplementary/table_risk_coverage_group_composition_landmarks.csv": {
+    "repository": "writing",
+    "path": "paper1/supplementary/source_data/table_risk_coverage_group_composition_landmarks.csv",
+    "sha256": "d6d11d18ff274e80483b7bddfce4275cc45fd0e2552e48b006e6e154e3088fbd"
+  },
+  "data/source_data/supplementary/table_risk_coverage_lsoa_membership_landmarks.csv": {
+    "repository": "writing",
+    "path": "paper1/supplementary/source_data/table_risk_coverage_lsoa_membership_landmarks.csv",
+    "sha256": "1b51df09569443e9a30f083307d85b4316885b629a007d8f0cef6a7c9fb03a11"
+  },
+  "data/source_data/supplementary/table_s06_price_envelope_coverage.csv": {
+    "repository": "writing",
+    "path": "paper1/supplementary/source_data/table_s06_price_envelope_coverage.csv",
+    "sha256": "fa655697a2a13eb318453fbed5014a0c68046d003d5e77336a2b72cf9dc7cf85"
+  },
+  "data/source_data/supplementary/table_selected_equal_lad_mechanism_profiles.csv": {
+    "repository": "writing",
+    "path": "paper1/supplementary/source_data/table_selected_equal_lad_mechanism_profiles.csv",
+    "sha256": "eb2247c0e0eb2d08eccc0574853b6d47206a5adffa7b912883b982502d35ce4e"
+  },
+  "data/source_data/supplementary/table_spatial_autocorrelation.csv": {
+    "repository": "writing",
+    "path": "paper1/supplementary/source_data/table_spatial_autocorrelation.csv",
+    "sha256": "486a19504cc8f69f01fd9373b32fedca7da26d97b9dedd5baf9dc819d3a1bd81"
+  },
+  "data/analysis/supplementary/lad_eligibility_summary.csv": {
+    "repository": "analysis",
+    "path": "outputs/six_area_required_cost_scenarios_v1/run_20260803_02/analytical/lad_eligibility_summary.csv",
+    "sha256": "4fe23ed02d39a33e27ed6d88aa18ee3fb1b7b6c20de45df8ec9b42af53e9566b"
+  },
+  "data/analysis/supplementary/method_version_summary.csv": {
+    "repository": "analysis",
+    "path": "outputs/six_area_required_cost_scenarios_v1/run_20260803_02/analytical/method_version_summary.csv",
+    "sha256": "973474702aafa69699820914c2d43634d8836e9171f7bfd0c0b0f3abc23a3954"
+  },
+  "data/analysis/supplementary/fit_tail_stability_summary.csv": {
+    "repository": "analysis",
+    "path": "outputs/six_area_income_context_v2/run_20260904_02/audit/fit_tail_stability_summary.csv",
+    "sha256": "ad5535e82a23e5c283fedf68155b685291a5ca36a89ed3a123a76af7f577ab6f"
+  },
+  "data/analysis/supplementary/msoa_common_mean_calibration.csv": {
+    "repository": "analysis",
+    "path": "outputs/six_area_income_context_v2/run_20260904_02/audit/msoa_common_mean_calibration.csv",
+    "sha256": "9cdb627944e39cf31db4966567084af630c7bae0ce1d07f31dce822f1a639520"
+  },
+  "data/analysis/supplementary/lad_risk_eligibility_summary.csv": {
+    "repository": "analysis",
+    "path": "outputs/six_area_income_linked_risk_v2/run_20260904_01/analytical/lad_risk_eligibility_summary.csv",
+    "sha256": "275c730ddfaee976dbd58253b77f5b949bb015cfae24e18eb8bb36893f7044d7"
+  },
+  "data/analysis/supplementary/lsoa_core_risk_handoff.csv": {
+    "repository": "analysis",
+    "path": "outputs/six_area_income_linked_risk_v2/run_20260904_01/analytical/lsoa_core_risk_handoff.csv",
+    "sha256": "06a318a802912e4054495b070321d8919fce37658a03a9d3c814e5157237e920"
+  },
+  "data/analysis/supplementary/lsoa_oil_risk_handoff.csv": {
+    "repository": "analysis",
+    "path": "outputs/six_area_income_linked_risk_v2/run_20260904_01/analytical/lsoa_oil_risk_handoff.csv",
+    "sha256": "16ff44a679566fd164a563fb5cb0dc4d0a54bbfdfd52c2b1eeb8de9a57d0b72c"
+  },
+  "data/analysis/supplementary/scenario_mechanism_summary.csv": {
+    "repository": "analysis",
+    "path": "outputs/six_area_price_space_revision_v1/run_20260907_01/analytical/scenario_mechanism_summary.csv",
+    "sha256": "7b784bd0d6c8350ec4dc6028c23feace526ef326977a606d2bd39eff18e4d992"
+  },
+  "data/analysis/supplementary/lad_hidden_exposure_summary.csv": {
+    "repository": "analysis",
+    "path": "outputs/six_area_hidden_fuel_price_exposure_v2/run_20260904_01/analytical/lad_hidden_exposure_summary.csv",
+    "sha256": "04150c49af2f14721c16b20474806349989800ea5dcf22947394e892f8734cdf"
+  },
+  "data/analysis/supplementary/lsoa_hidden_exposure_core.csv": {
+    "repository": "analysis",
+    "path": "outputs/six_area_hidden_fuel_price_exposure_v2/run_20260904_01/analytical/lsoa_hidden_exposure_core.csv",
+    "sha256": "139f3ec69d64c92895cf53f369d801689a01bf107e634edb70ba315ff14022ca"
+  },
+  "data/analysis/supplementary/lsoa_mechanism_profile.csv": {
+    "repository": "analysis",
+    "path": "outputs/six_area_hidden_fuel_price_exposure_v2/run_20260904_01/analytical/lsoa_mechanism_profile.csv",
+    "sha256": "23400b50af183fc056874a78b62a05442ca19fa38f582dc861cec0fce659f890"
+  },
+  "data/analysis/supplementary/mechanism_association_results.csv": {
+    "repository": "analysis",
+    "path": "outputs/six_area_hidden_fuel_price_exposure_v2/run_20260904_01/analytical/mechanism_association_results.csv",
+    "sha256": "1c663d915acf308c6937838dc7b386b94cf7aa395b1ba643cde757af9c792e93"
+  },
+  "data/analysis/supplementary/classification_sensitivity_summary.csv": {
+    "repository": "analysis",
+    "path": "outputs/six_area_hidden_fuel_price_exposure_v2/run_20260904_01/analytical/classification_sensitivity_summary.csv",
+    "sha256": "bf29bea9d8c3aebda1fe53d11d90847b538138fe79ff29808b8dd87e5f02b8a3"
+  },
+  "data/analysis/supplementary/spatial_autocorrelation_summary.csv": {
+    "repository": "analysis",
+    "path": "outputs/six_area_hidden_fuel_price_exposure_v2/run_20260904_01/analytical/spatial_autocorrelation_summary.csv",
+    "sha256": "3b34d27dc0ef06daebdd8b0f0d5fad5468d4cab3ce0473c9fb2066bdfb774708"
+  },
+  "data/analysis/supplementary/archetype_hidden_exposure_summary.csv": {
+    "repository": "analysis",
+    "path": "outputs/six_area_hidden_fuel_price_exposure_v2/run_20260904_01/analytical/archetype_hidden_exposure_summary.csv",
+    "sha256": "f71804bb7b8e637033ee36e4f36b717afd406a8d3aa3a33c212482101f7de965"
+  },
+  "data/analysis/supplementary/qa_ledger.csv": {
+    "repository": "derived",
+    "method": "generate_paper1_wp6_supplementary.build_qa_ledger from sealed run manifests; historical layer identities retained"
+  },
+  "data/analysis/diagnostic/lsoa_crisis_reach.csv": {
+    "repository": "analysis",
+    "path": "outputs/six_area_dynamic_stress_response_v2/run_20260904_01/analytical/lsoa_crisis_reach.csv",
+    "sha256": "45e9ec01334bfd0e962dc1b48edae4296ed2f38b31b33783921e7cfd6c618fcd"
+  },
+  "data/analysis/dynamic/first_crossing_by_group.csv": {
+    "repository": "analysis",
+    "path": "outputs/six_area_dynamic_stress_response_v2/run_20260904_01/analytical/first_crossing_by_group.csv",
+    "sha256": "bb8127935197cce6fe1b07d60fced5c6b58f30faf0cdd061e2d10567c10a6e66"
+  },
+  "data/analysis/dynamic/scenario_response_by_group.csv": {
+    "repository": "analysis",
+    "path": "outputs/six_area_dynamic_stress_response_v2/run_20260904_01/analytical/scenario_response_by_group.csv",
+    "sha256": "c89f41922676f6bf3836186902578ed91f800a690f11dba9abe82f243515486d"
+  },
+  "data/analysis/dynamic/baseline_to_s3_transition.csv": {
+    "repository": "analysis",
+    "path": "outputs/six_area_dynamic_stress_response_v2/run_20260904_01/analytical/baseline_to_s3_transition.csv",
+    "sha256": "0ca85b7957c4a56d3a3bce901a8f6eb6c4233b81e75ab5a79b8ec4ffeb58121d"
+  },
+  "data/analysis/dynamic/rank_persistence.csv": {
+    "repository": "analysis",
+    "path": "outputs/six_area_dynamic_stress_response_v2/run_20260904_01/analytical/rank_persistence.csv",
+    "sha256": "999fd3f5b5be47197d339feda0409618ed3e84ff18bfe7cae9cbe5ffcbc38503"
+  },
+  "data/analysis/dynamic/unit_price_response_by_group.csv": {
+    "repository": "analysis",
+    "path": "outputs/six_area_dynamic_stress_response_v2/run_20260904_01/analytical/unit_price_response_by_group.csv",
+    "sha256": "bfb2bb9996fce97ba9c67bd0f79a56d7d9abdd397d7ef67be782b060dba871eb"
+  },
+  "data/analysis/dynamic/standing_charge_response_by_group.csv": {
+    "repository": "analysis",
+    "path": "outputs/six_area_dynamic_stress_response_v2/run_20260904_01/analytical/standing_charge_response_by_group.csv",
+    "sha256": "98d85ebb0fd71e5e24d9d25601ac769384a2cfebc8a17bbecf55765110461111"
+  },
+  "data/analysis/dynamic/structural_headroom_by_group.csv": {
+    "repository": "analysis",
+    "path": "outputs/six_area_dynamic_stress_response_v2/run_20260904_01/analytical/structural_headroom_by_group.csv",
+    "sha256": "7b679ecf6d2828d94429e1c936973a2b341c067503a41c9a79a3879636c18e26"
+  },
+  "data/analysis/dynamic/hidden_pathway_decomposition.csv": {
+    "repository": "analysis",
+    "path": "outputs/six_area_dynamic_stress_response_v2/run_20260904_01/analytical/hidden_pathway_decomposition.csv",
+    "sha256": "2ada0e00d598737b8774114f43736911ca3e379a6f8adcc2e9cc74c809af9275"
+  },
+  "data/analysis/dynamic/classified_area_population_context.csv": {
+    "repository": "analysis",
+    "path": "outputs/six_area_dynamic_stress_response_v2/run_20260904_01/analytical/classified_area_population_context.csv",
+    "sha256": "5ec48d37359bd82376e07240a2a019b45f4ba40896901b526bc3640cacc419b9"
+  },
+  "data/analysis/dynamic/contextual_cap_period_timeline.csv": {
+    "repository": "analysis",
+    "path": "outputs/six_area_price_spine_v2/run_20260907_01/analytical/contextual_cap_period_timeline.csv",
+    "sha256": "51160afaa7acf5d937b24fbd47dcc18c679ffbd3330b30488a7b7423a422dcc3"
+  },
+  "data/analysis/dynamic/six_lad_common_price_spine.csv": {
+    "repository": "analysis",
+    "path": "outputs/six_area_price_spine_v2/run_20260907_01/analytical/six_lad_common_price_spine.csv",
+    "sha256": "742782705c99112214d7bdc66d672feef1aa7835793f15b3523225057bc2206c"
+  },
+  "data/analysis/dynamic/regional_price_spine.csv": {
+    "repository": "analysis",
+    "path": "outputs/six_area_price_spine_v2/run_20260907_01/analytical/regional_price_spine.csv",
+    "sha256": "38e3ce588dffd9f6f8f6753438cd7aeca4d483ce6bafc71d0864c034afcd3de1"
+  },
+  "data/analysis/parametric/parametric_price_response_surface.csv": {
+    "repository": "analysis",
+    "path": "outputs/six_area_parametric_price_response_v2/run_20260904_01/analytical/parametric_price_response_surface.csv",
+    "sha256": "3f47a56e529463fa08589e4241bf3f1b07f3c022a35f6c7a60b493e473400ff8"
+  },
+  "data/analysis/parametric/proportional_invariance_benchmark.csv": {
+    "repository": "analysis",
+    "path": "outputs/six_area_parametric_price_response_v2/run_20260904_01/analytical/proportional_invariance_benchmark.csv",
+    "sha256": "da2e44bba34d91e8a2e640fa24001cc3f4776dc3a6f0fa33210118bc7e1521f5"
+  },
+  "data/analysis/parametric/lsoa_structural_critical_multipliers.csv": {
+    "repository": "analysis",
+    "path": "outputs/six_area_parametric_price_response_v2/run_20260904_01/analytical/lsoa_structural_critical_multipliers.csv",
+    "sha256": "37cfda1151abdd3ce7cdc8520a526dcbd2e59b72f28f51d2e2f2a2a6c77d032e"
+  },
+  "data/analysis/parametric/fpar_weight_sensitivity_summary.csv": {
+    "repository": "analysis",
+    "path": "outputs/six_area_parametric_price_response_v2/run_20260904_01/analytical/fpar_weight_sensitivity_summary.csv",
+    "sha256": "951d5685f4ea21e7194b7bf4c43c7a5ce6cd5347e932021618792135c9a9f13e"
+  },
+  "data/analysis/parametric/historical_price_state_coordinates.csv": {
+    "repository": "analysis",
+    "path": "outputs/six_area_price_space_revision_v1/run_20260907_01/analytical/historical_price_state_coordinates.csv",
+    "sha256": "b98c0476de60662b8029fc5e5aac140b6ebda663aa15cca03608c24c0f9204c6"
+  },
+  "data/analysis/area/lsoa_housing_composition.csv": {
+    "repository": "analysis",
+    "path": "outputs/six_area_hidden_fuel_price_exposure_v2/run_20260904_01/analytical/lsoa_housing_composition.csv",
+    "sha256": "9e1014c03948c80db75a301690d6f12ea71b61985704d38d495d296750946080"
+  },
+  "data/geography/study_lsoa.gpkg": {
+    "repository": "analysis",
+    "path": "data/spatial/ons_lsoa_2021_bgc_v5/LSOA_2021_EW_BGC_V5.gpkg",
+    "sha256": "9f549e33f46bb880b3ada4b54a24874cabceef3d7113ac53b07a07341e51431b",
+    "transformation": "select canonical 1,781 LSOAs; no simplification",
+    "crs": "EPSG:27700"
+  },
+  "data/geography/england_outline.gpkg": {
+    "repository": "analysis",
+    "path": "data/spatial/ons_lsoa_2021_bgc_v5/LSOA_2021_EW_BGC_V5.gpkg",
+    "sha256": "9f549e33f46bb880b3ada4b54a24874cabceef3d7113ac53b07a07341e51431b",
+    "transformation": "dissolve England LSOAs and simplify(1000, preserve_topology=True), matching published locator",
+    "crs": "EPSG:27700"
+  },
+  "code/upstream/scripts/generate_paper1_wp6_supplementary.py": {
+    "repository": "analysis",
+    "path": "scripts/generate_paper1_wp6_supplementary.py",
+    "sha256": "ac0d5ce76bc13dbff03aa4821df3b694bd94eba428cd19f4f8d6041782a57a62"
+  },
+  "code/upstream/scripts/generate_paper1_wp6_figures.py": {
+    "repository": "analysis",
+    "path": "scripts/generate_paper1_wp6_figures.py",
+    "sha256": "032a2e4c41a3e7ffeae1d5a162d0f5c7bc3f4fb89c54cbd06aa1b53fe1ec8542"
+  },
+  "code/upstream/scripts/generate_paper1_city_mechanisms.py": {
+    "repository": "analysis",
+    "path": "scripts/generate_paper1_city_mechanisms.py",
+    "sha256": "2d6be9d810e5b47c5d6894913ac3940798fef502a701415a8870a7c4289e82b2"
+  },
+  "code/upstream/scripts/generate_paper1_risk_coverage_tables.py": {
+    "repository": "analysis",
+    "path": "scripts/generate_paper1_risk_coverage_tables.py",
+    "sha256": "30db0f85726aefaf8e3dbee67d67ba08f5c0a975077175b7dc2d7dbde188f212"
+  },
+  "code/upstream/scripts/generate_paper1_residual_income_fuel_poverty_comparison.py": {
+    "repository": "analysis",
+    "path": "scripts/generate_paper1_residual_income_fuel_poverty_comparison.py",
+    "sha256": "2b4e395a8a65ab773966d6a487ebc435d19b977615502a5d52e3895cf587bcfc"
+  },
+  "code/upstream/scripts/income_distribution_mqd.py": {
+    "repository": "analysis",
+    "path": "scripts/income_distribution_mqd.py",
+    "sha256": "cbc06b3f74449e8f9340669ca581bfe2df6b01c5361d9543ffc5ab7153df68eb"
+  },
+  "code/upstream/scripts/generate_paper1_price_space_revision.py": {
+    "repository": "analysis",
+    "path": "scripts/generate_paper1_price_space_revision.py",
+    "sha256": "9132b57e45dcdb48a6acfe0e47fb2ace85c7175f43922eb1c022c4fcb200c20e"
+  },
+  "code/upstream/scripts/generate_paper1_parametric_price_response_figures.py": {
+    "repository": "analysis",
+    "path": "scripts/generate_paper1_parametric_price_response_figures.py",
+    "sha256": "234315f470169641c6c2c063d3b0a227f2e2120586ee54f22a256449a2e815ee"
+  },
+  "code/upstream/scripts/generate_paper1_hidden_membership_transition.py": {
+    "repository": "analysis",
+    "path": "scripts/generate_paper1_hidden_membership_transition.py",
+    "sha256": "bc8939448799c3ec7da3ad6ef1565b4f5d7a040a3cfebfd628e86746e3b4c1c7"
+  },
+  "code/upstream/scripts/generate_paper1_dynamic_response_figures.py": {
+    "repository": "analysis",
+    "path": "scripts/generate_paper1_dynamic_response_figures.py",
+    "sha256": "3abffe506d2d6c2a7fc64e05f73bbceb0b3f3f1b1a487619e24f0e4e568daa99"
+  },
+  "code/upstream/scripts/validate_paper1_hidden_membership_transition.py": {
+    "repository": "analysis",
+    "path": "scripts/validate_paper1_hidden_membership_transition.py",
+    "sha256": "a1ecb10f5d8ea915ad6f202cdb8a49be9451c5ae4b2b642a30248a45eeacf85f"
+  },
+  "code/upstream/scripts/build_paper1_hidden_membership_transition.py": {
+    "repository": "analysis",
+    "path": "scripts/build_paper1_hidden_membership_transition.py",
+    "sha256": "e599ea577ea6a9a6c4a9e7026bf5db4fe336b2425508b64383d2025e5fa222e3"
+  },
+  "code/upstream/scripts/validate_paper1_price_space_revision.py": {
+    "repository": "analysis",
+    "path": "scripts/validate_paper1_price_space_revision.py",
+    "sha256": "1a58af97ddeef9185d9cf039f2ff525a058df7c87d0a0e8815ce5c684f602acf"
+  },
+  "code/upstream/scripts/build_paper1_price_space_revision.py": {
+    "repository": "analysis",
+    "path": "scripts/build_paper1_price_space_revision.py",
+    "sha256": "4c86044d137382bef8189acb9e11053733e1a882641286d583905242343d5e65"
+  },
+  "code/upstream/scripts/six_area_hidden_fuel_price_exposure/constructs.py": {
+    "repository": "analysis",
+    "path": "scripts/six_area_hidden_fuel_price_exposure/constructs.py",
+    "sha256": "8332228ad3053d23665afe03dfa57909d22d29cc59e1e24f6f645be36524bfee"
+  },
+  "code/upstream/scripts/six_area_parametric_price_response/pipeline.py": {
+    "repository": "analysis",
+    "path": "scripts/six_area_parametric_price_response/pipeline.py",
+    "sha256": "221bc06a856a7ba566c099f59cd53b5a3ec7cd0d97e609a2ba93a1f9efc4eca1"
+  },
+  "code/upstream/scripts/six_area_parametric_price_response/inputs.py": {
+    "repository": "analysis",
+    "path": "scripts/six_area_parametric_price_response/inputs.py",
+    "sha256": "cd355ad40036cf01efe04cc22757d845118095660a71a17be4bb43de2d783216"
+  },
+  "code/upstream/scripts/validate_six_area_risk_coverage_frontier.py": {
+    "repository": "analysis",
+    "path": "scripts/validate_six_area_risk_coverage_frontier.py",
+    "sha256": "23322f0605fa1b6fe98418ca35cdcaa59c1508b832c2ac0242ddee81f2e87e1d"
+  },
+  "code/upstream/scripts/build_six_area_risk_coverage_frontier.py": {
+    "repository": "analysis",
+    "path": "scripts/build_six_area_risk_coverage_frontier.py",
+    "sha256": "6dfbca61539b0a75b8924e9c7fd302f65e8c70ee363c7c933bb90f32f957577b"
+  },
+  "code/upstream/scripts/six_area_risk_coverage_frontier/pipeline.py": {
+    "repository": "analysis",
+    "path": "scripts/six_area_risk_coverage_frontier/pipeline.py",
+    "sha256": "edafb163d036515798dfa513d09283b8b6900cb3680102245804b413db5ea9b8"
+  },
+  "code/upstream/scripts/validate_six_area_parametric_price_response.py": {
+    "repository": "analysis",
+    "path": "scripts/validate_six_area_parametric_price_response.py",
+    "sha256": "261162383ada7a9b6466aaf41da0f84a719e0b0080c314fba75bbc3e087c52fd"
+  },
+  "code/upstream/scripts/six_area_parametric_price_response/independent.py": {
+    "repository": "analysis",
+    "path": "scripts/six_area_parametric_price_response/independent.py",
+    "sha256": "9f1cce0939ec754a73810e8eae3c396a0d0a66d0521af8fd8c8977e38f45f438"
+  },
+  "code/upstream/scripts/build_six_area_parametric_price_response.py": {
+    "repository": "analysis",
+    "path": "scripts/build_six_area_parametric_price_response.py",
+    "sha256": "5b9aed4b43553f4a0283c37305fc6ea75665fc030c899d9e93a0525cc0317859"
+  },
+  "code/upstream/scripts/validate_six_area_dynamic_stress_response.py": {
+    "repository": "analysis",
+    "path": "scripts/validate_six_area_dynamic_stress_response.py",
+    "sha256": "b3af84349437ff68608040399a0d2c7dadc0f0835d2585784a99283013089e21"
+  },
+  "code/upstream/scripts/six_area_dynamic_stress_response/independent.py": {
+    "repository": "analysis",
+    "path": "scripts/six_area_dynamic_stress_response/independent.py",
+    "sha256": "4db95e6b88eeb45e236c2f6971eee769435c5130c01cb692aa4b30b131a996fa"
+  },
+  "code/upstream/scripts/build_six_area_dynamic_stress_response.py": {
+    "repository": "analysis",
+    "path": "scripts/build_six_area_dynamic_stress_response.py",
+    "sha256": "b2fd37a2a6c9bfa78e500e8209c823cbb6ae22f49746a3ba92e39bc309f3fb27"
+  },
+  "code/upstream/scripts/six_area_dynamic_stress_response/pipeline.py": {
+    "repository": "analysis",
+    "path": "scripts/six_area_dynamic_stress_response/pipeline.py",
+    "sha256": "837b2e6e2de0bbac6363db320df115098b1cdbd4cb6029ddd2b0386d9632d043"
+  },
+  "code/upstream/scripts/validate_six_area_hidden_fuel_price_exposure.py": {
+    "repository": "analysis",
+    "path": "scripts/validate_six_area_hidden_fuel_price_exposure.py",
+    "sha256": "bb411aad4eb003f6a3cfd171d8575b32b37b44e74a94b9844cf5e249acd547a8"
+  },
+  "code/upstream/scripts/six_area_hidden_fuel_price_exposure/independent.py": {
+    "repository": "analysis",
+    "path": "scripts/six_area_hidden_fuel_price_exposure/independent.py",
+    "sha256": "c4171b7cc4ff4b01b295ead029d89009c412ec4352f5020bf456c72068412030"
+  },
+  "code/upstream/scripts/six_area_hidden_fuel_price_exposure/config.py": {
+    "repository": "analysis",
+    "path": "scripts/six_area_hidden_fuel_price_exposure/config.py",
+    "sha256": "42ef230cfef89f102d08023feed933355d5abbd21c76f099f4fdd74d417f16fa"
+  },
+  "code/upstream/scripts/build_six_area_hidden_fuel_price_exposure.py": {
+    "repository": "analysis",
+    "path": "scripts/build_six_area_hidden_fuel_price_exposure.py",
+    "sha256": "6c84ea389b6955e3067e976ca75d265ca43c77c09d2ed4966c4527f4d8d206e9"
+  },
+  "code/upstream/scripts/six_area_hidden_fuel_price_exposure/pipeline.py": {
+    "repository": "analysis",
+    "path": "scripts/six_area_hidden_fuel_price_exposure/pipeline.py",
+    "sha256": "4701809ebb7db9d16ebec7f8d0d57400811869f2521eae6099f3bb621e0b3d26"
+  },
+  "code/upstream/scripts/six_area_hidden_fuel_price_exposure/inputs.py": {
+    "repository": "analysis",
+    "path": "scripts/six_area_hidden_fuel_price_exposure/inputs.py",
+    "sha256": "005f705c4db53c615937943cfbb239d84beaa98a852ba5ef9ccb974c827ab080"
+  },
+  "code/upstream/scripts/six_area_hidden_fuel_price_exposure/diagnostics.py": {
+    "repository": "analysis",
+    "path": "scripts/six_area_hidden_fuel_price_exposure/diagnostics.py",
+    "sha256": "4b31be81cdff7efc8ffd544de5e538df6b1a379d4265c12c9d27c25892d7705c"
+  },
+  "code/upstream/scripts/validate_six_area_income_linked_risk.py": {
+    "repository": "analysis",
+    "path": "scripts/validate_six_area_income_linked_risk.py",
+    "sha256": "e50ac142e0a0f21b988382f11dcf1d032b46ca11b5ad370033e11807c47447ad"
+  },
+  "code/upstream/scripts/six_area_income_linked_risk/pipeline.py": {
+    "repository": "analysis",
+    "path": "scripts/six_area_income_linked_risk/pipeline.py",
+    "sha256": "e794c773ceaa04f372e23b7a943f7bd500e2f933b17909a181a07f523422fd01"
+  },
+  "code/upstream/scripts/six_area_income_linked_risk/independent.py": {
+    "repository": "analysis",
+    "path": "scripts/six_area_income_linked_risk/independent.py",
+    "sha256": "009ab1bd7bfb0917d5d0f89b7b1929c66ecc46e4f9088e2a815aac912a4bb6dd"
+  },
+  "code/upstream/scripts/six_area_income_linked_risk/config.py": {
+    "repository": "analysis",
+    "path": "scripts/six_area_income_linked_risk/config.py",
+    "sha256": "4fea469d6b1ce8662403b83f0053e7cd0385fa5a0570288a30cf8f008c1c8e1f"
+  },
+  "code/upstream/scripts/build_six_area_income_linked_risk.py": {
+    "repository": "analysis",
+    "path": "scripts/build_six_area_income_linked_risk.py",
+    "sha256": "033903c28f29612b8fea369bf36ae710296d0b5bd8be12e51a03ee9a763b5c2f"
+  },
+  "code/upstream/scripts/six_area_income_linked_risk/inputs.py": {
+    "repository": "analysis",
+    "path": "scripts/six_area_income_linked_risk/inputs.py",
+    "sha256": "96b6ee44d1c650559e1d13bd52d438de9da7aa7525ad34a24031bd770e2d6271"
+  },
+  "code/upstream/scripts/validate_six_area_required_cost_scenarios.py": {
+    "repository": "analysis",
+    "path": "scripts/validate_six_area_required_cost_scenarios.py",
+    "sha256": "432b8e29d627be5926ab93436ee4898d73da41a034fd7d2a2030f21ebb1b54d0"
+  },
+  "code/upstream/scripts/six_area_required_cost/independent.py": {
+    "repository": "analysis",
+    "path": "scripts/six_area_required_cost/independent.py",
+    "sha256": "408913172cb4562657a044f9b1d15f8fe688f91d6fd01508941e2505ee722750"
+  },
+  "code/upstream/scripts/six_area_required_cost/config.py": {
+    "repository": "analysis",
+    "path": "scripts/six_area_required_cost/config.py",
+    "sha256": "c983d13d768b5af158f88d1dc602086a0cb7f80b760abe043b55d839d74b0a34"
+  },
+  "code/upstream/scripts/build_six_area_required_cost_scenarios.py": {
+    "repository": "analysis",
+    "path": "scripts/build_six_area_required_cost_scenarios.py",
+    "sha256": "bd8fb01b141102a5272f30e101fefc44d0dbef11a85c6efcbe04f5d5f0e2e61a"
+  },
+  "code/upstream/scripts/six_area_required_cost/pipeline.py": {
+    "repository": "analysis",
+    "path": "scripts/six_area_required_cost/pipeline.py",
+    "sha256": "7cee29728924e43de57b1cf02db7df36d7e887747faa78fb7f85d788f93f7092"
+  },
+  "code/upstream/scripts/six_area_required_cost/inputs.py": {
+    "repository": "analysis",
+    "path": "scripts/six_area_required_cost/inputs.py",
+    "sha256": "21e8df778db8fd5ccdc5be03b3015944f44421c80beafa6ef27146308e1277d3"
+  },
+  "code/upstream/scripts/validate_six_area_price_spine.py": {
+    "repository": "analysis",
+    "path": "scripts/validate_six_area_price_spine.py",
+    "sha256": "b92bdfb0e3f44f0450d057a4567bd8fe629ce0734e850c995dba09d47c246052"
+  },
+  "code/upstream/scripts/six_area_price_spine/independent.py": {
+    "repository": "analysis",
+    "path": "scripts/six_area_price_spine/independent.py",
+    "sha256": "170ebc1b09c7b28fc62be1c49e1f7159c6a6fed1fb31847ac05a75ba5eb0f37d"
+  },
+  "code/upstream/scripts/six_area_price_spine/config.py": {
+    "repository": "analysis",
+    "path": "scripts/six_area_price_spine/config.py",
+    "sha256": "13dac86d5c082bfc7f2d65cde3ab17a355f8b301dbdeb88586670e640dc96b5e"
+  },
+  "code/upstream/scripts/build_six_area_price_spine.py": {
+    "repository": "analysis",
+    "path": "scripts/build_six_area_price_spine.py",
+    "sha256": "bdd7b771c983fa36db81a52ed092472b8c1a9998671efc711eff4ffdf221faf5"
+  },
+  "code/upstream/scripts/six_area_price_spine/pipeline.py": {
+    "repository": "analysis",
+    "path": "scripts/six_area_price_spine/pipeline.py",
+    "sha256": "e64752a28be1e8a6c0a68208ad24266c0c07b319467eaa698d062f8a19f600a9"
+  },
+  "code/upstream/scripts/acquire_six_area_price_inputs.py": {
+    "repository": "analysis",
+    "path": "scripts/acquire_six_area_price_inputs.py",
+    "sha256": "583c2e83f1f571cf00c1f14d4adfc2713c99929e2b5cde20121712b590be797b"
+  },
+  "code/upstream/scripts/six_area_price_spine/sources.py": {
+    "repository": "analysis",
+    "path": "scripts/six_area_price_spine/sources.py",
+    "sha256": "b267bbfdfee22b6a1c4e3ffa174da7da52aa6945d33453e952e139b586ca0ad6"
+  },
+  "code/upstream/scripts/income_distribution_model.py": {
+    "repository": "analysis",
+    "path": "scripts/income_distribution_model.py",
+    "sha256": "a961cc9042c1a9d2d3afd54881db112d5f5199624b3126a56aff53ae60b0fb65"
+  },
+  "code/upstream/scripts/six_area_income_context_mqd_validation.py": {
+    "repository": "analysis",
+    "path": "scripts/six_area_income_context_mqd_validation.py",
+    "sha256": "57099f7b1efada4a412e5fb431fa8327495227f881c4547b618a0826656de3b7"
+  },
+  "code/upstream/scripts/build_six_area_income_context_mqd.py": {
+    "repository": "analysis",
+    "path": "scripts/build_six_area_income_context_mqd.py",
+    "sha256": "a509e948530b644b86c906ad4816779b67825c71d87517c5a92c1718aa85b3ac"
+  },
+  "code/upstream/scripts/validate_epc_data_foundation.py": {
+    "repository": "analysis",
+    "path": "scripts/validate_epc_data_foundation.py",
+    "sha256": "e380acace4db3068bc5a44d8eb289deeddf7b3c324778d6aa9621d214f65935b"
+  },
+  "code/upstream/scripts/epc_foundation/qa.py": {
+    "repository": "analysis",
+    "path": "scripts/epc_foundation/qa.py",
+    "sha256": "348b699afe99c093a84d7626e75142287f8a70d79426a9ed783bc3c7f66db69f"
+  },
+  "code/upstream/scripts/epc_foundation/pipeline.py": {
+    "repository": "analysis",
+    "path": "scripts/epc_foundation/pipeline.py",
+    "sha256": "cba28e065da1a49883672b9edc497700dc8502a77456c1caed2b6a88d2e5747f"
+  },
+  "code/upstream/scripts/build_epc_data_foundation.py": {
+    "repository": "analysis",
+    "path": "scripts/build_epc_data_foundation.py",
+    "sha256": "dcefe1c77ac241339b7a06bc1ca3cd0e82f78c6aede4a9a6664be9d6cd5e71a5"
+  },
+  "code/upstream/scripts/six_area_risk_coverage_frontier/__init__.py": {
+    "repository": "analysis",
+    "path": "scripts/six_area_risk_coverage_frontier/__init__.py",
+    "sha256": "dc6aeb78f576478a8780f112c4399e3585c5e37a6998fcf137cda4ecae9f274e"
+  },
+  "code/upstream/scripts/six_area_risk_coverage_frontier/inputs.py": {
+    "repository": "analysis",
+    "path": "scripts/six_area_risk_coverage_frontier/inputs.py",
+    "sha256": "4e9e049d17aebc5deae57b811a0b2f5349321eaa0c2423673eff60d3147fd9fc"
+  },
+  "code/upstream/scripts/six_area_risk_coverage_frontier/engine.py": {
+    "repository": "analysis",
+    "path": "scripts/six_area_risk_coverage_frontier/engine.py",
+    "sha256": "51e58ae50131c98bc85c1d325eb5d59f81d0500f30d23451e8c6ee14f78a6dab"
+  },
+  "code/upstream/scripts/six_area_risk_coverage_frontier/config.py": {
+    "repository": "analysis",
+    "path": "scripts/six_area_risk_coverage_frontier/config.py",
+    "sha256": "f7d59e400064b701277fe6b4e082ad4175c441b25414251873d451eb9b3a153a"
+  },
+  "code/upstream/scripts/six_area_parametric_price_response/__init__.py": {
+    "repository": "analysis",
+    "path": "scripts/six_area_parametric_price_response/__init__.py",
+    "sha256": "e2aec6e2f035733b46dc486ae0bca5ece707a1ebc399ce88c0602bfa87f58639"
+  },
+  "code/upstream/scripts/six_area_parametric_price_response/engine.py": {
+    "repository": "analysis",
+    "path": "scripts/six_area_parametric_price_response/engine.py",
+    "sha256": "f213377ad4f6094342530c1a1059b49b71867a69ced80c6c82046e74278e1052"
+  },
+  "code/upstream/scripts/six_area_parametric_price_response/config.py": {
+    "repository": "analysis",
+    "path": "scripts/six_area_parametric_price_response/config.py",
+    "sha256": "8bfc9566521fcc7ce996013e49379b28381c7265d114331a80414130ec985240"
+  },
+  "code/upstream/scripts/six_area_dynamic_stress_response/__init__.py": {
+    "repository": "analysis",
+    "path": "scripts/six_area_dynamic_stress_response/__init__.py",
+    "sha256": "97cce0732f68937d9d310cc63cc0a5c4d65f49b9d9a35d951e6ff41b98b848c5"
+  },
+  "code/upstream/scripts/six_area_dynamic_stress_response/inputs.py": {
+    "repository": "analysis",
+    "path": "scripts/six_area_dynamic_stress_response/inputs.py",
+    "sha256": "5562e80f56c6c480db2f7064923bf47ae30ef4bcd8c8f9cbd8ab025f29ccb4ac"
+  },
+  "code/upstream/scripts/six_area_dynamic_stress_response/engine.py": {
+    "repository": "analysis",
+    "path": "scripts/six_area_dynamic_stress_response/engine.py",
+    "sha256": "a94da440bbe97f3e6d5d89a8101d4d375ebf2577e87a2eda795bba0ff1236060"
+  },
+  "code/upstream/scripts/six_area_dynamic_stress_response/config.py": {
+    "repository": "analysis",
+    "path": "scripts/six_area_dynamic_stress_response/config.py",
+    "sha256": "18a119ef3a465336def0289ceea885a04f6e448b630597c1cf0655354ce32efd"
+  },
+  "code/upstream/scripts/six_area_hidden_fuel_price_exposure/__init__.py": {
+    "repository": "analysis",
+    "path": "scripts/six_area_hidden_fuel_price_exposure/__init__.py",
+    "sha256": "a23fc605be4c6e9e0f721c7f9c439331db47e8b6a88c1de58592515a58c3755b"
+  },
+  "code/upstream/scripts/six_area_hidden_fuel_price_exposure/support.py": {
+    "repository": "analysis",
+    "path": "scripts/six_area_hidden_fuel_price_exposure/support.py",
+    "sha256": "f52885ca363a119efdbcb3f1b115c6c51763391c57925a1705edd28c229caa0b"
+  },
+  "code/upstream/scripts/six_area_hidden_fuel_price_exposure/streaming.py": {
+    "repository": "analysis",
+    "path": "scripts/six_area_hidden_fuel_price_exposure/streaming.py",
+    "sha256": "3611b85c9c34f53039d8707adff563e31a6feb0cfe8744ddda154e48a1be1535"
+  },
+  "code/upstream/scripts/six_area_hidden_fuel_price_exposure/spatial.py": {
+    "repository": "analysis",
+    "path": "scripts/six_area_hidden_fuel_price_exposure/spatial.py",
+    "sha256": "9de390c12ea79dfbbd738bab7742ad5fa9dbcb8e36a3f0eddb24a7eb41175d9f"
+  },
+  "code/upstream/scripts/six_area_hidden_fuel_price_exposure/sensitivities.py": {
+    "repository": "analysis",
+    "path": "scripts/six_area_hidden_fuel_price_exposure/sensitivities.py",
+    "sha256": "d2bc6ce649b101ef6358ac23784f134021ca581a39e69e326445278767c5bae3"
+  },
+  "code/upstream/scripts/six_area_hidden_fuel_price_exposure/qa.py": {
+    "repository": "analysis",
+    "path": "scripts/six_area_hidden_fuel_price_exposure/qa.py",
+    "sha256": "2281792321833c4daadfeee367d1e760c3122da029c637e6fe3e3d9fb7a034c9"
+  },
+  "code/upstream/scripts/six_area_hidden_fuel_price_exposure/models.py": {
+    "repository": "analysis",
+    "path": "scripts/six_area_hidden_fuel_price_exposure/models.py",
+    "sha256": "fc29b7090092521dbee30abffa91faee36168131d03dbd331a99d879c120f5ba"
+  },
+  "code/upstream/scripts/six_area_hidden_fuel_price_exposure/mechanisms.py": {
+    "repository": "analysis",
+    "path": "scripts/six_area_hidden_fuel_price_exposure/mechanisms.py",
+    "sha256": "379134e02862ac2a38414e4c4c78b524c6ed063036507c4aaab5547edf3c860f"
+  },
+  "code/upstream/scripts/six_area_hidden_fuel_price_exposure/groupings.py": {
+    "repository": "analysis",
+    "path": "scripts/six_area_hidden_fuel_price_exposure/groupings.py",
+    "sha256": "71fbc63539d14b11320f30ce1a539c0440e96dece78f68a114cadbe7a5e0cc1b"
+  },
+  "code/upstream/scripts/six_area_hidden_fuel_price_exposure/composition.py": {
+    "repository": "analysis",
+    "path": "scripts/six_area_hidden_fuel_price_exposure/composition.py",
+    "sha256": "38161ef5aeeb2b408d1a95b6967bffbc72288bf492f0bedc4c2c4c4d9f531054"
+  },
+  "code/upstream/scripts/six_area_hidden_fuel_price_exposure/artifacts.py": {
+    "repository": "analysis",
+    "path": "scripts/six_area_hidden_fuel_price_exposure/artifacts.py",
+    "sha256": "9164699d48633400e8dc3347a0598648dbecf0dd306e90493e5a445a3939a5f9"
+  },
+  "code/upstream/scripts/six_area_hidden_fuel_price_exposure/aggregates.py": {
+    "repository": "analysis",
+    "path": "scripts/six_area_hidden_fuel_price_exposure/aggregates.py",
+    "sha256": "69c82ada8ac406001fec8a63869b9d3446dc823ec6fef040b1e4a51e07b3a3a1"
+  },
+  "code/upstream/scripts/six_area_income_linked_risk/__init__.py": {
+    "repository": "analysis",
+    "path": "scripts/six_area_income_linked_risk/__init__.py",
+    "sha256": "64bb86489138e3894e25d9e1c4533ca293b1140b9ade99bb91c8629870dd4a24"
+  },
+  "code/upstream/scripts/six_area_income_linked_risk/qa.py": {
+    "repository": "analysis",
+    "path": "scripts/six_area_income_linked_risk/qa.py",
+    "sha256": "fca41547af296087aba73c3a9a4fe032acd5ba45fe61e6eb1b31003814305848"
+  },
+  "code/upstream/scripts/six_area_income_linked_risk/metrics.py": {
+    "repository": "analysis",
+    "path": "scripts/six_area_income_linked_risk/metrics.py",
+    "sha256": "66bdd42f6dd416818afda33a7e7acfc043afdbb161aece1aa77b4888bee6a80a"
+  },
+  "code/upstream/scripts/six_area_income_linked_risk/income.py": {
+    "repository": "analysis",
+    "path": "scripts/six_area_income_linked_risk/income.py",
+    "sha256": "75fb6f25bda96044a70c4ac7b8e12465c45eec1d7e54ba87811b59a189e5e254"
+  },
+  "code/upstream/scripts/six_area_income_linked_risk/engine.py": {
+    "repository": "analysis",
+    "path": "scripts/six_area_income_linked_risk/engine.py",
+    "sha256": "6c76e50bf8637dc117904bf0c455981dd412271926aa806cec8fa1721c268254"
+  },
+  "code/upstream/scripts/six_area_income_linked_risk/eligibility.py": {
+    "repository": "analysis",
+    "path": "scripts/six_area_income_linked_risk/eligibility.py",
+    "sha256": "20ed1f3e1aa63729e47a13b02049a3fb3808b5c14367701fbabc067c7c395679"
+  },
+  "code/upstream/scripts/six_area_income_linked_risk/diagnostics.py": {
+    "repository": "analysis",
+    "path": "scripts/six_area_income_linked_risk/diagnostics.py",
+    "sha256": "f5cf4d19df1a7425199969658a28666c6f2a50e2c8855c127f6a57d6ddfb97e4"
+  },
+  "code/upstream/scripts/six_area_income_linked_risk/artifacts.py": {
+    "repository": "analysis",
+    "path": "scripts/six_area_income_linked_risk/artifacts.py",
+    "sha256": "b5f0d4c7f0a82e2bb01929ecd03a321a9d3d407167237715410165e063071486"
+  },
+  "code/upstream/scripts/six_area_income_linked_risk/aggregates.py": {
+    "repository": "analysis",
+    "path": "scripts/six_area_income_linked_risk/aggregates.py",
+    "sha256": "0432959cab2d21355d05bc0028e40ea68978e86fbc98b5fcd71d9e11c230707d"
+  },
+  "code/upstream/scripts/six_area_required_cost/__init__.py": {
+    "repository": "analysis",
+    "path": "scripts/six_area_required_cost/__init__.py",
+    "sha256": "533030e6717ca64e45c5a5db668d3023715008608ae37e1a8669fa7245bb535c"
+  },
+  "code/upstream/scripts/six_area_required_cost/services.py": {
+    "repository": "analysis",
+    "path": "scripts/six_area_required_cost/services.py",
+    "sha256": "776df96141dc540131997dbc916ed7b467ae854e36162151ba1867946574d474"
+  },
+  "code/upstream/scripts/six_area_required_cost/sap.py": {
+    "repository": "analysis",
+    "path": "scripts/six_area_required_cost/sap.py",
+    "sha256": "af771af51df154294b69c8448544de6fc73ae4a2ff10d6b15d8e474d90701f5c"
+  },
+  "code/upstream/scripts/six_area_required_cost/repricing.py": {
+    "repository": "analysis",
+    "path": "scripts/six_area_required_cost/repricing.py",
+    "sha256": "89f30fa20d79e79b955245a75b41f4de51883690e1bc89b2c03f672006fb87da"
+  },
+  "code/upstream/scripts/six_area_required_cost/qa.py": {
+    "repository": "analysis",
+    "path": "scripts/six_area_required_cost/qa.py",
+    "sha256": "c8931bb4db52c5c03574f2171314422e4c849a089547824bb040b8546383c73a"
+  },
+  "code/upstream/scripts/six_area_required_cost/eligibility.py": {
+    "repository": "analysis",
+    "path": "scripts/six_area_required_cost/eligibility.py",
+    "sha256": "0f3b93de1b18952cbba15164ae0088dea157cec2a0fb3ccdb95218ea739ce7c0"
+  },
+  "code/upstream/scripts/six_area_required_cost/diagnostics.py": {
+    "repository": "analysis",
+    "path": "scripts/six_area_required_cost/diagnostics.py",
+    "sha256": "fafdf2ce43d152bf1ecdb7451f7099e805d4549cf38330cdb86ab0a17014b3ab"
+  },
+  "code/upstream/scripts/six_area_required_cost/artifacts.py": {
+    "repository": "analysis",
+    "path": "scripts/six_area_required_cost/artifacts.py",
+    "sha256": "6167566b5bf85b15576e3e250f8748f9e9ba15ab1f2b6d50f213b501c111c428"
+  },
+  "code/upstream/scripts/six_area_price_spine/__init__.py": {
+    "repository": "analysis",
+    "path": "scripts/six_area_price_spine/__init__.py",
+    "sha256": "94bf694cbf8d6a2f9fbc3f5b9ba573ecdf466d3cfff6ee8653a7e2a8218f8f99"
+  },
+  "code/upstream/scripts/six_area_price_spine/qa.py": {
+    "repository": "analysis",
+    "path": "scripts/six_area_price_spine/qa.py",
+    "sha256": "4b5c8344e703525a6fbe95bdf271fbcde052cb4548b15f042846baee33e6215d"
+  },
+  "code/upstream/scripts/six_area_price_spine/prices.py": {
+    "repository": "analysis",
+    "path": "scripts/six_area_price_spine/prices.py",
+    "sha256": "a74d99c48006da83bdded55feef26bac6efc8ea12f97c7af6395565b24dc2b44"
+  },
+  "code/upstream/scripts/six_area_price_spine/policy_oil.py": {
+    "repository": "analysis",
+    "path": "scripts/six_area_price_spine/policy_oil.py",
+    "sha256": "da1b3718b02547f75db07ce5a956dfa9479ed78659d43955303c553a00ff2461"
+  },
+  "code/upstream/scripts/six_area_price_spine/ofgem.py": {
+    "repository": "analysis",
+    "path": "scripts/six_area_price_spine/ofgem.py",
+    "sha256": "3d9037f4e4c8285fc224631f56ed837f312fc7bca91ff4bfa093d393e35febbb"
+  },
+  "code/upstream/scripts/six_area_price_spine/geography.py": {
+    "repository": "analysis",
+    "path": "scripts/six_area_price_spine/geography.py",
+    "sha256": "92de6ed32210963398f5488734a74252dddb021bf448a0e7a2ddcd1ead5dd28c"
+  },
+  "code/upstream/scripts/six_area_price_spine/carriers.py": {
+    "repository": "analysis",
+    "path": "scripts/six_area_price_spine/carriers.py",
+    "sha256": "cfc2333319b13f6f64407ab7fe2d369b2480b38fc018896662d27a55e92ed700"
+  },
+  "code/upstream/scripts/six_area_price_spine/artifacts.py": {
+    "repository": "analysis",
+    "path": "scripts/six_area_price_spine/artifacts.py",
+    "sha256": "3001f611bec2a28ad2fc34c618c83c18b723113a8434d17217f913ba8f8206d6"
+  },
+  "code/upstream/scripts/six_area_income_context/__init__.py": {
+    "repository": "analysis",
+    "path": "scripts/six_area_income_context/__init__.py",
+    "sha256": "3557cf7fca358ce22e4adb9d0d3804ff9083980956d46293e305f9aa62ae3ebc"
+  },
+  "code/upstream/scripts/six_area_income_context/qa.py": {
+    "repository": "analysis",
+    "path": "scripts/six_area_income_context/qa.py",
+    "sha256": "f8a766f9d5f15a99b7f5e83c41267c08d33b8fa3f916fef6eb3a783aa223d7a1"
+  },
+  "code/upstream/scripts/six_area_income_context/pipeline.py": {
+    "repository": "analysis",
+    "path": "scripts/six_area_income_context/pipeline.py",
+    "sha256": "ead0fe98eb8e12ba3749c87d165f543e80234c3157be3455771a2d503ab12798"
+  },
+  "code/upstream/scripts/six_area_income_context/inputs.py": {
+    "repository": "analysis",
+    "path": "scripts/six_area_income_context/inputs.py",
+    "sha256": "787475e39b2980e7cb0fec80dc30210e99b41099a1e5bc338dbf66cdbdc4b528"
+  },
+  "code/upstream/scripts/six_area_income_context/geography.py": {
+    "repository": "analysis",
+    "path": "scripts/six_area_income_context/geography.py",
+    "sha256": "d389279d9e9d79ca31ceda5edd2c221645c037688e806a67645737d295dd948e"
+  },
+  "code/upstream/scripts/six_area_income_context/config.py": {
+    "repository": "analysis",
+    "path": "scripts/six_area_income_context/config.py",
+    "sha256": "796e8eaac186d223159a4a34f74e468ff62f1729a809f58ecc67d14017775449"
+  },
+  "code/upstream/scripts/epc_foundation/config.py": {
+    "repository": "analysis",
+    "path": "scripts/epc_foundation/config.py",
+    "sha256": "368f86ff1e09b925f0d601d998cc42ffecb9393390800cd1cae5a17d6ff9ca9d"
+  },
+  "code/upstream/scripts/six_area_income_context/calibration.py": {
+    "repository": "analysis",
+    "path": "scripts/six_area_income_context/calibration.py",
+    "sha256": "d97b50bd3c6d4c2fc62a8d7d10b7eaa40522b22af400d16ff6411c0c4914af19"
+  },
+  "code/upstream/scripts/six_area_income_context/artifacts.py": {
+    "repository": "analysis",
+    "path": "scripts/six_area_income_context/artifacts.py",
+    "sha256": "99de92de06102805150d4e807388a2af01d206e493cc56d86ae21f734998e4d9"
+  },
+  "code/upstream/scripts/epc_foundation/__init__.py": {
+    "repository": "analysis",
+    "path": "scripts/epc_foundation/__init__.py",
+    "sha256": "6a58ccf4f99d32ca2fead4c43e8cc072fa2e36d4e13efd71a168c0dd0938bba4"
+  },
+  "code/upstream/scripts/epc_foundation/selection.py": {
+    "repository": "analysis",
+    "path": "scripts/epc_foundation/selection.py",
+    "sha256": "c2bf1a6c383930d428ef55b7f9b4d53ff840eb38d8204f32712e7d6e83b19376"
+  },
+  "code/upstream/scripts/epc_foundation/samples.py": {
+    "repository": "analysis",
+    "path": "scripts/epc_foundation/samples.py",
+    "sha256": "c9bf0474032caae80259176e749a6d0ada072420d9d0d026cab6cb76fafdb1b8"
+  },
+  "code/upstream/scripts/epc_foundation/normalise.py": {
+    "repository": "analysis",
+    "path": "scripts/epc_foundation/normalise.py",
+    "sha256": "515506796105fa8bb711a136beea2e11dd8dcee9bcbb6128bb34887342c84003"
+  },
+  "code/upstream/scripts/epc_foundation/io.py": {
+    "repository": "analysis",
+    "path": "scripts/epc_foundation/io.py",
+    "sha256": "29252749d09ad81bc677341419a0e7829b1ceefb5f385f230e89224ccef9b4a8"
+  },
+  "code/upstream/scripts/epc_foundation/identity.py": {
+    "repository": "analysis",
+    "path": "scripts/epc_foundation/identity.py",
+    "sha256": "547ec62613c907c1c8187590e8830e26ef55618cf520883dd9d9dbe10b6947d8"
+  },
+  "code/upstream/scripts/epc_foundation/geography.py": {
+    "repository": "analysis",
+    "path": "scripts/epc_foundation/geography.py",
+    "sha256": "52b8981856d7418767ebe9bcf8e1b444bf77f833d4862be97af09cd0d6219fe3"
+  },
+  "code/upstream/scripts/generate_paper1_area_context_tables.py": {
+    "repository": "writing",
+    "path": "scripts/generate_paper1_area_context_tables.py",
+    "sha256": "d69b82b3b06747fe43c8c1932e98c5b1924307f216959d7aed829fe815eed55e"
+  },
+  "code/upstream/materials/fuel_price_work/data/processed/epc_main_fuel_price_carrier_crosswalk.csv": {
+    "repository": "analysis",
+    "path": "materials/fuel_price_work/data/processed/epc_main_fuel_price_carrier_crosswalk.csv",
+    "sha256": "a09faa427a116cde1bc0e3501719e6b6c57130b46a7b5973ba6169253218ba7a"
+  },
+  "code/upstream/materials/fuel_price_work/data/processed/gsp_ofgem_region_crosswalk.csv": {
+    "repository": "analysis",
+    "path": "materials/fuel_price_work/data/processed/gsp_ofgem_region_crosswalk.csv",
+    "sha256": "14ff93110b3349f387ce62df6fc6e1224c77b35d87e574f209ef60fa49414231"
+  },
+  "code/upstream/materials/fuel_price_work/data/processed/six_area_price_source_catalog.csv": {
+    "repository": "analysis",
+    "path": "materials/fuel_price_work/data/processed/six_area_price_source_catalog.csv",
+    "sha256": "3b5088a15303d93974c18e0afac5c61593f2a3db37a2488cdd50e8c4d5df69fe"
+  },
+  "docs/methods/six_area_price_spine_methodology.md": {
+    "repository": "analysis",
+    "path": "materials/six_area_price_spine_methodology.md",
+    "sha256": "aea5520a30b31ca8b5c5a56786eb70dc040f313de2bcd5ff91d954e7a0f9babc"
+  },
+  "docs/methods/six_area_required_cost_methodology.md": {
+    "repository": "analysis",
+    "path": "materials/six_area_required_cost_methodology.md",
+    "sha256": "b6fefdfe89e07cba4c3e1d5d39692e4b00d7031b75e23e335a2f05a1a141fb5c"
+  },
+  "code/upstream/docs/paper1-price-space-revision-design-20260907.json": {
+    "repository": "analysis",
+    "path": "docs/paper1-price-space-revision-design-20260907.json",
+    "sha256": "60cc888df8fe498f7aeb5815d0ec5cb22548f27f2b50efb8e3bc1acd006dbe30"
+  },
+  "code/upstream/docs/paper1-hidden-membership-transition-design-20260911.json": {
+    "repository": "analysis",
+    "path": "docs/paper1-hidden-membership-transition-design-20260911.json",
+    "sha256": "8f40eb3d0f7c66897dbc9b9c1fdaa51024a237e8271c2e36eed9d9eeef72b319"
+  },
+  "docs/data_dictionaries/epc_data_dictionary.csv": {
+    "repository": "analysis",
+    "path": "outputs/epc_data_foundation_v1/run_20260717_03/qa/data_dictionary.csv",
+    "sha256": "99755b2b3120e6d76ba4a2fe0241ba7135b1d9661388c896c8234f63c91ea841"
+  },
+  "docs/data_dictionaries/price_data_dictionary.csv": {
+    "repository": "analysis",
+    "path": "outputs/six_area_price_spine_v1/run_20260729_05/qa/data_dictionary.csv",
+    "sha256": "2cef9c709291db64073e76f8492b4beded428d1185bff795304b6f96040218e8"
+  },
+  "docs/data_dictionaries/cost_data_dictionary.csv": {
+    "repository": "analysis",
+    "path": "outputs/six_area_required_cost_scenarios_v1/run_20260803_02/qa/data_dictionary.csv",
+    "sha256": "0f4160be427cfebd5cef6f63e6eb65c0c9ba87c97de7c7d174a9f565581f8d42"
+  },
+  "docs/data_dictionaries/risk_data_dictionary.csv": {
+    "repository": "analysis",
+    "path": "outputs/six_area_income_linked_risk_v2/run_20260904_01/qa/data_dictionary.csv",
+    "sha256": "9fb46ead4b0fdd82c7e14709944e00670fb812dba03548dc909ba09cb8201e63"
+  },
+  "docs/data_dictionaries/hidden_data_dictionary.csv": {
+    "repository": "analysis",
+    "path": "outputs/six_area_hidden_fuel_price_exposure_v2/run_20260904_01/qa/data_dictionary.csv",
+    "sha256": "d34d2cba0604314d5a51c0cbb3374c79bbfc56658d4b5c1866539017d27d8d5f"
+  },
+  "docs/data_dictionaries/price_corrected_data_dictionary.csv": {
+    "repository": "analysis",
+    "path": "outputs/six_area_price_spine_v2/run_20260907_01/qa/data_dictionary.csv",
+    "sha256": "2cef9c709291db64073e76f8492b4beded428d1185bff795304b6f96040218e8"
+  },
+  "docs/data_dictionaries/dynamic_data_dictionary.csv": {
+    "repository": "analysis",
+    "path": "outputs/six_area_dynamic_stress_response_v2/run_20260904_01/qa/data_dictionary.csv",
+    "sha256": "aefadc713d5c89b549412a4ab9a77da173b403b9bcb3e32f68739be70ceb7b86"
+  },
+  "docs/data_dictionaries/parametric_data_dictionary.csv": {
+    "repository": "analysis",
+    "path": "outputs/six_area_parametric_price_response_v2/run_20260904_01/qa/data_dictionary.csv",
+    "sha256": "5d5c157e9c02bd8a03a58a3871a6c2cc51b858347ecafe30320292981d2bde53"
+  },
+  "docs/data_dictionaries/coverage_data_dictionary.csv": {
+    "repository": "analysis",
+    "path": "outputs/six_area_risk_coverage_frontier_v2/run_20260904_01/qa/data_dictionary.csv",
+    "sha256": "aea7f17a31c8448b980cc83a666233d207d9ecc9ae3cf18f14463dfce061fc82"
+  },
+  "reference/tables/area_context_response.tex": {
+    "repository": "writing",
+    "path": "paper1/sections/tables/area_context_response.tex",
+    "sha256": "943ef5145809556f0041ae0a8762864c18b31daef43f165aa571bc54a52557e0"
+  },
+  "reference/tables/agreement_benchmark.tex": {
+    "repository": "writing",
+    "path": "paper1/supplementary/sections/tables/agreement_benchmark.tex",
+    "sha256": "65f649575f224710072f26fc2227af695f7d192e11ee82b08c031181d31f6b0b"
+  },
+  "reference/tables/canonical_block_decomposition.tex": {
+    "repository": "writing",
+    "path": "paper1/supplementary/sections/tables/canonical_block_decomposition.tex",
+    "sha256": "9e0d68b86b1849fa844e296f7c022233c52f162d18cd8905238f345a7ebaa8b7"
+  },
+  "reference/tables/canonical_classification_sensitivity.tex": {
+    "repository": "writing",
+    "path": "paper1/supplementary/sections/tables/canonical_classification_sensitivity.tex",
+    "sha256": "9ea1e762dc39740e293febd997f09bd3faa23f973c9b093cba0d6df3b2be2e4d"
+  },
+  "reference/tables/canonical_hidden_counts.tex": {
+    "repository": "writing",
+    "path": "paper1/supplementary/sections/tables/canonical_hidden_counts.tex",
+    "sha256": "adfed99f704fdccf06b40526cbfde4facae454b47d363ca4762a76dae4973cea"
+  },
+  "reference/tables/canonical_lad_eligibility.tex": {
+    "repository": "writing",
+    "path": "paper1/supplementary/sections/tables/canonical_lad_eligibility.tex",
+    "sha256": "dbf82195c18b7b98b5ef5e19cdcb4378fea0dca06b0633c5fdc741e402835908"
+  },
+  "reference/tables/canonical_lad_risk.tex": {
+    "repository": "writing",
+    "path": "paper1/supplementary/sections/tables/canonical_lad_risk.tex",
+    "sha256": "f7f89252478dba57db32d4102f882da56ece9e8b24b52784ed6d5cb857a8f770"
+  },
+  "reference/tables/canonical_mechanism_profiles.tex": {
+    "repository": "writing",
+    "path": "paper1/supplementary/sections/tables/canonical_mechanism_profiles.tex",
+    "sha256": "4fb287b699ba2602ebe70e50323d40aaf00aa2146e3034749737ab62e2fea046"
+  },
+  "reference/tables/canonical_oil_branch.tex": {
+    "repository": "writing",
+    "path": "paper1/supplementary/sections/tables/canonical_oil_branch.tex",
+    "sha256": "ed469123af9f3eca1e27d3a512201cde8715889c8b90fe48c688b1e54e56604c"
+  },
+  "reference/tables/canonical_scenario_response.tex": {
+    "repository": "writing",
+    "path": "paper1/supplementary/sections/tables/canonical_scenario_response.tex",
+    "sha256": "ebf4d6418a076a2dc4a0870c81e42719f92d7107c632539e4063d643610f3217"
+  },
+  "reference/tables/canonical_spatial_autocorrelation.tex": {
+    "repository": "writing",
+    "path": "paper1/supplementary/sections/tables/canonical_spatial_autocorrelation.tex",
+    "sha256": "067eeb0c6645af9a7b9d92d3e83c888279c0a46c581694c5a35354e1971ce82a"
+  },
+  "reference/tables/city_mechanism_profiles.tex": {
+    "repository": "writing",
+    "path": "paper1/supplementary/sections/tables/city_mechanism_profiles.tex",
+    "sha256": "960a925f58d234446547118aa18629a4b11d1ced1d59e457e4c9d72d46435031"
+  },
+  "reference/tables/city_price_transmission.tex": {
+    "repository": "writing",
+    "path": "paper1/supplementary/sections/tables/city_price_transmission.tex",
+    "sha256": "28c149df548125bf3da62126a0f494e7fcf7f1cf683fac34cca8c20e6d79dfb8"
+  },
+  "reference/tables/city_risk_conditioned.tex": {
+    "repository": "writing",
+    "path": "paper1/supplementary/sections/tables/city_risk_conditioned.tex",
+    "sha256": "bb2c49c169c22e797625746900224cbafa3a6f1d625955b6d9f4ed635ad1152a"
+  },
+  "reference/tables/dynamic_classified_population.tex": {
+    "repository": "writing",
+    "path": "paper1/supplementary/sections/tables/dynamic_classified_population.tex",
+    "sha256": "beec82a5752fcf7f66343c29716fb7d0830f700c5cd274f35d41191f30b9f2ef"
+  },
+  "reference/tables/dynamic_first_crossing.tex": {
+    "repository": "writing",
+    "path": "paper1/supplementary/sections/tables/dynamic_first_crossing.tex",
+    "sha256": "dee84ed3e68df4d959db69673d8e5dc8b534c4a127618bc4dffd88241e163697"
+  },
+  "reference/tables/dynamic_hidden_pathways.tex": {
+    "repository": "writing",
+    "path": "paper1/supplementary/sections/tables/dynamic_hidden_pathways.tex",
+    "sha256": "cec0e363622e89452a1dd620560ac2918c2d5a1a954b6054c034e7ada2ba495a"
+  },
+  "reference/tables/dynamic_hidden_visibility.tex": {
+    "repository": "writing",
+    "path": "paper1/supplementary/sections/tables/dynamic_hidden_visibility.tex",
+    "sha256": "0d69278696634a1be14fa50ebfe0795afd655a1d865b2cf09cff8dd2e124ae01"
+  },
+  "reference/tables/dynamic_price_grid.tex": {
+    "repository": "writing",
+    "path": "paper1/supplementary/sections/tables/dynamic_price_grid.tex",
+    "sha256": "adef30988c411f7e16dd0d472a8684a0667f5e53af6e38577f2fce9ae0371971"
+  },
+  "reference/tables/dynamic_quintile_response.tex": {
+    "repository": "writing",
+    "path": "paper1/supplementary/sections/tables/dynamic_quintile_response.tex",
+    "sha256": "aa14d769069ae097cf1200d0b461b252e095d9d780ab4ce664e257469833ad20"
+  },
+  "reference/tables/fpar_weight_sensitivity.tex": {
+    "repository": "writing",
+    "path": "paper1/supplementary/sections/tables/fpar_weight_sensitivity.tex",
+    "sha256": "d9f8c271c1985881bb82505211266cb295611c0c42148237a401869994a18d34"
+  },
+  "reference/tables/hidden_membership_transition_counts.tex": {
+    "repository": "writing",
+    "path": "paper1/supplementary/sections/tables/hidden_membership_transition_counts.tex",
+    "sha256": "809360dd4e14821b58711b39d03f50c903eab5dc11e7fbe6c2e23dff4acdf523"
+  },
+  "reference/tables/hidden_membership_transition_profiles.tex": {
+    "repository": "writing",
+    "path": "paper1/supplementary/sections/tables/hidden_membership_transition_profiles.tex",
+    "sha256": "2c6f106efe6d7747a59435822301132885bcdd53a97c723ca1566d603daf70af"
+  },
+  "reference/tables/income_context_sources.tex": {
+    "repository": "writing",
+    "path": "paper1/supplementary/sections/tables/income_context_sources.tex",
+    "sha256": "9e2a5f4eec0d0ccfc516f5862cf0af6ecbaf677c78ee748a90be7692751839d8"
+  },
+  "reference/tables/income_geography_conversion.tex": {
+    "repository": "writing",
+    "path": "paper1/supplementary/sections/tables/income_geography_conversion.tex",
+    "sha256": "bda6cf7a84b5aa9ada2953be0db3d3b7bc79e2cb5102aff890fbc389f736e9a8"
+  },
+  "reference/tables/income_mqd_fit_qa.tex": {
+    "repository": "writing",
+    "path": "paper1/supplementary/sections/tables/income_mqd_fit_qa.tex",
+    "sha256": "68e157ddec672108e8d098b4adcebdebfc0f6a5d08509763b09122d215d006a0"
+  },
+  "reference/tables/parametric_critical_multipliers.tex": {
+    "repository": "writing",
+    "path": "paper1/supplementary/sections/tables/parametric_critical_multipliers.tex",
+    "sha256": "6e509734fcc4745a01cd466f69010899d22c42b7675507fc723a9277f83de40c"
+  },
+  "reference/tables/price_context_coverage.tex": {
+    "repository": "writing",
+    "path": "paper1/supplementary/sections/tables/price_context_coverage.tex",
+    "sha256": "a9ef9abfe40cfef3dfca833dae2c2ad43f0e452f967d82c3690f43b73795c308"
+  },
+  "reference/tables/price_space_composition.tex": {
+    "repository": "writing",
+    "path": "paper1/supplementary/sections/tables/price_space_composition.tex",
+    "sha256": "8203577cf62022ebed95e6814b1dfadc58a2a29924750f9ea636411983e54305"
+  },
+  "reference/tables/price_space_scenarios.tex": {
+    "repository": "writing",
+    "path": "paper1/supplementary/sections/tables/price_space_scenarios.tex",
+    "sha256": "f037185a43759b43d91f1c948f834c74c9d1b700f1d6f4f126f9f3e0b1f6b03f"
+  },
+  "reference/tables/residual_income_fuel_poverty_comparison.tex": {
+    "repository": "writing",
+    "path": "paper1/supplementary/sections/tables/residual_income_fuel_poverty_comparison.tex",
+    "sha256": "aae61088ce64b32d66cad36bf4bb2dd3823b4b63cb28f6efaa8a90b61808484a"
+  },
+  "reference/tables/risk_coverage_frontier_full.tex": {
+    "repository": "writing",
+    "path": "paper1/supplementary/sections/tables/risk_coverage_frontier_full.tex",
+    "sha256": "c96933e18b0e773085c38a1d8d64f28f8d464069891c95dbfad810c095551e52"
+  },
+  "reference/tables/risk_coverage_frontier_groups.tex": {
+    "repository": "writing",
+    "path": "paper1/supplementary/sections/tables/risk_coverage_frontier_groups.tex",
+    "sha256": "8184a5eac5808975b6511db074c355915aba26e3a28807dee530772a98b299a9"
+  },
+  "reference/tables/risk_coverage_frontier_lad.tex": {
+    "repository": "writing",
+    "path": "paper1/supplementary/sections/tables/risk_coverage_frontier_lad.tex",
+    "sha256": "256652ed3e8635a57280bd89a0978a93fded0f5b24e468591a9b10ad1df80781"
+  },
+  "reference/values/price_space_values.tex": {
+    "repository": "writing",
+    "path": "paper1/sections/price_space_values.tex",
+    "sha256": "74608a1c0bc4da7bfbe7fd20512a306f015a530d074738d48e47f60a072ebe70"
+  },
+  "reference/values/membership_values.tex": {
+    "repository": "writing",
+    "path": "paper1/sections/membership_values.tex",
+    "sha256": "909b8c9a75a9ffb520a8d9b33cfd8f218074709f5a29be1722f408767526b557"
+  },
+  "code/upstream/materials/required_cost_work/data/processed/epc_hot_water_service_fuel_crosswalk.csv": {
+    "repository": "analysis",
+    "path": "materials/required_cost_work/data/processed/epc_hot_water_service_fuel_crosswalk.csv",
+    "sha256": "b23266757dc3643e263d017a908e8f1c56396664794b9a80e3689d52a49c9739"
+  },
+  "code/upstream/materials/required_cost_work/data/processed/required_cost_method_registry.csv": {
+    "repository": "analysis",
+    "path": "materials/required_cost_work/data/processed/required_cost_method_registry.csv",
+    "sha256": "274866c372b3ac2927f0187568a81fbac83a9b5a9bdd8438d5b5bd6c3e9aa69a"
+  },
+  "code/upstream/materials/income_linked_risk_work/data/processed/eligibility_reason_registry.csv": {
+    "repository": "analysis",
+    "path": "materials/income_linked_risk_work/data/processed/eligibility_reason_registry.csv",
+    "sha256": "349d8af921c758affb5d1f42feca2ab6b9b94bd819025de2883b00e9d0a5b564"
+  },
+  "code/upstream/materials/income_linked_risk_work/data/processed/income_anchor_registry.csv": {
+    "repository": "analysis",
+    "path": "materials/income_linked_risk_work/data/processed/income_anchor_registry.csv",
+    "sha256": "846b061a0fe44b5e2ffe8bd8fa1852c0e7f6778fb9e01d1eed4d8ab3f88261a5"
+  },
+  "code/upstream/materials/income_linked_risk_work/data/processed/metric_registry.csv": {
+    "repository": "analysis",
+    "path": "materials/income_linked_risk_work/data/processed/metric_registry.csv",
+    "sha256": "6afd7476f2dd9e88dd3b544fcfb2b907a26c7737403b43a03f908de42994635e"
+  },
+  "code/upstream/materials/income_linked_risk_work/data/processed/scenario_mixture_registry.csv": {
+    "repository": "analysis",
+    "path": "materials/income_linked_risk_work/data/processed/scenario_mixture_registry.csv",
+    "sha256": "9d05051dc356e3e3acb0ebd1a32db510ee5ef449244a16340e39a2eafacd17a2"
+  },
+  "code/upstream/materials/hidden_fuel_price_exposure_work/data/processed/built_form_registry.csv": {
+    "repository": "analysis",
+    "path": "materials/hidden_fuel_price_exposure_work/data/processed/built_form_registry.csv",
+    "sha256": "12e5346d04765b6863fcfbc59518be2914e29e2550e0636f45aa6bbc650013be"
+  },
+  "code/upstream/materials/hidden_fuel_price_exposure_work/data/processed/construction_age_registry.csv": {
+    "repository": "analysis",
+    "path": "materials/hidden_fuel_price_exposure_work/data/processed/construction_age_registry.csv",
+    "sha256": "a0c7aa7e0f519f4b444f32198073817ccf6f1b3f408392b60ed604c8bc637e03"
+  },
+  "code/upstream/materials/hidden_fuel_price_exposure_work/data/processed/construct_registry.csv": {
+    "repository": "analysis",
+    "path": "materials/hidden_fuel_price_exposure_work/data/processed/construct_registry.csv",
+    "sha256": "e2ad11253d77ea45594b4339d01893cd25368d2867e0c967918f0f02da0abdb5"
+  },
+  "code/upstream/materials/hidden_fuel_price_exposure_work/data/processed/epc_group_registry.csv": {
+    "repository": "analysis",
+    "path": "materials/hidden_fuel_price_exposure_work/data/processed/epc_group_registry.csv",
+    "sha256": "dbe69018f599c8284714e32013f60ddc3012545ceb482adadb0900138c18ae98"
+  },
+  "code/upstream/materials/hidden_fuel_price_exposure_work/data/processed/fabric_registry.csv": {
+    "repository": "analysis",
+    "path": "materials/hidden_fuel_price_exposure_work/data/processed/fabric_registry.csv",
+    "sha256": "988b739ec5cfb35ab68678f9317ca37dfdacfe29e47ebec5a25a090f6c155b92"
+  },
+  "code/upstream/materials/hidden_fuel_price_exposure_work/data/processed/mechanism_registry.csv": {
+    "repository": "analysis",
+    "path": "materials/hidden_fuel_price_exposure_work/data/processed/mechanism_registry.csv",
+    "sha256": "99a8b2c4c7f6cdc2646bcbba1b11799da7ecbff6847d740e3fab03812b271fad"
+  },
+  "code/upstream/materials/hidden_fuel_price_exposure_work/data/processed/property_type_registry.csv": {
+    "repository": "analysis",
+    "path": "materials/hidden_fuel_price_exposure_work/data/processed/property_type_registry.csv",
+    "sha256": "e3773d353225930d05f0870c4d19690466d925d38a7acf0da1834d6e5d93d8e6"
+  },
+  "code/upstream/materials/hidden_fuel_price_exposure_work/data/processed/sensitivity_registry.csv": {
+    "repository": "analysis",
+    "path": "materials/hidden_fuel_price_exposure_work/data/processed/sensitivity_registry.csv",
+    "sha256": "7d853a2784d9537dfbb88978ed14dcfd74f455016e1590a0e8ae12575e8a40ad"
+  },
+  "code/upstream/materials/hidden_fuel_price_exposure_work/data/processed/support_registry.csv": {
+    "repository": "analysis",
+    "path": "materials/hidden_fuel_price_exposure_work/data/processed/support_registry.csv",
+    "sha256": "87b23eef385ce6f032dcde9261df2bdd59617c1d07431d7f46409f7ffdcded2b"
+  },
+  "code/upstream/materials/hidden_fuel_price_exposure_work/data/processed/tenure_proxy_registry.csv": {
+    "repository": "analysis",
+    "path": "materials/hidden_fuel_price_exposure_work/data/processed/tenure_proxy_registry.csv",
+    "sha256": "676a38df1b788faf9e7aa9db981e7e516272aafb20f9a8b3f185c96548bce7a1"
+  },
+  "code/upstream/materials/hidden_fuel_price_exposure_work/data/processed/threshold_registry.csv": {
+    "repository": "analysis",
+    "path": "materials/hidden_fuel_price_exposure_work/data/processed/threshold_registry.csv",
+    "sha256": "02db8bb0e4eb6bf46944a08dea5d5256a38fbaefe0841feee57f2902f941f9b5"
+  },
+  "code/upstream/scratch/mqd_independent_v1/build_full_coverage_income.py": {
+    "repository": "analysis",
+    "path": "scratch/mqd_independent_v1/build_full_coverage_income.py",
+    "sha256": "520d20c6f47e3f3026311aa364153c520ea6db97caf189c8754346ab56c8646a"
+  },
+  "code/upstream/scratch/mqd_independent_v1/evaluate_dagum_tail_constraints.py": {
+    "repository": "analysis",
+    "path": "scratch/mqd_independent_v1/evaluate_dagum_tail_constraints.py",
+    "sha256": "b641d074c9f34ad336a2995acc8eac0340d427d1a802cce7b98dd16a737e1c8a"
+  },
+  "code/upstream/scratch/mqd_independent_v1/evaluate_gb2_tail_constraints.py": {
+    "repository": "analysis",
+    "path": "scratch/mqd_independent_v1/evaluate_gb2_tail_constraints.py",
+    "sha256": "9a43efb5c2af1b3f5c45effa5e833200ba0dbf54daf086e23ef379c1a85941fc"
+  },
+  "code/upstream/scratch/mqd_independent_v1/mqd_fit_independent.py": {
+    "repository": "analysis",
+    "path": "scratch/mqd_independent_v1/mqd_fit_independent.py",
+    "sha256": "c60b6725604e948e27595a78e49d7a1c294f28945f28577d7ea7e2763afc587c"
+  },
+  "code/upstream/scratch/mqd_independent_v1/summarise_tail_buffer_sensitivity.py": {
+    "repository": "analysis",
+    "path": "scratch/mqd_independent_v1/summarise_tail_buffer_sensitivity.py",
+    "sha256": "3af6d89a6d5018cdf18a57d9dbe04d09f7c493e249c9d59f719f3553f3508c41"
+  },
+  "code/upstream/scratch/mqd_independent_v1/test_mqd_fit_independent.py": {
+    "repository": "analysis",
+    "path": "scratch/mqd_independent_v1/test_mqd_fit_independent.py",
+    "sha256": "e8b804538b5ce3adac2b8d27f9798afa9bb0e2b045348cdf660be29a30677552"
+  },
+  "code/upstream/scratch/mqd_independent_v1/validate_full_coverage_income.py": {
+    "repository": "analysis",
+    "path": "scratch/mqd_independent_v1/validate_full_coverage_income.py",
+    "sha256": "347c204d4dfea2dde00c4b0fc98a0b068ec26220c593f2866acc7e1efeabff43"
+  },
+  "code/upstream/scratch/mqd_independent_v1/validate_results_independent.py": {
+    "repository": "analysis",
+    "path": "scratch/mqd_independent_v1/validate_results_independent.py",
+    "sha256": "4791d0acfd897738902842c910ea8733b4c42e96dad146d2c41debdc598a37d2"
+  },
+  "code/upstream/scripts/build_six_area_income_context.py": {
+    "repository": "analysis",
+    "path": "scripts/build_six_area_income_context.py",
+    "sha256": "7e5380b575f4d04f56f2547e4d9fdee92e7dc2eb0b7432f665c3417789847aba"
+  },
+  "code/upstream/scripts/validate_six_area_income_context.py": {
+    "repository": "analysis",
+    "path": "scripts/validate_six_area_income_context.py",
+    "sha256": "63f3a53acc097776dfd5a3ab6ceee44c3dea4dd2107d7fc01af1f12267d52d3a"
+  },
+  "data/analysis/income/lsoa_income_context.csv": {
+    "repository": "analysis",
+    "path": "outputs/six_area_income_context_v2/run_20260904_02/analytical/lsoa_income_context.csv",
+    "sha256": "82d83b5068492297afd7792f7cad05c33856aa3748ad00cfd8534f9d4c00bff5"
+  },
+  "data/analysis/income/lsoa_income_distribution_components.csv": {
+    "repository": "analysis",
+    "path": "outputs/six_area_income_context_v2/run_20260904_02/analytical/lsoa_income_distribution_components.csv",
+    "sha256": "8f950762533ba93dcfbc1c0d65a6ae7fcba85be00ac420373a9356ed532820e4"
+  },
+  "code/upstream/docs/superpowers/specs/2026-07-30-six-area-required-cost-scenario-repricing-design.md": {
+    "repository": "analysis",
+    "path": "docs/superpowers/specs/2026-07-30-six-area-required-cost-scenario-repricing-design.md",
+    "sha256": "f606528a40e3ad13befe25ee3e7c2662bb93430de3d9f746cd09e45818f628a4"
+  },
+  "code/upstream/docs/superpowers/specs/2026-09-04-six-area-mqd-income-risk-rebuild-design.md": {
+    "repository": "analysis",
+    "path": "docs/superpowers/specs/2026-09-04-six-area-mqd-income-risk-rebuild-design.md",
+    "sha256": "a9f4d4b45abaa9acd741a3826ee4746b1ce8b8c10a377e17adbf12d7ef732911"
+  }
+}

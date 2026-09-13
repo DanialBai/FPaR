@@ -1,0 +1,10 @@
+source_value_normalized,target_group,interpretation,review_status
+detached,detached,EPC built form,reviewed
+semi-detached,semi_detached,EPC built form,reviewed
+mid-terrace,terrace,EPC built form,reviewed
+end-terrace,terrace,EPC built form,reviewed
+enclosed mid-terrace,enclosed_terrace,EPC built form retained separately,reviewed
+enclosed end-terrace,enclosed_terrace,EPC built form retained separately,reviewed
+not recorded,unknown,explicitly unrecorded,reviewed
+unknown,unknown,explicit unknown,reviewed
+<missing>,unknown,missing source value,reviewed

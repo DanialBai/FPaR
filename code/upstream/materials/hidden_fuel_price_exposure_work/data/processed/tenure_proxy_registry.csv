@@ -1,0 +1,6 @@
+source_value_normalized,target_group,interpretation,review_status
+owner-occupied,owner_occupied,EPC tenure proxy not legal tenure,reviewed
+rented (private),private_rented,EPC tenure proxy not legal tenure,reviewed
+rented (social),social_rented,EPC tenure proxy not legal tenure,reviewed
+unknown,unknown,explicit unknown,reviewed
+<missing>,unknown,missing source value,reviewed

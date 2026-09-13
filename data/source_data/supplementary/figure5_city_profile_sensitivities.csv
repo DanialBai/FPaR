@@ -1,0 +1,613 @@
+sensitivity,ladnm,group,variable,mean,n_lsoa,n_msoa,boundary_count
+all_assessable,Birmingham,comparison,average_income,29795.0598707603,453,113,0
+all_assessable,Birmingham,comparison,lower_income,12057.2885909024,453,113,0
+all_assessable,Birmingham,comparison,home_size,81.8829254442604,453,113,0
+all_assessable,Birmingham,comparison,low_efficiency,0.146692774789067,453,113,0
+all_assessable,Birmingham,comparison,private_renting,0.156648306720827,453,113,0
+all_assessable,Birmingham,comparison,flats,0.274033905258689,453,113,0
+all_assessable,Birmingham,comparison,efficiency_gate,0.577392246875991,453,113,0
+all_assessable,Birmingham,comparison,income_spread,1.41304018283936,453,113,0
+all_assessable,Birmingham,comparison,risk,0.18097674530182,453,113,0
+all_assessable,Birmingham,hidden,average_income,26105.1517190964,39,25,0
+all_assessable,Birmingham,hidden,lower_income,7628.69225712359,39,25,0
+all_assessable,Birmingham,hidden,home_size,102.861465557982,39,25,0
+all_assessable,Birmingham,hidden,low_efficiency,0.228913608921513,39,25,0
+all_assessable,Birmingham,hidden,private_renting,0.217949384502204,39,25,0
+all_assessable,Birmingham,hidden,flats,0.260383566925629,39,25,0
+all_assessable,Birmingham,hidden,efficiency_gate,0.699351716392571,39,25,0
+all_assessable,Birmingham,hidden,income_spread,1.82681127667379,39,25,0
+all_assessable,Birmingham,hidden,risk,0.375631256145919,39,25,0
+all_assessable,Birmingham,visible,average_income,21275.6165786544,125,42,0
+all_assessable,Birmingham,visible,lower_income,7047.35599912882,125,42,0
+all_assessable,Birmingham,visible,home_size,90.9301802124424,125,42,0
+all_assessable,Birmingham,visible,low_efficiency,0.23743770519779,125,42,0
+all_assessable,Birmingham,visible,private_renting,0.288701188664223,125,42,0
+all_assessable,Birmingham,visible,flats,0.182233583094355,125,42,0
+all_assessable,Birmingham,visible,efficiency_gate,0.729637699941825,125,42,0
+all_assessable,Birmingham,visible,income_spread,1.68324234802842,125,42,0
+all_assessable,Birmingham,visible,risk,0.391927571784323,125,42,0
+all_assessable,"Bristol, City of",comparison,average_income,34982.9574461617,161,48,0
+all_assessable,"Bristol, City of",comparison,lower_income,14940.9173075047,161,48,0
+all_assessable,"Bristol, City of",comparison,home_size,83.4936436928795,161,48,0
+all_assessable,"Bristol, City of",comparison,low_efficiency,0.114353858636117,161,48,0
+all_assessable,"Bristol, City of",comparison,private_renting,0.208157321566755,161,48,0
+all_assessable,"Bristol, City of",comparison,flats,0.307692916328806,161,48,0
+all_assessable,"Bristol, City of",comparison,efficiency_gate,0.508675414029532,161,48,0
+all_assessable,"Bristol, City of",comparison,income_spread,1.32741466315146,161,48,0
+all_assessable,"Bristol, City of",comparison,risk,0.136810626377293,161,48,0
+all_assessable,"Bristol, City of",hidden,average_income,37083.2373258095,38,23,0
+all_assessable,"Bristol, City of",hidden,lower_income,11611.1318592704,38,23,0
+all_assessable,"Bristol, City of",hidden,home_size,100.50601247268,38,23,0
+all_assessable,"Bristol, City of",hidden,low_efficiency,0.180684717242295,38,23,0
+all_assessable,"Bristol, City of",hidden,private_renting,0.293589750722898,38,23,0
+all_assessable,"Bristol, City of",hidden,flats,0.438807372629066,38,23,0
+all_assessable,"Bristol, City of",hidden,efficiency_gate,0.603985274521652,38,23,0
+all_assessable,"Bristol, City of",hidden,income_spread,1.75715814443931,38,23,0
+all_assessable,"Bristol, City of",hidden,risk,0.21003218320172,38,23,0
+all_assessable,"Bristol, City of",visible,average_income,32450.7687525008,29,13,0
+all_assessable,"Bristol, City of",visible,lower_income,7017.39144086497,29,13,0
+all_assessable,"Bristol, City of",visible,home_size,82.8970769330439,29,13,0
+all_assessable,"Bristol, City of",visible,low_efficiency,0.161566558228911,29,13,0
+all_assessable,"Bristol, City of",visible,private_renting,0.476545984436291,29,13,0
+all_assessable,"Bristol, City of",visible,flats,0.66340040397187,29,13,0
+all_assessable,"Bristol, City of",visible,efficiency_gate,0.602397327806469,29,13,0
+all_assessable,"Bristol, City of",visible,income_spread,2.27251555609005,29,13,0
+all_assessable,"Bristol, City of",visible,risk,0.3483712509475,29,13,0
+all_assessable,Liverpool,comparison,average_income,29196.3857471778,201,54,0
+all_assessable,Liverpool,comparison,lower_income,12309.391337084,201,54,0
+all_assessable,Liverpool,comparison,home_size,84.8267944566591,201,54,0
+all_assessable,Liverpool,comparison,low_efficiency,0.113836187438003,201,54,0
+all_assessable,Liverpool,comparison,private_renting,0.15918102085272,201,54,0
+all_assessable,Liverpool,comparison,flats,0.22671876121026,201,54,0
+all_assessable,Liverpool,comparison,efficiency_gate,0.467219502658827,201,54,0
+all_assessable,Liverpool,comparison,income_spread,1.3474980971184,201,54,0
+all_assessable,Liverpool,comparison,risk,0.172495501147236,201,54,0
+all_assessable,Liverpool,hidden,average_income,28622.2053202042,24,15,0
+all_assessable,Liverpool,hidden,lower_income,8734.28137492951,24,15,0
+all_assessable,Liverpool,hidden,home_size,96.9084088483745,24,15,0
+all_assessable,Liverpool,hidden,low_efficiency,0.148903183688118,24,15,0
+all_assessable,Liverpool,hidden,private_renting,0.237819913254649,24,15,0
+all_assessable,Liverpool,hidden,flats,0.400739957089267,24,15,0
+all_assessable,Liverpool,hidden,efficiency_gate,0.496729645204441,24,15,0
+all_assessable,Liverpool,hidden,income_spread,1.84725921376563,24,15,0
+all_assessable,Liverpool,hidden,risk,0.27798902059237,24,15,0
+all_assessable,Liverpool,visible,average_income,23557.9400839314,52,21,0
+all_assessable,Liverpool,visible,lower_income,7101.86261214667,52,21,0
+all_assessable,Liverpool,visible,home_size,85.0492924539431,52,21,0
+all_assessable,Liverpool,visible,low_efficiency,0.142005128954253,52,21,0
+all_assessable,Liverpool,visible,private_renting,0.398789924266429,52,21,0
+all_assessable,Liverpool,visible,flats,0.278976595034568,52,21,0
+all_assessable,Liverpool,visible,efficiency_gate,0.560037004820079,52,21,0
+all_assessable,Liverpool,visible,income_spread,1.79316931489306,52,21,0
+all_assessable,Liverpool,visible,risk,0.323807712777578,52,21,0
+all_assessable,Manchester,comparison,average_income,31345.9395084833,186,51,0
+all_assessable,Manchester,comparison,lower_income,12006.4695547763,186,51,0
+all_assessable,Manchester,comparison,home_size,78.2683174393252,186,51,0
+all_assessable,Manchester,comparison,low_efficiency,0.0820214777528797,186,51,0
+all_assessable,Manchester,comparison,private_renting,0.237457704727284,186,51,0
+all_assessable,Manchester,comparison,flats,0.398681996370541,186,51,0
+all_assessable,Manchester,comparison,efficiency_gate,0.381844541229038,186,51,0
+all_assessable,Manchester,comparison,income_spread,1.47410060527509,186,51,0
+all_assessable,Manchester,comparison,risk,0.154033577341964,186,51,0
+all_assessable,Manchester,hidden,average_income,25849.8553733676,33,19,0
+all_assessable,Manchester,hidden,lower_income,7150.75085102368,33,19,0
+all_assessable,Manchester,hidden,home_size,84.0358872316867,33,19,0
+all_assessable,Manchester,hidden,low_efficiency,0.134734903685601,33,19,0
+all_assessable,Manchester,hidden,private_renting,0.337536689352706,33,19,0
+all_assessable,Manchester,hidden,flats,0.354115189943209,33,19,0
+all_assessable,Manchester,hidden,efficiency_gate,0.498151328429518,33,19,0
+all_assessable,Manchester,hidden,income_spread,1.91412839456133,33,19,0
+all_assessable,Manchester,hidden,risk,0.290866016680277,33,19,0
+all_assessable,Manchester,visible,average_income,24015.7094649855,41,21,0
+all_assessable,Manchester,visible,lower_income,6699.92889711489,41,21,0
+all_assessable,Manchester,visible,home_size,84.7749341662139,41,21,0
+all_assessable,Manchester,visible,low_efficiency,0.146446400560273,41,21,0
+all_assessable,Manchester,visible,private_renting,0.420953617969957,41,21,0
+all_assessable,Manchester,visible,flats,0.227170301866247,41,21,0
+all_assessable,Manchester,visible,efficiency_gate,0.615222536609123,41,21,0
+all_assessable,Manchester,visible,income_spread,1.9000005057601,41,21,0
+all_assessable,Manchester,visible,risk,0.350758218700098,41,21,0
+all_assessable,Solihull,comparison,average_income,36221.1954035189,74,26,0
+all_assessable,Solihull,comparison,lower_income,15522.2185698706,74,26,0
+all_assessable,Solihull,comparison,home_size,95.6454949963176,74,26,0
+all_assessable,Solihull,comparison,low_efficiency,0.119420801764122,74,26,0
+all_assessable,Solihull,comparison,private_renting,0.118763694313531,74,26,0
+all_assessable,Solihull,comparison,flats,0.17946160202012,74,26,0
+all_assessable,Solihull,comparison,efficiency_gate,0.557546736575445,74,26,0
+all_assessable,Solihull,comparison,income_spread,1.33007249274518,74,26,0
+all_assessable,Solihull,comparison,risk,0.151375299406085,74,26,0
+all_assessable,Solihull,hidden,average_income,38666.6215259423,26,14,0
+all_assessable,Solihull,hidden,lower_income,14379.703669946,26,14,0
+all_assessable,Solihull,hidden,home_size,128.937587887749,26,14,0
+all_assessable,Solihull,hidden,low_efficiency,0.168555926142119,26,14,0
+all_assessable,Solihull,hidden,private_renting,0.113426516567535,26,14,0
+all_assessable,Solihull,hidden,flats,0.115930291935596,26,14,0
+all_assessable,Solihull,hidden,efficiency_gate,0.662147483165063,26,14,0
+all_assessable,Solihull,hidden,income_spread,1.50443270460288,26,14,0
+all_assessable,Solihull,hidden,risk,0.209602082595435,26,14,0
+all_assessable,Solihull,visible,average_income,28716.2053138807,8,8,0
+all_assessable,Solihull,visible,lower_income,11013.3311785039,8,8,0
+all_assessable,Solihull,visible,home_size,85.4463379987082,8,8,0
+all_assessable,Solihull,visible,low_efficiency,0.116444405001514,8,8,0
+all_assessable,Solihull,visible,private_renting,0.133765938400644,8,8,0
+all_assessable,Solihull,visible,flats,0.23686018404806,8,8,0
+all_assessable,Solihull,visible,efficiency_gate,0.547995125904852,8,8,0
+all_assessable,Solihull,visible,income_spread,1.46602947498069,8,8,0
+all_assessable,Solihull,visible,risk,0.193515851727444,8,8,0
+all_assessable,Westminster,comparison,average_income,42213.9906996544,56,20,21
+all_assessable,Westminster,comparison,lower_income,10880.0606994683,56,20,21
+all_assessable,Westminster,comparison,home_size,73.2497589769226,56,20,21
+all_assessable,Westminster,comparison,low_efficiency,0.0810286632664278,56,20,21
+all_assessable,Westminster,comparison,private_renting,0.393139152586607,56,20,21
+all_assessable,Westminster,comparison,flats,0.890136850659051,56,20,21
+all_assessable,Westminster,comparison,efficiency_gate,0.377837685549376,56,20,21
+all_assessable,Westminster,comparison,income_spread,1.92647401048959,56,20,21
+all_assessable,Westminster,comparison,risk,0.146714611192177,56,20,21
+all_assessable,Westminster,hidden,average_income,51412.6573341349,22,11,19
+all_assessable,Westminster,hidden,lower_income,8318.56930017698,22,11,19
+all_assessable,Westminster,hidden,home_size,117.868959626245,22,11,19
+all_assessable,Westminster,hidden,low_efficiency,0.127424879861149,22,11,19
+all_assessable,Westminster,hidden,private_renting,0.403859820684046,22,11,19
+all_assessable,Westminster,hidden,flats,0.717848338280974,22,11,19
+all_assessable,Westminster,hidden,efficiency_gate,0.5242263428389,22,11,19
+all_assessable,Westminster,hidden,income_spread,2.45589921814539,22,11,19
+all_assessable,Westminster,hidden,risk,0.291660399998752,22,11,19
+all_assessable,Westminster,visible,average_income,62384.7536886948,4,3,4
+all_assessable,Westminster,visible,lower_income,8782.4915180737,4,3,4
+all_assessable,Westminster,visible,home_size,124.670792481265,4,3,4
+all_assessable,Westminster,visible,low_efficiency,0.121829967445319,4,3,4
+all_assessable,Westminster,visible,private_renting,0.439417487588637,4,3,4
+all_assessable,Westminster,visible,flats,0.740954897365379,4,3,4
+all_assessable,Westminster,visible,efficiency_gate,0.466162459366687,4,3,4
+all_assessable,Westminster,visible,income_spread,2.62332619324217,4,3,4
+all_assessable,Westminster,visible,risk,0.274789203767605,4,3,4
+high_support,Birmingham,comparison,average_income,29888.9611656234,444,113,0
+high_support,Birmingham,comparison,lower_income,12118.8732417559,444,113,0
+high_support,Birmingham,comparison,home_size,82.0480876978223,444,113,0
+high_support,Birmingham,comparison,low_efficiency,0.147876282302198,444,113,0
+high_support,Birmingham,comparison,private_renting,0.156082871182463,444,113,0
+high_support,Birmingham,comparison,flats,0.269298225609592,444,113,0
+high_support,Birmingham,comparison,efficiency_gate,0.581551361859872,444,113,0
+high_support,Birmingham,comparison,income_spread,1.40996169584824,444,113,0
+high_support,Birmingham,comparison,risk,0.180910964748463,444,113,0
+high_support,Birmingham,hidden,average_income,25826.9129004842,38,25,0
+high_support,Birmingham,hidden,lower_income,7575.01377930418,38,25,0
+high_support,Birmingham,hidden,home_size,102.386952605654,38,25,0
+high_support,Birmingham,hidden,low_efficiency,0.231379460008773,38,25,0
+high_support,Birmingham,hidden,private_renting,0.218421736725947,38,25,0
+high_support,Birmingham,hidden,flats,0.258414416907734,38,25,0
+high_support,Birmingham,hidden,efficiency_gate,0.702114493213872,38,25,0
+high_support,Birmingham,hidden,income_spread,1.82320394816088,38,25,0
+high_support,Birmingham,hidden,risk,0.377495150566788,38,25,0
+high_support,Birmingham,visible,average_income,21304.6561227877,123,41,0
+high_support,Birmingham,visible,lower_income,7055.1154375324,123,41,0
+high_support,Birmingham,visible,home_size,90.9512890036249,123,41,0
+high_support,Birmingham,visible,low_efficiency,0.238512909905363,123,41,0
+high_support,Birmingham,visible,private_renting,0.287514835125173,123,41,0
+high_support,Birmingham,visible,flats,0.180156440767433,123,41,0
+high_support,Birmingham,visible,efficiency_gate,0.732317801878083,123,41,0
+high_support,Birmingham,visible,income_spread,1.68413077773319,123,41,0
+high_support,Birmingham,visible,risk,0.392811575328188,123,41,0
+high_support,"Bristol, City of",comparison,average_income,35056.9921788207,154,48,0
+high_support,"Bristol, City of",comparison,lower_income,14955.1466740818,154,48,0
+high_support,"Bristol, City of",comparison,home_size,83.6115940971386,154,48,0
+high_support,"Bristol, City of",comparison,low_efficiency,0.114529804698231,154,48,0
+high_support,"Bristol, City of",comparison,private_renting,0.210242381641351,154,48,0
+high_support,"Bristol, City of",comparison,flats,0.301615484277576,154,48,0
+high_support,"Bristol, City of",comparison,efficiency_gate,0.511152386225042,154,48,0
+high_support,"Bristol, City of",comparison,income_spread,1.3297140653534,154,48,0
+high_support,"Bristol, City of",comparison,risk,0.13694819476095,154,48,0
+high_support,"Bristol, City of",hidden,average_income,38175.442185222,35,23,0
+high_support,"Bristol, City of",hidden,lower_income,12041.7151294508,35,23,0
+high_support,"Bristol, City of",hidden,home_size,102.702346934963,35,23,0
+high_support,"Bristol, City of",hidden,low_efficiency,0.184392783841669,35,23,0
+high_support,"Bristol, City of",hidden,private_renting,0.291310343548497,35,23,0
+high_support,"Bristol, City of",hidden,flats,0.429248945260075,35,23,0
+high_support,"Bristol, City of",hidden,efficiency_gate,0.619152168438298,35,23,0
+high_support,"Bristol, City of",hidden,income_spread,1.74517968038264,35,23,0
+high_support,"Bristol, City of",hidden,risk,0.206644453689747,35,23,0
+high_support,"Bristol, City of",visible,average_income,32854.4780319113,27,12,0
+high_support,"Bristol, City of",visible,lower_income,7289.08313720139,27,12,0
+high_support,"Bristol, City of",visible,home_size,84.0230599635839,27,12,0
+high_support,"Bristol, City of",visible,low_efficiency,0.159445906076624,27,12,0
+high_support,"Bristol, City of",visible,private_renting,0.481311361115803,27,12,0
+high_support,"Bristol, City of",visible,flats,0.651972273018741,27,12,0
+high_support,"Bristol, City of",visible,efficiency_gate,0.610899611466596,27,12,0
+high_support,"Bristol, City of",visible,income_spread,2.2286351183357,27,12,0
+high_support,"Bristol, City of",visible,risk,0.340054703801318,27,12,0
+high_support,Liverpool,comparison,average_income,29204.274084516,198,54,0
+high_support,Liverpool,comparison,lower_income,12380.2061140541,198,54,0
+high_support,Liverpool,comparison,home_size,85.1650285086447,198,54,0
+high_support,Liverpool,comparison,low_efficiency,0.114705828051752,198,54,0
+high_support,Liverpool,comparison,private_renting,0.15716887291498,198,54,0
+high_support,Liverpool,comparison,flats,0.217883258550892,198,54,0
+high_support,Liverpool,comparison,efficiency_gate,0.471660449174775,198,54,0
+high_support,Liverpool,comparison,income_spread,1.33975174196005,198,54,0
+high_support,Liverpool,comparison,risk,0.172998918332161,198,54,0
+high_support,Liverpool,hidden,average_income,29299.5133362986,21,15,0
+high_support,Liverpool,hidden,lower_income,9305.46599854017,21,15,0
+high_support,Liverpool,hidden,home_size,101.360194904538,21,15,0
+high_support,Liverpool,hidden,low_efficiency,0.159655753351356,21,15,0
+high_support,Liverpool,hidden,private_renting,0.22325328468711,21,15,0
+high_support,Liverpool,hidden,flats,0.35293754253981,21,15,0
+high_support,Liverpool,hidden,efficiency_gate,0.527313861367254,21,15,0
+high_support,Liverpool,hidden,income_spread,1.78884331516143,21,15,0
+high_support,Liverpool,hidden,risk,0.279046181746539,21,15,0
+high_support,Liverpool,visible,average_income,23493.9355528169,51,21,0
+high_support,Liverpool,visible,lower_income,7191.03169417191,51,21,0
+high_support,Liverpool,visible,home_size,85.2378703808475,51,21,0
+high_support,Liverpool,visible,low_efficiency,0.141832161947846,51,21,0
+high_support,Liverpool,visible,private_renting,0.395792611162594,51,21,0
+high_support,Liverpool,visible,flats,0.266094755462243,51,21,0
+high_support,Liverpool,visible,efficiency_gate,0.563725949494075,51,21,0
+high_support,Liverpool,visible,income_spread,1.76789152385793,51,21,0
+high_support,Liverpool,visible,risk,0.320266958222144,51,21,0
+high_support,Manchester,comparison,average_income,31263.2908997113,179,51,0
+high_support,Manchester,comparison,lower_income,11992.1702977636,179,51,0
+high_support,Manchester,comparison,home_size,78.4974426833365,179,51,0
+high_support,Manchester,comparison,low_efficiency,0.0838947525613189,179,51,0
+high_support,Manchester,comparison,private_renting,0.234361867735149,179,51,0
+high_support,Manchester,comparison,flats,0.391887229350853,179,51,0
+high_support,Manchester,comparison,efficiency_gate,0.389184066243135,179,51,0
+high_support,Manchester,comparison,income_spread,1.47210905190724,179,51,0
+high_support,Manchester,comparison,risk,0.155568637555626,179,51,0
+high_support,Manchester,hidden,average_income,25820.0649001717,32,19,0
+high_support,Manchester,hidden,lower_income,7240.01734298575,32,19,0
+high_support,Manchester,hidden,home_size,84.2506325247116,32,19,0
+high_support,Manchester,hidden,low_efficiency,0.132044738510949,32,19,0
+high_support,Manchester,hidden,private_renting,0.328861524775104,32,19,0
+high_support,Manchester,hidden,flats,0.342310627168367,32,19,0
+high_support,Manchester,hidden,efficiency_gate,0.495678336622751,32,19,0
+high_support,Manchester,hidden,income_spread,1.89566821649896,32,19,0
+high_support,Manchester,hidden,risk,0.286586099369382,32,19,0
+high_support,Manchester,visible,average_income,23991.6502551406,40,21,0
+high_support,Manchester,visible,lower_income,6768.90114555941,40,21,0
+high_support,Manchester,visible,home_size,84.4089301618787,40,21,0
+high_support,Manchester,visible,low_efficiency,0.1476547303856,40,21,0
+high_support,Manchester,visible,private_renting,0.41543972257015,40,21,0
+high_support,Manchester,visible,flats,0.224075974507242,40,21,0
+high_support,Manchester,visible,efficiency_gate,0.616735175496049,40,21,0
+high_support,Manchester,visible,income_spread,1.88443543108612,40,21,0
+high_support,Manchester,visible,risk,0.345731728105692,40,21,0
+high_support,Solihull,comparison,average_income,36221.1954035189,74,26,0
+high_support,Solihull,comparison,lower_income,15522.2185698706,74,26,0
+high_support,Solihull,comparison,home_size,95.6454949963176,74,26,0
+high_support,Solihull,comparison,low_efficiency,0.119420801764122,74,26,0
+high_support,Solihull,comparison,private_renting,0.118763694313531,74,26,0
+high_support,Solihull,comparison,flats,0.17946160202012,74,26,0
+high_support,Solihull,comparison,efficiency_gate,0.557546736575445,74,26,0
+high_support,Solihull,comparison,income_spread,1.33007249274518,74,26,0
+high_support,Solihull,comparison,risk,0.151375299406085,74,26,0
+high_support,Solihull,hidden,average_income,38666.6215259423,26,14,0
+high_support,Solihull,hidden,lower_income,14379.703669946,26,14,0
+high_support,Solihull,hidden,home_size,128.937587887749,26,14,0
+high_support,Solihull,hidden,low_efficiency,0.168555926142119,26,14,0
+high_support,Solihull,hidden,private_renting,0.113426516567535,26,14,0
+high_support,Solihull,hidden,flats,0.115930291935596,26,14,0
+high_support,Solihull,hidden,efficiency_gate,0.662147483165063,26,14,0
+high_support,Solihull,hidden,income_spread,1.50443270460288,26,14,0
+high_support,Solihull,hidden,risk,0.209602082595435,26,14,0
+high_support,Solihull,visible,average_income,28438.7647791572,6,6,0
+high_support,Solihull,visible,lower_income,10919.9853541996,6,6,0
+high_support,Solihull,visible,home_size,82.4415267056689,6,6,0
+high_support,Solihull,visible,low_efficiency,0.120232079169439,6,6,0
+high_support,Solihull,visible,private_renting,0.143607941980858,6,6,0
+high_support,Solihull,visible,flats,0.273288711856438,6,6,0
+high_support,Solihull,visible,efficiency_gate,0.569546684501289,6,6,0
+high_support,Solihull,visible,income_spread,1.45193006584291,6,6,0
+high_support,Solihull,visible,risk,0.191553129344728,6,6,0
+high_support,Westminster,comparison,average_income,38498.303620471,33,16,8
+high_support,Westminster,comparison,lower_income,11241.6314123751,33,16,8
+high_support,Westminster,comparison,home_size,69.5162587478379,33,16,8
+high_support,Westminster,comparison,low_efficiency,0.0729515715037967,33,16,8
+high_support,Westminster,comparison,private_renting,0.368374672950273,33,16,8
+high_support,Westminster,comparison,flats,0.894663281292885,33,16,8
+high_support,Westminster,comparison,efficiency_gate,0.376985340352373,33,16,8
+high_support,Westminster,comparison,income_spread,1.79555439557707,33,16,8
+high_support,Westminster,comparison,risk,0.140481415897763,33,16,8
+high_support,Westminster,hidden,average_income,45663.4067722781,8,4,6
+high_support,Westminster,hidden,lower_income,8238.8349534282,8,4,6
+high_support,Westminster,hidden,home_size,110.728310179051,8,4,6
+high_support,Westminster,hidden,low_efficiency,0.105496242093739,8,4,6
+high_support,Westminster,hidden,private_renting,0.41310425422276,8,4,6
+high_support,Westminster,hidden,flats,0.710765081680523,8,4,6
+high_support,Westminster,hidden,efficiency_gate,0.512148054227338,8,4,6
+high_support,Westminster,hidden,income_spread,2.3135941439953,8,4,6
+high_support,Westminster,hidden,risk,0.289812289090453,8,4,6
+high_support,Westminster,visible,average_income,82526.1421830087,1,1,1
+high_support,Westminster,visible,lower_income,9088.08987484791,1,1,1
+high_support,Westminster,visible,home_size,113.731288343558,1,1,1
+high_support,Westminster,visible,low_efficiency,0.159509202453988,1,1,1
+high_support,Westminster,visible,private_renting,0.338650306748466,1,1,1
+high_support,Westminster,visible,flats,0.776687116564417,1,1,1
+high_support,Westminster,visible,efficiency_gate,0.458895705521472,1,1,1
+high_support,Westminster,visible,income_spread,2.92428674571043,1,1,1
+high_support,Westminster,visible,risk,0.237440246022743,1,1,1
+income_boundary_excluded,Birmingham,comparison,average_income,29795.0598707603,453,113,0
+income_boundary_excluded,Birmingham,comparison,lower_income,12057.2885909024,453,113,0
+income_boundary_excluded,Birmingham,comparison,home_size,81.8829254442604,453,113,0
+income_boundary_excluded,Birmingham,comparison,low_efficiency,0.146692774789067,453,113,0
+income_boundary_excluded,Birmingham,comparison,private_renting,0.156648306720827,453,113,0
+income_boundary_excluded,Birmingham,comparison,flats,0.274033905258689,453,113,0
+income_boundary_excluded,Birmingham,comparison,efficiency_gate,0.577392246875991,453,113,0
+income_boundary_excluded,Birmingham,comparison,income_spread,1.41304018283936,453,113,0
+income_boundary_excluded,Birmingham,comparison,risk,0.18097674530182,453,113,0
+income_boundary_excluded,Birmingham,hidden,average_income,26105.1517190964,39,25,0
+income_boundary_excluded,Birmingham,hidden,lower_income,7628.69225712359,39,25,0
+income_boundary_excluded,Birmingham,hidden,home_size,102.861465557982,39,25,0
+income_boundary_excluded,Birmingham,hidden,low_efficiency,0.228913608921513,39,25,0
+income_boundary_excluded,Birmingham,hidden,private_renting,0.217949384502204,39,25,0
+income_boundary_excluded,Birmingham,hidden,flats,0.260383566925629,39,25,0
+income_boundary_excluded,Birmingham,hidden,efficiency_gate,0.699351716392571,39,25,0
+income_boundary_excluded,Birmingham,hidden,income_spread,1.82681127667379,39,25,0
+income_boundary_excluded,Birmingham,hidden,risk,0.375631256145919,39,25,0
+income_boundary_excluded,Birmingham,visible,average_income,21275.6165786544,125,42,0
+income_boundary_excluded,Birmingham,visible,lower_income,7047.35599912882,125,42,0
+income_boundary_excluded,Birmingham,visible,home_size,90.9301802124424,125,42,0
+income_boundary_excluded,Birmingham,visible,low_efficiency,0.23743770519779,125,42,0
+income_boundary_excluded,Birmingham,visible,private_renting,0.288701188664223,125,42,0
+income_boundary_excluded,Birmingham,visible,flats,0.182233583094355,125,42,0
+income_boundary_excluded,Birmingham,visible,efficiency_gate,0.729637699941825,125,42,0
+income_boundary_excluded,Birmingham,visible,income_spread,1.68324234802842,125,42,0
+income_boundary_excluded,Birmingham,visible,risk,0.391927571784323,125,42,0
+income_boundary_excluded,"Bristol, City of",comparison,average_income,34982.9574461617,161,48,0
+income_boundary_excluded,"Bristol, City of",comparison,lower_income,14940.9173075047,161,48,0
+income_boundary_excluded,"Bristol, City of",comparison,home_size,83.4936436928795,161,48,0
+income_boundary_excluded,"Bristol, City of",comparison,low_efficiency,0.114353858636117,161,48,0
+income_boundary_excluded,"Bristol, City of",comparison,private_renting,0.208157321566755,161,48,0
+income_boundary_excluded,"Bristol, City of",comparison,flats,0.307692916328806,161,48,0
+income_boundary_excluded,"Bristol, City of",comparison,efficiency_gate,0.508675414029532,161,48,0
+income_boundary_excluded,"Bristol, City of",comparison,income_spread,1.32741466315146,161,48,0
+income_boundary_excluded,"Bristol, City of",comparison,risk,0.136810626377293,161,48,0
+income_boundary_excluded,"Bristol, City of",hidden,average_income,37083.2373258095,38,23,0
+income_boundary_excluded,"Bristol, City of",hidden,lower_income,11611.1318592704,38,23,0
+income_boundary_excluded,"Bristol, City of",hidden,home_size,100.50601247268,38,23,0
+income_boundary_excluded,"Bristol, City of",hidden,low_efficiency,0.180684717242295,38,23,0
+income_boundary_excluded,"Bristol, City of",hidden,private_renting,0.293589750722898,38,23,0
+income_boundary_excluded,"Bristol, City of",hidden,flats,0.438807372629066,38,23,0
+income_boundary_excluded,"Bristol, City of",hidden,efficiency_gate,0.603985274521652,38,23,0
+income_boundary_excluded,"Bristol, City of",hidden,income_spread,1.75715814443931,38,23,0
+income_boundary_excluded,"Bristol, City of",hidden,risk,0.21003218320172,38,23,0
+income_boundary_excluded,"Bristol, City of",visible,average_income,32450.7687525008,29,13,0
+income_boundary_excluded,"Bristol, City of",visible,lower_income,7017.39144086497,29,13,0
+income_boundary_excluded,"Bristol, City of",visible,home_size,82.8970769330439,29,13,0
+income_boundary_excluded,"Bristol, City of",visible,low_efficiency,0.161566558228911,29,13,0
+income_boundary_excluded,"Bristol, City of",visible,private_renting,0.476545984436291,29,13,0
+income_boundary_excluded,"Bristol, City of",visible,flats,0.66340040397187,29,13,0
+income_boundary_excluded,"Bristol, City of",visible,efficiency_gate,0.602397327806469,29,13,0
+income_boundary_excluded,"Bristol, City of",visible,income_spread,2.27251555609005,29,13,0
+income_boundary_excluded,"Bristol, City of",visible,risk,0.3483712509475,29,13,0
+income_boundary_excluded,Liverpool,comparison,average_income,29196.3857471778,201,54,0
+income_boundary_excluded,Liverpool,comparison,lower_income,12309.391337084,201,54,0
+income_boundary_excluded,Liverpool,comparison,home_size,84.8267944566591,201,54,0
+income_boundary_excluded,Liverpool,comparison,low_efficiency,0.113836187438003,201,54,0
+income_boundary_excluded,Liverpool,comparison,private_renting,0.15918102085272,201,54,0
+income_boundary_excluded,Liverpool,comparison,flats,0.22671876121026,201,54,0
+income_boundary_excluded,Liverpool,comparison,efficiency_gate,0.467219502658827,201,54,0
+income_boundary_excluded,Liverpool,comparison,income_spread,1.3474980971184,201,54,0
+income_boundary_excluded,Liverpool,comparison,risk,0.172495501147236,201,54,0
+income_boundary_excluded,Liverpool,hidden,average_income,28622.2053202042,24,15,0
+income_boundary_excluded,Liverpool,hidden,lower_income,8734.28137492951,24,15,0
+income_boundary_excluded,Liverpool,hidden,home_size,96.9084088483745,24,15,0
+income_boundary_excluded,Liverpool,hidden,low_efficiency,0.148903183688118,24,15,0
+income_boundary_excluded,Liverpool,hidden,private_renting,0.237819913254649,24,15,0
+income_boundary_excluded,Liverpool,hidden,flats,0.400739957089267,24,15,0
+income_boundary_excluded,Liverpool,hidden,efficiency_gate,0.496729645204441,24,15,0
+income_boundary_excluded,Liverpool,hidden,income_spread,1.84725921376563,24,15,0
+income_boundary_excluded,Liverpool,hidden,risk,0.27798902059237,24,15,0
+income_boundary_excluded,Liverpool,visible,average_income,23557.9400839314,52,21,0
+income_boundary_excluded,Liverpool,visible,lower_income,7101.86261214667,52,21,0
+income_boundary_excluded,Liverpool,visible,home_size,85.0492924539431,52,21,0
+income_boundary_excluded,Liverpool,visible,low_efficiency,0.142005128954253,52,21,0
+income_boundary_excluded,Liverpool,visible,private_renting,0.398789924266429,52,21,0
+income_boundary_excluded,Liverpool,visible,flats,0.278976595034568,52,21,0
+income_boundary_excluded,Liverpool,visible,efficiency_gate,0.560037004820079,52,21,0
+income_boundary_excluded,Liverpool,visible,income_spread,1.79316931489306,52,21,0
+income_boundary_excluded,Liverpool,visible,risk,0.323807712777578,52,21,0
+income_boundary_excluded,Manchester,comparison,average_income,31345.9395084833,186,51,0
+income_boundary_excluded,Manchester,comparison,lower_income,12006.4695547763,186,51,0
+income_boundary_excluded,Manchester,comparison,home_size,78.2683174393252,186,51,0
+income_boundary_excluded,Manchester,comparison,low_efficiency,0.0820214777528797,186,51,0
+income_boundary_excluded,Manchester,comparison,private_renting,0.237457704727284,186,51,0
+income_boundary_excluded,Manchester,comparison,flats,0.398681996370541,186,51,0
+income_boundary_excluded,Manchester,comparison,efficiency_gate,0.381844541229038,186,51,0
+income_boundary_excluded,Manchester,comparison,income_spread,1.47410060527509,186,51,0
+income_boundary_excluded,Manchester,comparison,risk,0.154033577341964,186,51,0
+income_boundary_excluded,Manchester,hidden,average_income,25849.8553733676,33,19,0
+income_boundary_excluded,Manchester,hidden,lower_income,7150.75085102368,33,19,0
+income_boundary_excluded,Manchester,hidden,home_size,84.0358872316867,33,19,0
+income_boundary_excluded,Manchester,hidden,low_efficiency,0.134734903685601,33,19,0
+income_boundary_excluded,Manchester,hidden,private_renting,0.337536689352706,33,19,0
+income_boundary_excluded,Manchester,hidden,flats,0.354115189943209,33,19,0
+income_boundary_excluded,Manchester,hidden,efficiency_gate,0.498151328429518,33,19,0
+income_boundary_excluded,Manchester,hidden,income_spread,1.91412839456133,33,19,0
+income_boundary_excluded,Manchester,hidden,risk,0.290866016680277,33,19,0
+income_boundary_excluded,Manchester,visible,average_income,24015.7094649855,41,21,0
+income_boundary_excluded,Manchester,visible,lower_income,6699.92889711489,41,21,0
+income_boundary_excluded,Manchester,visible,home_size,84.7749341662139,41,21,0
+income_boundary_excluded,Manchester,visible,low_efficiency,0.146446400560273,41,21,0
+income_boundary_excluded,Manchester,visible,private_renting,0.420953617969957,41,21,0
+income_boundary_excluded,Manchester,visible,flats,0.227170301866247,41,21,0
+income_boundary_excluded,Manchester,visible,efficiency_gate,0.615222536609123,41,21,0
+income_boundary_excluded,Manchester,visible,income_spread,1.9000005057601,41,21,0
+income_boundary_excluded,Manchester,visible,risk,0.350758218700098,41,21,0
+income_boundary_excluded,Solihull,comparison,average_income,36221.1954035189,74,26,0
+income_boundary_excluded,Solihull,comparison,lower_income,15522.2185698706,74,26,0
+income_boundary_excluded,Solihull,comparison,home_size,95.6454949963176,74,26,0
+income_boundary_excluded,Solihull,comparison,low_efficiency,0.119420801764122,74,26,0
+income_boundary_excluded,Solihull,comparison,private_renting,0.118763694313531,74,26,0
+income_boundary_excluded,Solihull,comparison,flats,0.17946160202012,74,26,0
+income_boundary_excluded,Solihull,comparison,efficiency_gate,0.557546736575445,74,26,0
+income_boundary_excluded,Solihull,comparison,income_spread,1.33007249274518,74,26,0
+income_boundary_excluded,Solihull,comparison,risk,0.151375299406085,74,26,0
+income_boundary_excluded,Solihull,hidden,average_income,38666.6215259423,26,14,0
+income_boundary_excluded,Solihull,hidden,lower_income,14379.703669946,26,14,0
+income_boundary_excluded,Solihull,hidden,home_size,128.937587887749,26,14,0
+income_boundary_excluded,Solihull,hidden,low_efficiency,0.168555926142119,26,14,0
+income_boundary_excluded,Solihull,hidden,private_renting,0.113426516567535,26,14,0
+income_boundary_excluded,Solihull,hidden,flats,0.115930291935596,26,14,0
+income_boundary_excluded,Solihull,hidden,efficiency_gate,0.662147483165063,26,14,0
+income_boundary_excluded,Solihull,hidden,income_spread,1.50443270460288,26,14,0
+income_boundary_excluded,Solihull,hidden,risk,0.209602082595435,26,14,0
+income_boundary_excluded,Solihull,visible,average_income,28716.2053138807,8,8,0
+income_boundary_excluded,Solihull,visible,lower_income,11013.3311785039,8,8,0
+income_boundary_excluded,Solihull,visible,home_size,85.4463379987082,8,8,0
+income_boundary_excluded,Solihull,visible,low_efficiency,0.116444405001514,8,8,0
+income_boundary_excluded,Solihull,visible,private_renting,0.133765938400644,8,8,0
+income_boundary_excluded,Solihull,visible,flats,0.23686018404806,8,8,0
+income_boundary_excluded,Solihull,visible,efficiency_gate,0.547995125904852,8,8,0
+income_boundary_excluded,Solihull,visible,income_spread,1.46602947498069,8,8,0
+income_boundary_excluded,Solihull,visible,risk,0.193515851727444,8,8,0
+income_boundary_excluded,Westminster,comparison,average_income,35100.5520435299,35,15,0
+income_boundary_excluded,Westminster,comparison,lower_income,11044.4599032803,35,15,0
+income_boundary_excluded,Westminster,comparison,home_size,68.5239288358988,35,15,0
+income_boundary_excluded,Westminster,comparison,low_efficiency,0.0640540923793021,35,15,0
+income_boundary_excluded,Westminster,comparison,private_renting,0.356050436207308,35,15,0
+income_boundary_excluded,Westminster,comparison,flats,0.891228731935806,35,15,0
+income_boundary_excluded,Westminster,comparison,efficiency_gate,0.352909592478646,35,15,0
+income_boundary_excluded,Westminster,comparison,income_spread,1.71727376365224,35,15,0
+income_boundary_excluded,Westminster,comparison,risk,0.139140378094203,35,15,0
+income_boundary_excluded,Westminster,hidden,average_income,24470.0749755302,3,2,0
+income_boundary_excluded,Westminster,hidden,lower_income,6912.36727726295,3,2,0
+income_boundary_excluded,Westminster,hidden,home_size,74.9165811015564,3,2,0
+income_boundary_excluded,Westminster,hidden,low_efficiency,0.0794355388715295,3,2,0
+income_boundary_excluded,Westminster,hidden,private_renting,0.432042323636655,3,2,0
+income_boundary_excluded,Westminster,hidden,flats,0.838553754109324,3,2,0
+income_boundary_excluded,Westminster,hidden,efficiency_gate,0.408499459463018,3,2,0
+income_boundary_excluded,Westminster,hidden,income_spread,1.86506308695431,3,2,0
+income_boundary_excluded,Westminster,hidden,risk,0.244829798817223,3,2,0
+without_westminster,Birmingham,comparison,average_income,29795.0598707603,453,113,0
+without_westminster,Birmingham,comparison,lower_income,12057.2885909024,453,113,0
+without_westminster,Birmingham,comparison,home_size,81.8829254442604,453,113,0
+without_westminster,Birmingham,comparison,low_efficiency,0.146692774789067,453,113,0
+without_westminster,Birmingham,comparison,private_renting,0.156648306720827,453,113,0
+without_westminster,Birmingham,comparison,flats,0.274033905258689,453,113,0
+without_westminster,Birmingham,comparison,efficiency_gate,0.577392246875991,453,113,0
+without_westminster,Birmingham,comparison,income_spread,1.41304018283936,453,113,0
+without_westminster,Birmingham,comparison,risk,0.18097674530182,453,113,0
+without_westminster,Birmingham,hidden,average_income,26105.1517190964,39,25,0
+without_westminster,Birmingham,hidden,lower_income,7628.69225712359,39,25,0
+without_westminster,Birmingham,hidden,home_size,102.861465557982,39,25,0
+without_westminster,Birmingham,hidden,low_efficiency,0.228913608921513,39,25,0
+without_westminster,Birmingham,hidden,private_renting,0.217949384502204,39,25,0
+without_westminster,Birmingham,hidden,flats,0.260383566925629,39,25,0
+without_westminster,Birmingham,hidden,efficiency_gate,0.699351716392571,39,25,0
+without_westminster,Birmingham,hidden,income_spread,1.82681127667379,39,25,0
+without_westminster,Birmingham,hidden,risk,0.375631256145919,39,25,0
+without_westminster,Birmingham,visible,average_income,21275.6165786544,125,42,0
+without_westminster,Birmingham,visible,lower_income,7047.35599912882,125,42,0
+without_westminster,Birmingham,visible,home_size,90.9301802124424,125,42,0
+without_westminster,Birmingham,visible,low_efficiency,0.23743770519779,125,42,0
+without_westminster,Birmingham,visible,private_renting,0.288701188664223,125,42,0
+without_westminster,Birmingham,visible,flats,0.182233583094355,125,42,0
+without_westminster,Birmingham,visible,efficiency_gate,0.729637699941825,125,42,0
+without_westminster,Birmingham,visible,income_spread,1.68324234802842,125,42,0
+without_westminster,Birmingham,visible,risk,0.391927571784323,125,42,0
+without_westminster,"Bristol, City of",comparison,average_income,34982.9574461617,161,48,0
+without_westminster,"Bristol, City of",comparison,lower_income,14940.9173075047,161,48,0
+without_westminster,"Bristol, City of",comparison,home_size,83.4936436928795,161,48,0
+without_westminster,"Bristol, City of",comparison,low_efficiency,0.114353858636117,161,48,0
+without_westminster,"Bristol, City of",comparison,private_renting,0.208157321566755,161,48,0
+without_westminster,"Bristol, City of",comparison,flats,0.307692916328806,161,48,0
+without_westminster,"Bristol, City of",comparison,efficiency_gate,0.508675414029532,161,48,0
+without_westminster,"Bristol, City of",comparison,income_spread,1.32741466315146,161,48,0
+without_westminster,"Bristol, City of",comparison,risk,0.136810626377293,161,48,0
+without_westminster,"Bristol, City of",hidden,average_income,37083.2373258095,38,23,0
+without_westminster,"Bristol, City of",hidden,lower_income,11611.1318592704,38,23,0
+without_westminster,"Bristol, City of",hidden,home_size,100.50601247268,38,23,0
+without_westminster,"Bristol, City of",hidden,low_efficiency,0.180684717242295,38,23,0
+without_westminster,"Bristol, City of",hidden,private_renting,0.293589750722898,38,23,0
+without_westminster,"Bristol, City of",hidden,flats,0.438807372629066,38,23,0
+without_westminster,"Bristol, City of",hidden,efficiency_gate,0.603985274521652,38,23,0
+without_westminster,"Bristol, City of",hidden,income_spread,1.75715814443931,38,23,0
+without_westminster,"Bristol, City of",hidden,risk,0.21003218320172,38,23,0
+without_westminster,"Bristol, City of",visible,average_income,32450.7687525008,29,13,0
+without_westminster,"Bristol, City of",visible,lower_income,7017.39144086497,29,13,0
+without_westminster,"Bristol, City of",visible,home_size,82.8970769330439,29,13,0
+without_westminster,"Bristol, City of",visible,low_efficiency,0.161566558228911,29,13,0
+without_westminster,"Bristol, City of",visible,private_renting,0.476545984436291,29,13,0
+without_westminster,"Bristol, City of",visible,flats,0.66340040397187,29,13,0
+without_westminster,"Bristol, City of",visible,efficiency_gate,0.602397327806469,29,13,0
+without_westminster,"Bristol, City of",visible,income_spread,2.27251555609005,29,13,0
+without_westminster,"Bristol, City of",visible,risk,0.3483712509475,29,13,0
+without_westminster,Liverpool,comparison,average_income,29196.3857471778,201,54,0
+without_westminster,Liverpool,comparison,lower_income,12309.391337084,201,54,0
+without_westminster,Liverpool,comparison,home_size,84.8267944566591,201,54,0
+without_westminster,Liverpool,comparison,low_efficiency,0.113836187438003,201,54,0
+without_westminster,Liverpool,comparison,private_renting,0.15918102085272,201,54,0
+without_westminster,Liverpool,comparison,flats,0.22671876121026,201,54,0
+without_westminster,Liverpool,comparison,efficiency_gate,0.467219502658827,201,54,0
+without_westminster,Liverpool,comparison,income_spread,1.3474980971184,201,54,0
+without_westminster,Liverpool,comparison,risk,0.172495501147236,201,54,0
+without_westminster,Liverpool,hidden,average_income,28622.2053202042,24,15,0
+without_westminster,Liverpool,hidden,lower_income,8734.28137492951,24,15,0
+without_westminster,Liverpool,hidden,home_size,96.9084088483745,24,15,0
+without_westminster,Liverpool,hidden,low_efficiency,0.148903183688118,24,15,0
+without_westminster,Liverpool,hidden,private_renting,0.237819913254649,24,15,0
+without_westminster,Liverpool,hidden,flats,0.400739957089267,24,15,0
+without_westminster,Liverpool,hidden,efficiency_gate,0.496729645204441,24,15,0
+without_westminster,Liverpool,hidden,income_spread,1.84725921376563,24,15,0
+without_westminster,Liverpool,hidden,risk,0.27798902059237,24,15,0
+without_westminster,Liverpool,visible,average_income,23557.9400839314,52,21,0
+without_westminster,Liverpool,visible,lower_income,7101.86261214667,52,21,0
+without_westminster,Liverpool,visible,home_size,85.0492924539431,52,21,0
+without_westminster,Liverpool,visible,low_efficiency,0.142005128954253,52,21,0
+without_westminster,Liverpool,visible,private_renting,0.398789924266429,52,21,0
+without_westminster,Liverpool,visible,flats,0.278976595034568,52,21,0
+without_westminster,Liverpool,visible,efficiency_gate,0.560037004820079,52,21,0
+without_westminster,Liverpool,visible,income_spread,1.79316931489306,52,21,0
+without_westminster,Liverpool,visible,risk,0.323807712777578,52,21,0
+without_westminster,Manchester,comparison,average_income,31345.9395084833,186,51,0
+without_westminster,Manchester,comparison,lower_income,12006.4695547763,186,51,0
+without_westminster,Manchester,comparison,home_size,78.2683174393252,186,51,0
+without_westminster,Manchester,comparison,low_efficiency,0.0820214777528797,186,51,0
+without_westminster,Manchester,comparison,private_renting,0.237457704727284,186,51,0
+without_westminster,Manchester,comparison,flats,0.398681996370541,186,51,0
+without_westminster,Manchester,comparison,efficiency_gate,0.381844541229038,186,51,0
+without_westminster,Manchester,comparison,income_spread,1.47410060527509,186,51,0
+without_westminster,Manchester,comparison,risk,0.154033577341964,186,51,0
+without_westminster,Manchester,hidden,average_income,25849.8553733676,33,19,0
+without_westminster,Manchester,hidden,lower_income,7150.75085102368,33,19,0
+without_westminster,Manchester,hidden,home_size,84.0358872316867,33,19,0
+without_westminster,Manchester,hidden,low_efficiency,0.134734903685601,33,19,0
+without_westminster,Manchester,hidden,private_renting,0.337536689352706,33,19,0
+without_westminster,Manchester,hidden,flats,0.354115189943209,33,19,0
+without_westminster,Manchester,hidden,efficiency_gate,0.498151328429518,33,19,0
+without_westminster,Manchester,hidden,income_spread,1.91412839456133,33,19,0
+without_westminster,Manchester,hidden,risk,0.290866016680277,33,19,0
+without_westminster,Manchester,visible,average_income,24015.7094649855,41,21,0
+without_westminster,Manchester,visible,lower_income,6699.92889711489,41,21,0
+without_westminster,Manchester,visible,home_size,84.7749341662139,41,21,0
+without_westminster,Manchester,visible,low_efficiency,0.146446400560273,41,21,0
+without_westminster,Manchester,visible,private_renting,0.420953617969957,41,21,0
+without_westminster,Manchester,visible,flats,0.227170301866247,41,21,0
+without_westminster,Manchester,visible,efficiency_gate,0.615222536609123,41,21,0
+without_westminster,Manchester,visible,income_spread,1.9000005057601,41,21,0
+without_westminster,Manchester,visible,risk,0.350758218700098,41,21,0
+without_westminster,Solihull,comparison,average_income,36221.1954035189,74,26,0
+without_westminster,Solihull,comparison,lower_income,15522.2185698706,74,26,0
+without_westminster,Solihull,comparison,home_size,95.6454949963176,74,26,0
+without_westminster,Solihull,comparison,low_efficiency,0.119420801764122,74,26,0
+without_westminster,Solihull,comparison,private_renting,0.118763694313531,74,26,0
+without_westminster,Solihull,comparison,flats,0.17946160202012,74,26,0
+without_westminster,Solihull,comparison,efficiency_gate,0.557546736575445,74,26,0
+without_westminster,Solihull,comparison,income_spread,1.33007249274518,74,26,0
+without_westminster,Solihull,comparison,risk,0.151375299406085,74,26,0
+without_westminster,Solihull,hidden,average_income,38666.6215259423,26,14,0
+without_westminster,Solihull,hidden,lower_income,14379.703669946,26,14,0
+without_westminster,Solihull,hidden,home_size,128.937587887749,26,14,0
+without_westminster,Solihull,hidden,low_efficiency,0.168555926142119,26,14,0
+without_westminster,Solihull,hidden,private_renting,0.113426516567535,26,14,0
+without_westminster,Solihull,hidden,flats,0.115930291935596,26,14,0
+without_westminster,Solihull,hidden,efficiency_gate,0.662147483165063,26,14,0
+without_westminster,Solihull,hidden,income_spread,1.50443270460288,26,14,0
+without_westminster,Solihull,hidden,risk,0.209602082595435,26,14,0
+without_westminster,Solihull,visible,average_income,28716.2053138807,8,8,0
+without_westminster,Solihull,visible,lower_income,11013.3311785039,8,8,0
+without_westminster,Solihull,visible,home_size,85.4463379987082,8,8,0
+without_westminster,Solihull,visible,low_efficiency,0.116444405001514,8,8,0
+without_westminster,Solihull,visible,private_renting,0.133765938400644,8,8,0
+without_westminster,Solihull,visible,flats,0.23686018404806,8,8,0
+without_westminster,Solihull,visible,efficiency_gate,0.547995125904852,8,8,0
+without_westminster,Solihull,visible,income_spread,1.46602947498069,8,8,0
+without_westminster,Solihull,visible,risk,0.193515851727444,8,8,0

@@ -1,0 +1,5 @@
+block_id,cv_r2_contribution,control_cv_r2,full_cv_r2,full_minus_control_cv_r2,ordering_count,model_status,share_of_increment
+income_tail,0.445298657471,0.0301189423917,0.777667800341,0.747548857949,24,fit_associative_cross_validated,0.595678332908
+tenure_limited_control_proxy,0.0478127422601,0.0301189423917,0.777667800341,0.747548857949,24,fit_associative_cross_validated,0.0639593542973
+housing_need_fabric,0.183378448957,0.0301189423917,0.777667800341,0.747548857949,24,fit_associative_cross_validated,0.245306306079
+fuel_price_transmission,0.0710590092617,0.0301189423917,0.777667800341,0.747548857949,24,fit_associative_cross_validated,0.0950560067159

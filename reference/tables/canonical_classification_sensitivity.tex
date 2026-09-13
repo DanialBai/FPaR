@@ -1,0 +1,36 @@
+\begingroup
+\footnotesize\setlength{\tabcolsep}{3pt}
+\begin{longtable}{@{}>{\raggedright\arraybackslash}p{0.14\linewidth}>{\raggedright\arraybackslash}p{0.30\linewidth}>{\raggedleft\arraybackslash}p{0.10\linewidth}>{\raggedleft\arraybackslash}p{0.10\linewidth}>{\raggedleft\arraybackslash}p{0.10\linewidth}>{\raggedleft\arraybackslash}p{0.10\linewidth}@{}}
+\caption{Prespecified one-factor classification sensitivities.}\label{tab:supp-classification-sensitivity}\\
+\toprule
+Family & Comparison & Primary count & Primary Jaccard & P25 count & P25 Jaccard \\
+\midrule
+\endfirsthead
+\caption[]{Prespecified one-factor classification sensitivities (continued).}\\
+\toprule
+Family & Comparison & Primary count & Primary Jaccard & P25 count & P25 Jaccard \\
+\midrule
+\endhead
+income & Lower MSOA income anchor & 181 & 0.984 & 43 & 1.000 \\
+income & Upper MSOA income anchor & 182 & 1.000 & 43 & 1.000 \\
+method & Dominant-method assignment & 184 & 0.839 & 40 & 0.804 \\
+payment & Prepayment price path & 183 & 0.995 & 44 & 0.977 \\
+payment & Standard Credit price path & 182 & 1.000 & 43 & 1.000 \\
+pooling & Equal-LAD income pooling & 154 & 0.388 & 32 & 0.562 \\
+price geography & Common-reference price geography & 182 & 1.000 & 43 & 1.000 \\
+sample & Strict-UPRN sample & 182 & 0.989 & 43 & 1.000 \\
+sample & Valid-ten-year EPC sample & 176 & 0.859 & 42 & 0.826 \\
+sample & Valid-ten-year and strict-UPRN & 177 & 0.850 & 43 & 0.809 \\
+score 100 & Exclude score-100 properties & 182 & 1.000 & 43 & 1.000 \\
+support & Minimum core support 80\% & 168 & 0.941 & 39 & 0.974 \\
+support & Minimum core support 90\% & 145 & 0.939 & 37 & 0.895 \\
+threshold & Not-high fuel poverty at P70 & 153 & 0.841 & 43 & 1.000 \\
+threshold & Not-high fuel poverty at P80 & 214 & 0.850 & 43 & 1.000 \\
+threshold & Official-visibility threshold P20 & 182 & 1.000 & 37 & 0.860 \\
+threshold & Official-visibility threshold P30 & 182 & 1.000 & 51 & 0.843 \\
+threshold & High-risk threshold at P70 & 232 & 0.784 & 51 & 0.843 \\
+threshold & High-risk threshold at P80 & 137 & 0.753 & 33 & 0.767 \\
+\bottomrule
+\multicolumn{6}{p{0.94\linewidth}}{\footnotesize\textit{Notes:} The primary class contains 182 LSOAs. The 43-LSOA P25 official-visibility restriction is a narrower sensitivity, not a second main class. Jaccard measures shared identities as well as class size. MSOA aggregation and scenario-specific S3--S4, S5 and S6 diagnostics use different comparison units and are reported in Source Data.}\\
+\end{longtable}
+\endgroup

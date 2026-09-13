@@ -1,0 +1,7 @@
+high_baseline_component,high_shock_uplift_component,high_new_crossing_component,lsoa_count,share_of_broad_hidden,pathway_label
+False,True,False,2,0.01098901098901099,high uplift
+False,True,True,17,0.09340659340659341,high uplift + high new crossing
+True,False,False,12,0.06593406593406594,high baseline
+True,False,True,1,0.005494505494505495,high baseline + high new crossing
+True,True,False,76,0.4175824175824176,high baseline + high uplift
+True,True,True,74,0.4065934065934066,high baseline + high uplift + high new crossing

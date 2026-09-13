@@ -1,0 +1,13 @@
+﻿# Public reproduction environment: Python 3.9.21
+numpy==2.0.1
+pandas==2.2.3
+scipy==1.13.1
+matplotlib==3.9.4
+geopandas==1.0.1
+shapely==2.0.7
+pyproj==3.6.1
+pyogrio==0.10.0
+pyarrow==20.0.0
+statsmodels==0.14.5
+pillow==11.1.0
+

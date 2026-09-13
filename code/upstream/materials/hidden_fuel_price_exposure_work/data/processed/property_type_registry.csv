@@ -1,0 +1,7 @@
+source_value_normalized,target_group,interpretation,review_status
+house,house,EPC property type,reviewed
+flat,flat,EPC property type,reviewed
+maisonette,maisonette,EPC property type,reviewed
+bungalow,bungalow,EPC property type,reviewed
+park home,park_home,EPC property type,reviewed
+<missing>,unknown,missing source value,reviewed

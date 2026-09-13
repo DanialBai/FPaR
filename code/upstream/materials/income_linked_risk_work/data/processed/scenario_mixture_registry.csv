@@ -1,0 +1,12 @@
+scenario_id,weight,role,included_in_core_mixture,review_status
+S0,0,structural reference,false,reviewed
+S1,0.3333333333333333,primary stress,true,reviewed
+S2,0.3333333333333333,primary stress,true,reviewed
+S3,0.3333333333333333,primary extreme stress,true,reviewed
+S4,0,historical tariff-price buffering,false,reviewed
+S6a,0,contemporary sensitivity,false,reviewed
+S6b,0,contemporary sensitivity,false,reviewed
+S6c,0,contemporary sensitivity,false,reviewed
+S0-oil,0,oil reference,false,reviewed
+S5,0,oil stress,false,reviewed
+

@@ -1,0 +1,4 @@
+support_id,lower_bound_inclusive,upper_bound_exclusive,status,review_status
+not_assessable,0.00,0.50,hidden_exposure_not_assessable,reviewed
+bounded_incomplete,0.50,0.80,hidden_exposure_bounded_incomplete_support,reviewed
+high_support,0.80,1.01,hidden_exposure_assessable_high_support,reviewed

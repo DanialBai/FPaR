@@ -1,0 +1,103 @@
+{
+  "supplementary": {
+    "cost_eligibility": "data/analysis/supplementary/lad_eligibility_summary.csv",
+    "method_versions": "data/analysis/supplementary/method_version_summary.csv",
+    "income_fit": "data/analysis/supplementary/fit_tail_stability_summary.csv",
+    "income_geography": "data/source_data/supplementary/table_income_geography_conversion.csv",
+    "income_calibration": "data/analysis/supplementary/msoa_common_mean_calibration.csv",
+    "risk_eligibility": "data/analysis/supplementary/lad_risk_eligibility_summary.csv",
+    "lsoa_risk": "data/analysis/supplementary/lsoa_core_risk_handoff.csv",
+    "lsoa_oil": "data/analysis/supplementary/lsoa_oil_risk_handoff.csv",
+    "scenario": "data/analysis/supplementary/scenario_mechanism_summary.csv",
+    "hidden_lad": "data/analysis/supplementary/lad_hidden_exposure_summary.csv",
+    "hidden_lsoa": "data/analysis/supplementary/lsoa_hidden_exposure_core.csv",
+    "mechanism_lsoa": "data/analysis/supplementary/lsoa_mechanism_profile.csv",
+    "association": "data/analysis/supplementary/mechanism_association_results.csv",
+    "sensitivity": "data/analysis/supplementary/classification_sensitivity_summary.csv",
+    "spatial": "data/analysis/supplementary/spatial_autocorrelation_summary.csv",
+    "archetype": "data/analysis/supplementary/archetype_hidden_exposure_summary.csv",
+    "qa_ledger": "data/analysis/supplementary/qa_ledger.csv"
+  },
+  "diagnostic": {
+    "crisis": "data/analysis/diagnostic/lsoa_crisis_reach.csv",
+    "core": "data/analysis/supplementary/lsoa_hidden_exposure_core.csv",
+    "mechanism": "data/analysis/supplementary/lsoa_mechanism_profile.csv",
+    "lad": "data/analysis/supplementary/lad_hidden_exposure_summary.csv",
+    "association": "data/analysis/supplementary/mechanism_association_results.csv",
+    "sensitivity": "data/analysis/supplementary/classification_sensitivity_summary.csv",
+    "spatial": "data/analysis/supplementary/spatial_autocorrelation_summary.csv",
+    "archetype": "data/analysis/supplementary/archetype_hidden_exposure_summary.csv"
+  },
+  "dynamic": {
+    "first": "data/analysis/dynamic/first_crossing_by_group.csv",
+    "scenario": "data/analysis/dynamic/scenario_response_by_group.csv",
+    "transition": "data/analysis/dynamic/baseline_to_s3_transition.csv",
+    "rank": "data/analysis/dynamic/rank_persistence.csv",
+    "unit": "data/analysis/dynamic/unit_price_response_by_group.csv",
+    "standing": "data/analysis/dynamic/standing_charge_response_by_group.csv",
+    "headroom": "data/analysis/dynamic/structural_headroom_by_group.csv",
+    "pathways": "data/analysis/dynamic/hidden_pathway_decomposition.csv",
+    "population": "data/analysis/dynamic/classified_area_population_context.csv",
+    "cap_context": "data/analysis/dynamic/contextual_cap_period_timeline.csv",
+    "common_prices": "data/analysis/dynamic/six_lad_common_price_spine.csv",
+    "regional_prices": "data/analysis/dynamic/regional_price_spine.csv",
+    "quintile_definitions": "data/source_data/main/fig_02c_quintile_definitions.csv",
+    "revision_scenarios": "data/source_data/supplementary/price_space_scenario_summary.csv"
+  },
+  "parametric": {
+    "surface": "data/analysis/parametric/parametric_price_response_surface.csv",
+    "benchmark": "data/analysis/parametric/proportional_invariance_benchmark.csv",
+    "critical": "data/analysis/parametric/lsoa_structural_critical_multipliers.csv",
+    "weights": "data/analysis/parametric/fpar_weight_sensitivity_summary.csv",
+    "coordinates": "data/analysis/parametric/historical_price_state_coordinates.csv"
+  },
+  "membership": {
+    "lsoa_reclassification_geometry": "data/source_data/supplementary/hidden_membership_lsoa_reclassification_geometry.csv",
+    "lsoa_transition_labels": "data/source_data/supplementary/hidden_membership_lsoa_transition_labels.csv",
+    "membership_transition_counts": "data/source_data/supplementary/hidden_membership_membership_transition_counts.csv",
+    "transition_group_contrasts": "data/source_data/supplementary/hidden_membership_transition_group_contrasts.csv",
+    "transition_group_profiles": "data/source_data/supplementary/hidden_membership_transition_group_profiles.csv"
+  },
+  "city": {
+    "block_contributions": "data/source_data/main/fig_05a_block_contributions.csv",
+    "city_group_contrasts": "data/source_data/supplementary/figure5_city_group_contrasts.csv",
+    "city_group_profiles": "data/source_data/supplementary/figure5_city_group_profiles.csv",
+    "city_profile_sensitivities": "data/source_data/supplementary/figure5_city_profile_sensitivities.csv",
+    "high_exposure_overlap": "data/source_data/supplementary/figure5_high_exposure_overlap.csv",
+    "lsoa_city_mechanisms": "data/source_data/supplementary/figure5_lsoa_city_mechanisms.csv",
+    "lsoa_price_accounting": "data/source_data/supplementary/figure5_lsoa_price_accounting.csv",
+    "risk_conditioned_hidden_visible": "data/source_data/supplementary/figure5_risk_conditioned_hidden_visible.csv"
+  },
+  "price_space": {
+    "scenario_summary": "data/source_data/supplementary/price_space_scenario_summary.csv",
+    "composition_robustness": "data/source_data/supplementary/price_space_composition_robustness.csv",
+    "fixed_reference_group_response": "data/source_data/supplementary/price_space_fixed_reference_group_response.csv",
+    "scenario_lsoa": "data/source_data/supplementary/price_space_scenario_lsoa.csv",
+    "scenario_risk_coverage": "data/source_data/supplementary/price_space_scenario_risk_coverage.csv",
+    "current_relative_lsoa_headroom": "data/source_data/supplementary/price_space_current_relative_lsoa_headroom.csv"
+  },
+  "coverage": {
+    "frontier_equal_lad_summary": "data/source_data/supplementary/table_risk_coverage_frontier_0_100.csv",
+    "frontier_lad": "data/source_data/supplementary/table_risk_coverage_frontier_lad_0_100.csv",
+    "frontier_pooled_sensitivity": "data/source_data/supplementary/table_risk_coverage_frontier_pooled_sensitivity.csv",
+    "frontier_group_composition_landmarks": "data/source_data/supplementary/table_risk_coverage_group_composition_landmarks.csv",
+    "frontier_lsoa_membership_landmarks": "data/source_data/supplementary/table_risk_coverage_lsoa_membership_landmarks.csv",
+    "headline_summary": "data/source_data/supplementary/table_main_risk_coverage_landmarks.csv"
+  },
+  "residual": {
+    "lsoa_residual_income_fuel_poverty_comparison": "data/source_data/supplementary/fig_s09a_lsoa_residual_income_fuel_poverty.csv",
+    "association_model_summary": "data/source_data/supplementary/table_residual_income_fuel_poverty_models.csv"
+  },
+  "area": {
+    "housing_composition": "data/analysis/area/lsoa_housing_composition.csv"
+  },
+  "membership_recompute": {
+    "housing": "data/analysis/area/lsoa_housing_composition.csv",
+    "lsoa_city_mechanisms": "data/source_data/supplementary/figure5_lsoa_city_mechanisms.csv",
+    "lsoa_price_accounting": "data/source_data/supplementary/figure5_lsoa_price_accounting.csv"
+  },
+  "geography": {
+    "study_lsoa": "data/geography/study_lsoa.gpkg",
+    "england_outline": "data/geography/england_outline.gpkg"
+  }
+}

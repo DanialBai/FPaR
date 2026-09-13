@@ -1,0 +1,13 @@
+group_id,group_label,group_lsoa_count,scenario_id,reached_count,cumulative_reached_share
+hidden_high_fpar,Hidden high-FPaR,182,S0,88,0.4835164835164835
+hidden_high_fpar,Hidden high-FPaR,182,S1,121,0.6648351648351648
+hidden_high_fpar,Hidden high-FPaR,182,S2,182,1.0
+hidden_high_fpar,Hidden high-FPaR,182,S3,182,1.0
+visible_high_fpar,Visible high-FPaR,259,S0,189,0.7297297297297297
+visible_high_fpar,Visible high-FPaR,259,S1,235,0.9073359073359073
+visible_high_fpar,Visible high-FPaR,259,S2,259,1.0
+visible_high_fpar,Visible high-FPaR,259,S3,259,1.0
+other_below_high_official,Comparison,1131,S0,5,0.004420866489832007
+other_below_high_official,Comparison,1131,S1,55,0.04862953138815208
+other_below_high_official,Comparison,1131,S2,953,0.8426171529619806
+other_below_high_official,Comparison,1131,S3,1114,0.9849690539345711

@@ -1,0 +1,14 @@
+artifact,field,definition
+lsoa_scenario_risk,mean_threshold_probability,Mean property-level probability that required-energy burden exceeds 10% in the stated deterministic price state.
+lsoa_scenario_risk,risk_mass,Additive sum of property-level threshold probabilities within the LSOA.
+frontier_lad,coverage_target,Target share of each LAD's modelled high-burden risk mass to be represented.
+frontier_lad,selected_lsoa_count,Number of highest-risk-intensity LSOAs retained in the LAD-specific prefix.
+frontier_lad,boundary_mean_threshold_probability,Mean threshold probability of the final LSOA included in the prefix.
+frontier_equal_lad_summary,selected_lsoa_count,Sum of LAD-specific selected LSOA counts when the same coverage target is applied in all six LADs.
+frontier_equal_lad_summary,boundary_probability_min,Minimum of the six LAD-specific boundary probabilities.
+frontier_equal_lad_summary,boundary_probability_max,Maximum of the six LAD-specific boundary probabilities.
+frontier_pooled_sensitivity,selected_lsoa_count,LSOA count when all six areas are ranked together; retained only as a size-sensitive comparator.
+frontier_lsoa_membership_landmarks,selected,Whether the LSOA is inside its LAD's highest-intensity prefix at the stated landmark.
+frontier_group_composition_landmarks,selected_group_risk_mass_share,Group share of modelled risk mass within the selected landmark LSOAs.
+frontier_group_composition_landmarks,share_of_group_risk_captured,Share of the group's six-area scenario risk mass located inside the selected landmark LSOAs.
+frontier_group_composition_landmarks,selected_to_all_risk_mix_ratio,Selected-set group risk-mass share divided by the group's share of all scenario risk mass.

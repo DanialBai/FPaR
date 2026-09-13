@@ -1,0 +1,6 @@
+group_dimension,group_level,first_crossing_stage,property_count,within_group_share
+all_core,All core,already_at_S0,174371,0.1810952476401255
+all_core,All core,first_at_S1,80224,0.0833176683432533
+all_core,All core,first_at_S2,413258,0.429194417932242
+all_core,All core,first_at_S3,230333,0.2392153034317233
+all_core,All core,below_through_S3,64683,0.0671773626526557

@@ -1,0 +1,5 @@
+construct_id,definition,role,review_status
+robust_visibility_misalignment,within-LAD robust log-risk scale minus robust official-rate scale,central_continuous,reviewed
+hidden_fuel_price_exposure_broad,high future risk and not-high official fuel-poverty visibility,central_descriptive_class,reviewed
+hidden_fuel_price_exposure_strict,high future risk and low official fuel-poverty visibility,strict_descriptive_class,reviewed
+located_in_hidden_exposure_lsoa,property location descriptor only and not a household diagnosis,interpretation,reviewed

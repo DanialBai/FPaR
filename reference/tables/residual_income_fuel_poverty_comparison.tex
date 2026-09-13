@@ -1,0 +1,28 @@
+\begin{table}[!tbp]
+\centering\footnotesize\setlength{\tabcolsep}{3.5pt}
+\caption{EPC-gated residual-income probability, official fuel poverty and leave-one-area-out robustness.}
+\label{tab:supp-residual-income-fp-comparison}
+\begin{tabular}{lrrrrr}
+\toprule
+Specification & LSOAs & Slope [95\% CI] & $R^2$ & Pearson $r$ & Spearman $\rho$ \\
+\midrule
+Pooled & 1,781 & 1.58 [1.40--1.76] & 0.573 & 0.757 & 0.738 \\
+Bristol & 268 & 0.97 [0.69--1.25] & 0.402 & 0.634 & 0.549 \\
+Manchester & 295 & 1.58 [1.28--1.88] & 0.572 & 0.756 & 0.807 \\
+Liverpool & 302 & 0.98 [0.84--1.12] & 0.606 & 0.778 & 0.739 \\
+Birmingham & 659 & 1.82 [1.49--2.16] & 0.578 & 0.760 & 0.779 \\
+Solihull & 134 & 0.50 [0.23--0.77] & 0.192 & 0.438 & 0.459 \\
+Westminster & 123 & 0.39 [-0.06--0.83] & 0.036 & 0.191 & 0.219 \\
+Without Bristol & 1,513 & 1.59 [1.40--1.78] & 0.573 & 0.757 & 0.754 \\
+Without Manchester & 1,486 & 1.58 [1.38--1.78] & 0.577 & 0.759 & 0.727 \\
+Without Liverpool & 1,479 & 1.72 [1.51--1.94] & 0.592 & 0.769 & 0.740 \\
+Without Birmingham & 1,122 & 1.13 [1.00--1.25] & 0.500 & 0.707 & 0.657 \\
+Without Solihull & 1,647 & 1.62 [1.42--1.81] & 0.573 & 0.757 & 0.748 \\
+Without Westminster & 1,658 & 1.59 [1.41--1.78] & 0.579 & 0.761 & 0.756 \\
+Pooled, analytical-property weighted & 1,781 & 1.55 [1.39--1.72] & 0.573 & -- & -- \\
+Pooled, official-household weighted & 1,781 & 1.54 [1.37--1.70] & 0.567 & -- & -- \\
+Pooled, LAD fixed effects & 1,781 & 1.47 [1.30--1.64] & 0.605 & -- & -- \\
+\bottomrule
+\end{tabular}
+\medskip\begin{minipage}{0.98\linewidth}\footnotesize\textit{Notes:} The dependent variable is the all-coverage LSOA mean of $\mathbf{1}\{\mathrm{EPC}_i\in D\text{--}G\}F_l(18{,}015+C_{i0})$ and the predictor is the official 2024 fuel-poverty rate. EPC A--C properties contribute zero and remain in the denominator. Slopes are percentage-point changes per percentage point. The primary and leave-one-area-out fits weight LSOAs equally; each omission removes all LSOAs in the named LAD and refits on the remaining five. These are composition sensitivities, not held-out predictions. Confidence intervals and $p$ values (in Source Data) use MSOA-clustered covariance. Weighted $R^2$ is reported for WLS. The fixed-effects row reports full-model $R^2$; the partial $R^2$ of official fuel poverty conditional on LAD is 0.517. EPC D--G approximates FPEER; the fitted income and structural cost index do not reconstruct household-specific equivalisation or complete 2024 required expenditure. The comparison therefore provides external benchmark agreement rather than an exact LILEE reconstruction.\end{minipage}
+\end{table}

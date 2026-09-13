@@ -1,0 +1,9 @@
+source_value_normalized,target_group,interpretation,review_status
+a,A_B,current EPC rating group,reviewed
+b,A_B,current EPC rating group,reviewed
+c,C,current EPC rating group,reviewed
+d,D,current EPC rating group,reviewed
+e,E_G,current EPC rating group,reviewed
+f,E_G,current EPC rating group,reviewed
+g,E_G,current EPC rating group,reviewed
+<missing>,unknown,missing source value,reviewed

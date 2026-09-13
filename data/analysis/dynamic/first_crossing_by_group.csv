@@ -1,0 +1,106 @@
+group_dimension,group_level,first_crossing_stage,property_count,within_group_share
+all_core,All core,already_at_S0,174371,0.1810952476401255
+all_core,All core,first_at_S1,80224,0.08331766834325334
+all_core,All core,first_at_S2,413258,0.42919441793224206
+all_core,All core,first_at_S3,230333,0.23921530343172331
+all_core,All core,below_through_S3,64683,0.06717736265265577
+lad,Birmingham,already_at_S0,75514,0.22354184489960244
+lad,Birmingham,first_at_S1,32480,0.09614957653334597
+lad,Birmingham,first_at_S2,146592,0.43395193113227376
+lad,Birmingham,first_at_S3,69322,0.20521185173782663
+lad,Birmingham,below_through_S3,13899,0.04114479569695122
+lad,"Bristol, City of",already_at_S0,17568,0.128881748354865
+lad,"Bristol, City of",first_at_S1,7883,0.0578309894285861
+lad,"Bristol, City of",first_at_S2,54479,0.3996669381047751
+lad,"Bristol, City of",first_at_S3,41778,0.3064903052578295
+lad,"Bristol, City of",below_through_S3,14603,0.10713001885394428
+lad,Liverpool,already_at_S0,32593,0.19231972054545562
+lad,Liverpool,first_at_S1,15967,0.09421559776483569
+lad,Liverpool,first_at_S2,80482,0.47489570610067683
+lad,Liverpool,first_at_S3,33898,0.20002006219279767
+lad,Liverpool,below_through_S3,6533,0.03854891339623421
+lad,Manchester,already_at_S0,32767,0.17521429220741025
+lad,Manchester,first_at_S1,15453,0.08263150295971895
+lad,Manchester,first_at_S2,74126,0.39637240590125716
+lad,Manchester,first_at_S3,41387,0.22130783750688462
+lad,Manchester,below_through_S3,23278,0.12447396142472902
+lad,Solihull,already_at_S0,3586,0.06140305816681221
+lad,Solihull,first_at_S1,3354,0.05743052344994093
+lad,Solihull,first_at_S2,28562,0.48906696803136934
+lad,Solihull,first_at_S3,19219,0.3290868307049537
+lad,Solihull,below_through_S3,3680,0.06301261964692385
+lad,Westminster,already_at_S0,12343,0.16709988357295644
+lad,Westminster,first_at_S1,5087,0.06886795007175155
+lad,Westminster,first_at_S2,29017,0.3928329678065687
+lad,Westminster,first_at_S3,24729,0.3347819023637397
+lad,Westminster,below_through_S3,2690,0.03641729618498362
+baseline_burden_quintile,Q1 (lowest),already_at_S0,0,0.0
+baseline_burden_quintile,Q1 (lowest),first_at_S1,0,0.0
+baseline_burden_quintile,Q1 (lowest),first_at_S2,23,0.00011943460695628693
+baseline_burden_quintile,Q1 (lowest),first_at_S3,127868,0.6639941009689782
+baseline_burden_quintile,Q1 (lowest),below_through_S3,64683,0.33588646442406556
+baseline_burden_quintile,Q2,already_at_S0,0,0.0
+baseline_burden_quintile,Q2,first_at_S1,0,0.0
+baseline_burden_quintile,Q2,first_at_S2,105815,0.5494770841338914
+baseline_burden_quintile,Q2,first_at_S3,86759,0.4505229158661086
+baseline_burden_quintile,Q2,below_through_S3,0,0.0
+baseline_burden_quintile,Q3,already_at_S0,0,0.0
+baseline_burden_quintile,Q3,first_at_S1,0,0.0
+baseline_burden_quintile,Q3,first_at_S2,176868,0.9184417418758504
+baseline_burden_quintile,Q3,first_at_S3,15706,0.08155825812414967
+baseline_burden_quintile,Q3,below_through_S3,0,0.0
+baseline_burden_quintile,Q4,already_at_S0,0,0.0
+baseline_burden_quintile,Q4,first_at_S1,62022,0.32206839968012296
+baseline_burden_quintile,Q4,first_at_S2,130552,0.677931600319877
+baseline_burden_quintile,Q4,first_at_S3,0,0.0
+baseline_burden_quintile,Q4,below_through_S3,0,0.0
+baseline_burden_quintile,Q5 (highest),already_at_S0,174371,0.9054799997922865
+baseline_burden_quintile,Q5 (highest),first_at_S1,18202,0.09452000020771344
+baseline_burden_quintile,Q5 (highest),first_at_S2,0,0.0
+baseline_burden_quintile,Q5 (highest),first_at_S3,0,0.0
+baseline_burden_quintile,Q5 (highest),below_through_S3,0,0.0
+baseline_burden_band,10-<20%,already_at_S0,142822,1.0
+baseline_burden_band,10-<20%,first_at_S1,0,0.0
+baseline_burden_band,10-<20%,first_at_S2,0,0.0
+baseline_burden_band,10-<20%,first_at_S3,0,0.0
+baseline_burden_band,10-<20%,below_through_S3,0,0.0
+baseline_burden_band,5-<10%,already_at_S0,0,0.0
+baseline_burden_band,5-<10%,first_at_S1,80224,0.18012726382770436
+baseline_burden_band,5-<10%,first_at_S2,342498,0.769012111169489
+baseline_burden_band,5-<10%,first_at_S3,22652,0.05086062500280663
+baseline_burden_band,5-<10%,below_through_S3,0,0.0
+baseline_burden_band,<5%,already_at_S0,0,0.0
+baseline_burden_band,<5%,first_at_S1,0,0.0
+baseline_burden_band,<5%,first_at_S2,70760,0.2062228232359147
+baseline_burden_band,<5%,first_at_S3,207681,0.605265151956727
+baseline_burden_band,<5%,below_through_S3,64683,0.18851202480735826
+baseline_burden_band,>=20%,already_at_S0,31549,1.0
+baseline_burden_band,>=20%,first_at_S1,0,0.0
+baseline_burden_band,>=20%,first_at_S2,0,0.0
+baseline_burden_band,>=20%,first_at_S3,0,0.0
+baseline_burden_band,>=20%,below_through_S3,0,0.0
+official_fuel_poverty_band,Locally high (>=P75),already_at_S0,91010,0.36374609315672934
+official_fuel_poverty_band,Locally high (>=P75),first_at_S1,28452,0.11371611737715925
+official_fuel_poverty_band,Locally high (>=P75),first_at_S2,93065,0.37195945675893877
+official_fuel_poverty_band,Locally high (>=P75),first_at_S3,31767,0.1269654119471467
+official_fuel_poverty_band,Locally high (>=P75),below_through_S3,5908,0.0236129207600259
+official_fuel_poverty_band,Locally low (<=P25),already_at_S0,17080,0.07249421701576791
+official_fuel_poverty_band,Locally low (<=P25),first_at_S1,11628,0.04935379130324059
+official_fuel_poverty_band,Locally low (<=P25),first_at_S2,90168,0.38270834659705866
+official_fuel_poverty_band,Locally low (<=P25),first_at_S3,81037,0.343952802359882
+official_fuel_poverty_band,Locally low (<=P25),below_through_S3,35692,0.15149084272405086
+official_fuel_poverty_band,Middle local band,already_at_S0,64001,0.13659578736636765
+official_fuel_poverty_band,Middle local band,first_at_S1,39464,0.08422706133695307
+official_fuel_poverty_band,Middle local band,first_at_S2,226750,0.48394704434811747
+official_fuel_poverty_band,Middle local band,first_at_S3,115345,0.24617804555825185
+official_fuel_poverty_band,Middle local band,below_through_S3,22983,0.04905206139030996
+price_carrier,electricity,already_at_S0,27193,0.14275290041471994
+price_carrier,electricity,first_at_S1,6125,0.03215391884088403
+price_carrier,electricity,first_at_S2,34841,0.18290198960575357
+price_carrier,electricity,first_at_S3,70064,0.36780933382329783
+price_carrier,electricity,below_through_S3,52267,0.27438185731534465
+price_carrier,mains_gas,already_at_S0,147178,0.19055152975417508
+price_carrier,mains_gas,first_at_S1,74099,0.09593606247709997
+price_carrier,mains_gas,first_at_S2,378417,0.4899369351056929
+price_carrier,mains_gas,first_at_S3,160269,0.2075004628556706
+price_carrier,mains_gas,below_through_S3,12416,0.01607500980736141

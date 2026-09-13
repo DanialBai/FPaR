@@ -1,0 +1,7 @@
+ladcd,ladnm,spatial_status,assessable_lsoa_count,island_count,undirected_neighbour_link_count,moran_i,permutation_p_two_sided,permutation_count,permutation_mean,permutation_p_bh_six_lads
+E06000023,"Bristol, City of",built_approved_geometry,266,0,728,0.634555277826,0.001,999,-0.00291546295356,0.001
+E08000003,Manchester,built_approved_geometry,293,0,793,0.455529429443,0.001,999,-0.00408158605688,0.001
+E08000012,Liverpool,built_approved_geometry,301,0,846,0.312372777882,0.001,999,-0.00311357882649,0.001
+E08000025,Birmingham,built_approved_geometry,656,0,1864,0.451313267205,0.001,999,-0.000706263046831,0.001
+E08000029,Solihull,built_approved_geometry,134,0,341,0.385061129903,0.001,999,-0.00615650058396,0.001
+E09000033,Westminster,built_approved_geometry,104,0,238,0.276473351151,0.001,999,-0.00973685014849,0.001

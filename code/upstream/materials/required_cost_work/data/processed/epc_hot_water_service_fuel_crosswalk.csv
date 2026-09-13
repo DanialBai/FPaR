@@ -1,0 +1,69 @@
+raw_hotwater_description,mapping_action,unconditional_service_carrier,mapping_rationale,review_status
+"From main system",main_carrier,,Hot water explicitly follows the main system.,reviewed
+"From main system, no cylinder thermostat",main_carrier,,Hot water explicitly follows the main system.,reviewed
+"From main system, plus solar",main_carrier,,Hot water explicitly follows the main system.,reviewed
+"From main system, flue gas heat recovery",main_carrier,,Hot water explicitly follows the main system.,reviewed
+"From main system, waste water heat recovery",main_carrier,,Hot water explicitly follows the main system.,reviewed
+"From main system, plus solar, no cylinder thermostat",main_carrier,,Hot water explicitly follows the main system.,reviewed
+"From main system, flue gas heat recovery, waste water heat recovery",main_carrier,,Hot water explicitly follows the main system.,reviewed
+"From main system, no cylinder thermostat, plus solar",main_carrier,,Hot water explicitly follows the main system.,reviewed
+"O’r brif system, adfer gwres nwyon ffliw",main_carrier,,Hot water explicitly follows the main system.,reviewed
+"From main system, plus solar, flue gas heat recovery",main_carrier,,Hot water explicitly follows the main system.,reviewed
+"O’r brif system",main_carrier,,Hot water explicitly follows the main system.,reviewed
+"r brif system",main_carrier,,Hot water explicitly follows the main system.,reviewed
+"From main system, plus solar, no cylinder thermostat, flue gas heat recovery",main_carrier,,Hot water explicitly follows the main system.,reviewed
+"From main system, no cylinder thermostat, waste water heat recovery",main_carrier,,Hot water explicitly follows the main system.,reviewed
+"From main system, no cylinder thermostat, flue gas heat recovery",main_carrier,,Hot water explicitly follows the main system.,reviewed
+"r brif system, dim thermostat ar y silindr",main_carrier,,Hot water explicitly follows the main system.,reviewed
+"Electric immersion, off-peak",electricity,electricity,Explicit electric hot-water system.,reviewed
+"Electric immersion, standard tariff",electricity,electricity,Explicit electric hot-water system.,reviewed
+"Electric instantaneous at point of use",electricity,electricity,Explicit electric hot-water system.,reviewed
+"No system present: electric immersion assumed",electricity,electricity,Explicit electric hot-water assumption.,reviewed
+"Electric immersion, standard tariff, waste water heat recovery",electricity,electricity,Explicit electric hot-water system.,reviewed
+"Electric heat pump for water heating only",electricity,electricity,Explicit electric hot-water system.,reviewed
+"Electric immersion, off-peak, plus solar",electricity,electricity,Explicit electric hot-water system.,reviewed
+"Electric immersion, standard tariff, plus solar",electricity,electricity,Explicit electric hot-water system.,reviewed
+"Electric heat pump for water heating only, no cylinder thermostat",electricity,electricity,Explicit electric hot-water system.,reviewed
+"Electric immersion, off-peak, waste water heat recovery",electricity,electricity,Explicit electric hot-water system.,reviewed
+"Electric immersion, off-peak, no cylinder thermostat",electricity,electricity,Explicit electric hot-water system.,reviewed
+"Electric instantaneous at point of use, waste water heat recovery",electricity,electricity,Explicit electric hot-water system.,reviewed
+"No hot water system present - electric immersion assumed",electricity,electricity,Explicit electric hot-water assumption.,reviewed
+"Electric immersion, standard tariff, no cylinder thermostat",electricity,electricity,Explicit electric hot-water system.,reviewed
+"Electric heat pump",electricity,electricity,Explicit electric hot-water system.,reviewed
+"Electric immersion, standard tariff, flue gas heat recovery",electricity,electricity,Explicit electric hot-water system.,reviewed
+"Electric instantaneous at point of use, plus solar",electricity,electricity,Explicit electric hot-water system.,reviewed
+"No system present: electric immersion assumed, plus solar",electricity,electricity,Explicit electric hot-water assumption.,reviewed
+"Electric instantaneous at point of use, no cylinder thermostat",electricity,electricity,Explicit electric hot-water system.,reviewed
+"Electric heat pump for water heating only, plus solar",electricity,electricity,Explicit electric hot-water system.,reviewed
+"No system present: electric immersion assumed, flue gas heat recovery",electricity,electricity,Explicit electric hot-water assumption.,reviewed
+"Gas multipoint",mains_gas_if_evidence,,Gas mapping requires mains-gas evidence.,reviewed
+"Gas boiler/circulator",mains_gas_if_evidence,,Gas mapping requires mains-gas evidence.,reviewed
+"Gas boiler/circulator, no cylinder thermostat",mains_gas_if_evidence,,Gas mapping requires mains-gas evidence.,reviewed
+"Gas instantaneous at point of use",mains_gas_if_evidence,,Gas mapping requires mains-gas evidence.,reviewed
+"Gas range cooker, no cylinder thermostat",mains_gas_if_evidence,,Gas mapping requires mains-gas evidence.,reviewed
+"Gas multipoint, plus solar",mains_gas_if_evidence,,Gas mapping requires mains-gas evidence.,reviewed
+"Gas boiler/circulator, plus solar",mains_gas_if_evidence,,Gas mapping requires mains-gas evidence.,reviewed
+"Gas range cooker",mains_gas_if_evidence,,Gas mapping requires mains-gas evidence.,reviewed
+"Gas range cooker, plus solar",mains_gas_if_evidence,,Gas mapping requires mains-gas evidence.,reviewed
+"Gas instantaneous at point of use, plus solar",mains_gas_if_evidence,,Gas mapping requires mains-gas evidence.,reviewed
+"Gas multipoint, flue gas heat recovery",mains_gas_if_evidence,,Gas mapping requires mains-gas evidence.,reviewed
+"Oil boiler/circulator, no cylinder thermostat",heating_oil_if_main,,Oil mapping requires an oil main carrier.,reviewed
+"Oil range cooker, no cylinder thermostat",heating_oil_if_main,,Oil mapping requires an oil main carrier.,reviewed
+"Oil range cooker",heating_oil_if_main,,Oil mapping requires an oil main carrier.,reviewed
+"Oil boiler/circulator",heating_oil_if_main,,Oil mapping requires an oil main carrier.,reviewed
+"Community scheme",heat_network_or_community,heat_network_or_community,Explicit communal hot-water supply.,reviewed
+"Community scheme, no cylinder thermostat",heat_network_or_community,heat_network_or_community,Explicit communal hot-water supply.,reviewed
+"Community scheme with CHP",heat_network_or_community,heat_network_or_community,Explicit communal hot-water supply.,reviewed
+"Community scheme, plus solar",heat_network_or_community,heat_network_or_community,Explicit communal hot-water supply.,reviewed
+"Community scheme with CHP, no cylinder thermostat",heat_network_or_community,heat_network_or_community,Explicit communal hot-water supply.,reviewed
+"Community scheme, plus solar, no cylinder thermostat",heat_network_or_community,heat_network_or_community,Explicit communal hot-water supply.,reviewed
+"Solid fuel range cooker, no cylinder thermostat",solid_fuel_or_biomass,solid_fuel_or_biomass,Explicit unregulated solid-fuel hot-water system.,reviewed
+"Solid fuel boiler/circulator",solid_fuel_or_biomass,solid_fuel_or_biomass,Explicit unregulated solid-fuel hot-water system.,reviewed
+"Solid fuel boiler/circulator, no cylinder thermostat",solid_fuel_or_biomass,solid_fuel_or_biomass,Explicit unregulated solid-fuel hot-water system.,reviewed
+"Solid fuel boiler/circulator, plus solar",solid_fuel_or_biomass,solid_fuel_or_biomass,Explicit unregulated solid-fuel hot-water system.,reviewed
+"Heat pump",unknown,unknown,Description does not safely identify the priced carrier.,reviewed
+"From secondary system, no cylinder thermostat",unknown,unknown,Secondary-system carrier is unresolved.,reviewed
+"From secondary system",unknown,unknown,Secondary-system carrier is unresolved.,reviewed
+"From second main heating system",unknown,unknown,Second-main-system carrier is unresolved.,reviewed
+"From second main heating system, plus solar",unknown,unknown,Second-main-system carrier is unresolved.,reviewed
+"From secondary system, plus solar",unknown,unknown,Secondary-system carrier is unresolved.,reviewed

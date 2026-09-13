@@ -1,0 +1,28 @@
+{
+  "date": "2026-09-11",
+  "purpose": "Show that the hidden-exposure class varies over the gas-electricity price space by tracing which reference areas are retained, which areas enter and which exit under each declared single-state classification, and by profiling the retained, entering and exiting areas under electricity-only and gas-only threefold unit prices",
+  "held_fixed": [
+    "962869 core properties",
+    "accepted income distributions",
+    "S1-S3 equal-weight FPaR and its 182 reference hidden LSOAs",
+    "official 2024 fuel-poverty upper-quarter boundary",
+    "fifteen declared price states from outputs/six_area_price_space_revision_v1/run_20260907_01"
+  ],
+  "primary_contrast": "electricity_3x versus reference (217 hidden; 134 retained, 83 entering, 48 exiting)",
+  "secondary_contrast": "gas_3x versus reference",
+  "transition_groups": {
+    "retained": "reference hidden and single-state hidden",
+    "entering": "not reference hidden, single-state hidden",
+    "exiting": "reference hidden, not single-state hidden",
+    "comparison_remaining": "reference below-both areas that do not enter"
+  },
+  "profile_variables": [
+    "electric heating share", "mains-gas heating share", "flat share", "built after 1990", "built before 1930",
+    "EPC A-C", "EPC E-G", "private renting", "social renting", "owner occupation", "home size",
+    "fitted mean income", "fitted tenth-percentile income", "common-price gas increment", "common-price electricity increment",
+    "reference FPaR", "official 2024 fuel poverty", "S0 and state mean P90 burden", "core property count"
+  ],
+  "bootstrap": "1000 stratified whole-MSOA draws within each LAD, pooled six-area equal-LSOA means, seed 20260911",
+  "geometry": "exposure divided by the within-LAD 75th-percentile cut-off for reference FPaR and for each single-state mean P90 burden; hidden eligibility requires official fuel poverty below the local upper quarter",
+  "interpretation": "Single-state P90 classes are distinct estimands from reference FPaR. Entry and exit describe classification changes at a within-LAD percentile boundary under deterministic price conditions; they are not forecasts, intervention effects or measures of realised hardship. Profiles are descriptive equal-LSOA means among correlated conditions."
+}

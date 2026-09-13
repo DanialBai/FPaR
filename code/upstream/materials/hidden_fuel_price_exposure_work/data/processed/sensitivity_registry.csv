@@ -1,0 +1,27 @@
+sensitivity_id,family,reference_value,comparison_value,cross_product_allowed,review_status
+risk_p70,threshold,risk_p75,risk_p70,false,reviewed
+risk_p80,threshold,risk_p75,risk_p80,false,reviewed
+fp_not_high_p70,threshold,fp_not_high_p75,fp_not_high_p70,false,reviewed
+fp_not_high_p80,threshold,fp_not_high_p75,fp_not_high_p80,false,reviewed
+fp_strict_low_p20,threshold,fp_strict_low_p25,fp_strict_low_p20,false,reviewed
+fp_strict_low_p30,threshold,fp_strict_low_p25,fp_strict_low_p30,false,reviewed
+equal_lad_pool,pooling,within_lad,equal_lad_global,false,reviewed
+support_p80,support,support_p50,support_p80,false,reviewed
+support_p90,support,support_p50,support_p90,false,reviewed
+msoa,geography,lsoa,msoa,false,reviewed
+msoa_upper,income,msoa_mean,msoa_upper,false,reviewed
+msoa_lower,income,msoa_mean,msoa_lower,false,reviewed
+valid10,sample,coverage,valid10,false,reviewed
+strict_uprn,sample,coverage,strict_uprn,false,reviewed
+valid10_strict_uprn,sample,coverage,valid10_strict_uprn,true,reviewed
+common_reference,price_geography,actual_region,six_lad_common_reference,false,reviewed
+standard_credit,payment,Direct Debit,Standard Credit,false,reviewed
+prepayment,payment,Direct Debit,Prepayment,false,reviewed
+dominant_method,method,all_methods,rdsap_2012_inferred,false,reviewed
+transition,transition,all,flagged_unflagged,false,reviewed
+exclude_score_100,score_100,include,exclude,false,reviewed
+s6a,contemporary,equal_weight_S1_S2_S3,S6a,false,reviewed
+s6b,contemporary,equal_weight_S1_S2_S3,S6b,false,reviewed
+s6c,contemporary,equal_weight_S1_S2_S3,S6c,false,reviewed
+s3_minus_s4,buffering,S3,S3_minus_S4,false,reviewed
+oil_s5,oil,core_separate,S0_oil_S5,false,reviewed

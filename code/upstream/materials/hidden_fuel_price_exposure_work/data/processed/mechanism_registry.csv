@@ -1,0 +1,11 @@
+mechanism_id,block_id,measure_role,interpretation,review_status
+income_mean,income_tail,continuous,accepted LSOA model parameter,reviewed
+income_q10,income_tail,continuous,accepted LSOA lower-tail summary,reviewed
+income_p90_p10_ratio,income_tail,continuous,scale-free dispersion from accepted LSOA fitted quantiles,reviewed
+housing_need,housing_need_fabric,composition,EPC need and dwelling structure proxy,reviewed
+fabric,housing_need_fabric,composition,EPC component-efficiency descriptor,reviewed
+fuel_carrier,fuel_price_transmission,composition,WP4 canonical price carrier,reviewed
+unit_price_contribution,fuel_price_transmission,accounting,signed mean burden contribution,reviewed
+standing_charge_contribution,fuel_price_transmission,accounting,signed mean burden contribution,reviewed
+tenure_proxy,tenure_limited_control_proxy,composition,EPC tenure proxy not legal tenure,reviewed
+support_selection,support_diagnostic,composition,core versus coverage composition contrast,reviewed

@@ -1,0 +1,69 @@
+{
+  "date": "2026-09-07",
+  "purpose": "Price-space framing with a fixed historical reference diagnostic and corrected contemporary tariffs",
+  "held_fixed": [
+    "962869 core properties",
+    "accepted income distributions",
+    "S1-S3 equal-weight FPaR",
+    "182 broad hidden reference LSOAs"
+  ],
+  "scenario_states": [
+    "S0",
+    "S1",
+    "S2",
+    "S3",
+    "S4",
+    "S6a",
+    "S6b",
+    "S6c"
+  ],
+  "composition_states": {
+    "gas_3x": [
+      3,
+      1,
+      0
+    ],
+    "electricity_3x": [
+      1,
+      3,
+      0
+    ],
+    "common_3x": [
+      3,
+      3,
+      0
+    ],
+    "standing_100": [
+      1,
+      1,
+      100
+    ]
+  },
+  "current_relative_states": {
+    "current_gas_150": [
+      1.5,
+      1
+    ],
+    "current_electricity_150": [
+      1,
+      1.5
+    ],
+    "current_common_150": [
+      1.5,
+      1.5
+    ]
+  },
+  "metrics": [
+    "scenario-specific P90 burden",
+    "probability above 10 percent",
+    "high-burden share",
+    "AGaR P90",
+    "property rank vs S0",
+    "LSOA mean P90 rank vs S0 and reference FPaR",
+    "within-LAD quartile and hidden-class Jaccard",
+    "fixed reference group response",
+    "risk-mass coverage counts",
+    "current-relative structural headroom"
+  ],
+  "interpretation": "Design-selected deterministic conditions, not forecast probabilities. Recomputed single-state P90 classes are not alternative FPaR ensembles. Zero standing increment means no additional charge relative to S0, not zero standing charges."
+}

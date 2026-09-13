@@ -1,0 +1,7 @@
+{
+  "code/upstream/scripts/generate_paper1_wp6_figures.py": {
+    "source_sha256": "032a2e4c41a3e7ffeae1d5a162d0f5c7bc3f4fb89c54cbd06aa1b53fe1ec8542",
+    "bundle_sha256": "c586bf9e4ac75357570ed68bbc20b6f801ca97e24c9b7855b478a6304047411f",
+    "change": "Accept the precomputed published England outline in paths; all other calculations unchanged."
+  }
+}

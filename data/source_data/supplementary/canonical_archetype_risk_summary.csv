@@ -1,0 +1,536 @@
+ladcd,ladnm,archetype,property_count,mean_property_FPaR_P90,archetype_publication_status
+E06000023,"Bristol, City of",bungalow|A_B|owner_occupied|mains_gas,32,0.0618240147043,publishable
+E06000023,"Bristol, City of",bungalow|A_B|unknown|mains_gas,47,0.061168017857,publishable
+E06000023,"Bristol, City of",bungalow|C|owner_occupied|mains_gas,347,0.11449919928,publishable
+E06000023,"Bristol, City of",bungalow|C|private_rented|mains_gas,140,0.11144491937,publishable
+E06000023,"Bristol, City of",bungalow|C|social_rented|mains_gas,454,0.105892626005,publishable
+E06000023,"Bristol, City of",bungalow|C|unknown|mains_gas,65,0.101369604874,publishable
+E06000023,"Bristol, City of",bungalow|D|owner_occupied|mains_gas,685,0.161260203888,publishable
+E06000023,"Bristol, City of",bungalow|D|private_rented|mains_gas,121,0.150500799251,publishable
+E06000023,"Bristol, City of",bungalow|D|social_rented|electricity,48,0.0901508924125,publishable
+E06000023,"Bristol, City of",bungalow|D|social_rented|mains_gas,238,0.129957303235,publishable
+E06000023,"Bristol, City of",bungalow|D|unknown|mains_gas,46,0.16451101633,publishable
+E06000023,"Bristol, City of",bungalow|E_G|owner_occupied|electricity,65,0.141016443518,publishable
+E06000023,"Bristol, City of",bungalow|E_G|owner_occupied|mains_gas,182,0.243046032917,publishable
+E06000023,"Bristol, City of",bungalow|E_G|private_rented|electricity,80,0.122556375731,publishable
+E06000023,"Bristol, City of",bungalow|E_G|private_rented|mains_gas,32,0.235122110625,publishable
+E06000023,"Bristol, City of",flat|A_B|owner_occupied|electricity,547,0.0623897779489,publishable
+E06000023,"Bristol, City of",flat|A_B|owner_occupied|mains_gas,870,0.10724007981,publishable
+E06000023,"Bristol, City of",flat|A_B|private_rented|electricity,974,0.0754422366342,publishable
+E06000023,"Bristol, City of",flat|A_B|private_rented|mains_gas,989,0.12531153722,publishable
+E06000023,"Bristol, City of",flat|A_B|social_rented|electricity,305,0.0586836365248,publishable
+E06000023,"Bristol, City of",flat|A_B|social_rented|mains_gas,356,0.0888332479149,publishable
+E06000023,"Bristol, City of",flat|A_B|unknown|electricity,1195,0.0805182853035,publishable
+E06000023,"Bristol, City of",flat|A_B|unknown|mains_gas,1968,0.0836518334903,publishable
+E06000023,"Bristol, City of",flat|C|owner_occupied|electricity,2143,0.0875865155051,publishable
+E06000023,"Bristol, City of",flat|C|owner_occupied|mains_gas,4327,0.128644713741,publishable
+E06000023,"Bristol, City of",flat|C|private_rented|electricity,3366,0.093382740742,publishable
+E06000023,"Bristol, City of",flat|C|private_rented|mains_gas,7366,0.14305254134,publishable
+E06000023,"Bristol, City of",flat|C|social_rented|electricity,1634,0.0765783537233,publishable
+E06000023,"Bristol, City of",flat|C|social_rented|mains_gas,5021,0.105280037005,publishable
+E06000023,"Bristol, City of",flat|C|unknown|electricity,2007,0.0901032003954,publishable
+E06000023,"Bristol, City of",flat|C|unknown|mains_gas,1499,0.151381457241,publishable
+E06000023,"Bristol, City of",flat|D|owner_occupied|electricity,1427,0.127333873927,publishable
+E06000023,"Bristol, City of",flat|D|owner_occupied|mains_gas,2983,0.229300514442,publishable
+E06000023,"Bristol, City of",flat|D|private_rented|electricity,2457,0.143405287764,publishable
+E06000023,"Bristol, City of",flat|D|private_rented|mains_gas,5410,0.231719822012,publishable
+E06000023,"Bristol, City of",flat|D|social_rented|electricity,1006,0.12111969939,publishable
+E06000023,"Bristol, City of",flat|D|social_rented|mains_gas,1081,0.170457592233,publishable
+E06000023,"Bristol, City of",flat|D|unknown|electricity,1006,0.144192751118,publishable
+E06000023,"Bristol, City of",flat|D|unknown|mains_gas,750,0.249394075991,publishable
+E06000023,"Bristol, City of",flat|E_G|owner_occupied|electricity,977,0.228392017788,publishable
+E06000023,"Bristol, City of",flat|E_G|owner_occupied|mains_gas,550,0.338691689595,publishable
+E06000023,"Bristol, City of",flat|E_G|private_rented|electricity,2106,0.237645530207,publishable
+E06000023,"Bristol, City of",flat|E_G|private_rented|mains_gas,781,0.324432476475,publishable
+E06000023,"Bristol, City of",flat|E_G|social_rented|electricity,460,0.195679726946,publishable
+E06000023,"Bristol, City of",flat|E_G|social_rented|mains_gas,149,0.242911218431,publishable
+E06000023,"Bristol, City of",flat|E_G|unknown|electricity,527,0.263505457409,publishable
+E06000023,"Bristol, City of",flat|E_G|unknown|mains_gas,132,0.371516121556,publishable
+E06000023,"Bristol, City of",house|A_B|owner_occupied|electricity,111,0.0630573149997,publishable
+E06000023,"Bristol, City of",house|A_B|owner_occupied|mains_gas,1009,0.0818983803064,publishable
+E06000023,"Bristol, City of",house|A_B|private_rented|mains_gas,181,0.107516286418,publishable
+E06000023,"Bristol, City of",house|A_B|social_rented|mains_gas,209,0.0758803550391,publishable
+E06000023,"Bristol, City of",house|A_B|unknown|electricity,477,0.0563400673727,publishable
+E06000023,"Bristol, City of",house|A_B|unknown|mains_gas,2196,0.0743055620418,publishable
+E06000023,"Bristol, City of",house|C|owner_occupied|electricity,113,0.11049830834,publishable
+E06000023,"Bristol, City of",house|C|owner_occupied|mains_gas,12325,0.141219214567,publishable
+E06000023,"Bristol, City of",house|C|private_rented|electricity,35,0.086405507473,publishable
+E06000023,"Bristol, City of",house|C|private_rented|mains_gas,4877,0.152733602982,publishable
+E06000023,"Bristol, City of",house|C|social_rented|mains_gas,3730,0.137486324734,publishable
+E06000023,"Bristol, City of",house|C|unknown|electricity,103,0.0923863808112,publishable
+E06000023,"Bristol, City of",house|C|unknown|mains_gas,1148,0.146579208833,publishable
+E06000023,"Bristol, City of",house|D|owner_occupied|electricity,271,0.126195080926,publishable
+E06000023,"Bristol, City of",house|D|owner_occupied|mains_gas,24113,0.19895831789,publishable
+E06000023,"Bristol, City of",house|D|private_rented|electricity,82,0.128369003249,publishable
+E06000023,"Bristol, City of",house|D|private_rented|mains_gas,6662,0.222269983611,publishable
+E06000023,"Bristol, City of",house|D|social_rented|electricity,50,0.117675905287,publishable
+E06000023,"Bristol, City of",house|D|social_rented|mains_gas,2101,0.178638617506,publishable
+E06000023,"Bristol, City of",house|D|unknown|electricity,40,0.153519300382,publishable
+E06000023,"Bristol, City of",house|D|unknown|mains_gas,2114,0.211559419945,publishable
+E06000023,"Bristol, City of",house|E_G|owner_occupied|electricity,651,0.227174720026,publishable
+E06000023,"Bristol, City of",house|E_G|owner_occupied|mains_gas,7183,0.316080564244,publishable
+E06000023,"Bristol, City of",house|E_G|private_rented|electricity,146,0.25398685637,publishable
+E06000023,"Bristol, City of",house|E_G|private_rented|mains_gas,1224,0.350535130576,publishable
+E06000023,"Bristol, City of",house|E_G|social_rented|electricity,39,0.20990175466,publishable
+E06000023,"Bristol, City of",house|E_G|social_rented|mains_gas,327,0.259704272595,publishable
+E06000023,"Bristol, City of",house|E_G|unknown|electricity,61,0.250986815813,publishable
+E06000023,"Bristol, City of",house|E_G|unknown|mains_gas,727,0.329723814004,publishable
+E06000023,"Bristol, City of",maisonette|A_B|owner_occupied|mains_gas,34,0.13775737249,publishable
+E06000023,"Bristol, City of",maisonette|A_B|private_rented|mains_gas,34,0.143967098667,publishable
+E06000023,"Bristol, City of",maisonette|A_B|unknown|mains_gas,63,0.112753073962,publishable
+E06000023,"Bristol, City of",maisonette|C|owner_occupied|electricity,39,0.116664749319,publishable
+E06000023,"Bristol, City of",maisonette|C|owner_occupied|mains_gas,421,0.153419485666,publishable
+E06000023,"Bristol, City of",maisonette|C|private_rented|electricity,88,0.112278100143,publishable
+E06000023,"Bristol, City of",maisonette|C|private_rented|mains_gas,724,0.202245943413,publishable
+E06000023,"Bristol, City of",maisonette|C|social_rented|electricity,53,0.128695428416,publishable
+E06000023,"Bristol, City of",maisonette|C|social_rented|mains_gas,415,0.142067817461,publishable
+E06000023,"Bristol, City of",maisonette|C|unknown|electricity,68,0.0766068787791,publishable
+E06000023,"Bristol, City of",maisonette|C|unknown|mains_gas,122,0.218107125577,publishable
+E06000023,"Bristol, City of",maisonette|D|owner_occupied|electricity,78,0.164297087691,publishable
+E06000023,"Bristol, City of",maisonette|D|owner_occupied|mains_gas,456,0.294555405817,publishable
+E06000023,"Bristol, City of",maisonette|D|private_rented|electricity,120,0.206064599434,publishable
+E06000023,"Bristol, City of",maisonette|D|private_rented|mains_gas,868,0.368707819351,publishable
+E06000023,"Bristol, City of",maisonette|D|social_rented|electricity,65,0.204978055269,publishable
+E06000023,"Bristol, City of",maisonette|D|social_rented|mains_gas,152,0.247296449257,publishable
+E06000023,"Bristol, City of",maisonette|D|unknown|electricity,57,0.20317948657,publishable
+E06000023,"Bristol, City of",maisonette|D|unknown|mains_gas,118,0.367107637388,publishable
+E06000023,"Bristol, City of",maisonette|E_G|owner_occupied|electricity,81,0.340367787278,publishable
+E06000023,"Bristol, City of",maisonette|E_G|owner_occupied|mains_gas,161,0.416289298638,publishable
+E06000023,"Bristol, City of",maisonette|E_G|private_rented|electricity,186,0.404641566943,publishable
+E06000023,"Bristol, City of",maisonette|E_G|private_rented|mains_gas,189,0.469593115139,publishable
+E06000023,"Bristol, City of",maisonette|E_G|social_rented|electricity,40,0.285358368015,publishable
+E06000023,"Bristol, City of",maisonette|E_G|unknown|electricity,36,0.359066367874,publishable
+E06000023,"Bristol, City of",maisonette|E_G|unknown|mains_gas,32,0.431381465373,publishable
+E06000023,"Bristol, City of",suppressed_small_cell_pool,355,0.103787944757,pooled_small_cell
+E08000003,Manchester,bungalow|A_B|owner_occupied|mains_gas,46,0.0929220246478,publishable
+E08000003,Manchester,bungalow|A_B|social_rented|electricity,33,0.0560994022733,publishable
+E08000003,Manchester,bungalow|A_B|social_rented|mains_gas,173,0.0707473153306,publishable
+E08000003,Manchester,bungalow|A_B|unknown|mains_gas,38,0.0882115532825,publishable
+E08000003,Manchester,bungalow|C|owner_occupied|mains_gas,169,0.150823181834,publishable
+E08000003,Manchester,bungalow|C|private_rented|mains_gas,62,0.14917340135,publishable
+E08000003,Manchester,bungalow|C|social_rented|mains_gas,769,0.13523947942,publishable
+E08000003,Manchester,bungalow|D|owner_occupied|mains_gas,315,0.210841541404,publishable
+E08000003,Manchester,bungalow|D|private_rented|mains_gas,78,0.256943800134,publishable
+E08000003,Manchester,bungalow|D|social_rented|mains_gas,307,0.145036619709,publishable
+E08000003,Manchester,bungalow|D|unknown|mains_gas,37,0.191142704163,publishable
+E08000003,Manchester,bungalow|E_G|owner_occupied|mains_gas,89,0.34834850155,publishable
+E08000003,Manchester,flat|A_B|owner_occupied|electricity,3454,0.0500498397498,publishable
+E08000003,Manchester,flat|A_B|owner_occupied|mains_gas,743,0.0958279259244,publishable
+E08000003,Manchester,flat|A_B|private_rented|electricity,2599,0.0623077740992,publishable
+E08000003,Manchester,flat|A_B|private_rented|mains_gas,693,0.109117740532,publishable
+E08000003,Manchester,flat|A_B|social_rented|electricity,413,0.0629685945264,publishable
+E08000003,Manchester,flat|A_B|social_rented|mains_gas,349,0.0905477740964,publishable
+E08000003,Manchester,flat|A_B|unknown|electricity,8396,0.0607908271423,publishable
+E08000003,Manchester,flat|A_B|unknown|mains_gas,726,0.0892848687285,publishable
+E08000003,Manchester,flat|C|owner_occupied|electricity,5014,0.0889115540207,publishable
+E08000003,Manchester,flat|C|owner_occupied|mains_gas,3457,0.133583165721,publishable
+E08000003,Manchester,flat|C|private_rented|electricity,10129,0.0999239267988,publishable
+E08000003,Manchester,flat|C|private_rented|mains_gas,6081,0.149716061064,publishable
+E08000003,Manchester,flat|C|social_rented|electricity,1986,0.0962986047098,publishable
+E08000003,Manchester,flat|C|social_rented|mains_gas,10418,0.136783516024,publishable
+E08000003,Manchester,flat|C|unknown|electricity,3400,0.0833516927479,publishable
+E08000003,Manchester,flat|C|unknown|mains_gas,571,0.137246006043,publishable
+E08000003,Manchester,flat|D|owner_occupied|electricity,1770,0.143775958441,publishable
+E08000003,Manchester,flat|D|owner_occupied|mains_gas,1100,0.199586218685,publishable
+E08000003,Manchester,flat|D|private_rented|electricity,4136,0.157339447725,publishable
+E08000003,Manchester,flat|D|private_rented|mains_gas,3589,0.210887810074,publishable
+E08000003,Manchester,flat|D|social_rented|electricity,1174,0.12221603986,publishable
+E08000003,Manchester,flat|D|social_rented|mains_gas,1611,0.182644862258,publishable
+E08000003,Manchester,flat|D|unknown|electricity,997,0.132702821056,publishable
+E08000003,Manchester,flat|D|unknown|mains_gas,217,0.199337188988,publishable
+E08000003,Manchester,flat|E_G|owner_occupied|electricity,778,0.213016318751,publishable
+E08000003,Manchester,flat|E_G|owner_occupied|mains_gas,234,0.334648859483,publishable
+E08000003,Manchester,flat|E_G|private_rented|electricity,2005,0.232389310808,publishable
+E08000003,Manchester,flat|E_G|private_rented|mains_gas,769,0.304928002419,publishable
+E08000003,Manchester,flat|E_G|social_rented|electricity,759,0.190070283248,publishable
+E08000003,Manchester,flat|E_G|social_rented|mains_gas,183,0.241407102965,publishable
+E08000003,Manchester,flat|E_G|unknown|electricity,547,0.184889884847,publishable
+E08000003,Manchester,flat|E_G|unknown|mains_gas,48,0.326128111907,publishable
+E08000003,Manchester,house|A_B|owner_occupied|electricity,220,0.0613119685345,publishable
+E08000003,Manchester,house|A_B|owner_occupied|mains_gas,1694,0.105517795056,publishable
+E08000003,Manchester,house|A_B|private_rented|mains_gas,172,0.138571547106,publishable
+E08000003,Manchester,house|A_B|social_rented|mains_gas,756,0.114351592899,publishable
+E08000003,Manchester,house|A_B|unknown|electricity,259,0.0699850587215,publishable
+E08000003,Manchester,house|A_B|unknown|mains_gas,4672,0.108391846139,publishable
+E08000003,Manchester,house|C|owner_occupied|electricity,112,0.112538210264,publishable
+E08000003,Manchester,house|C|owner_occupied|mains_gas,14100,0.185454864535,publishable
+E08000003,Manchester,house|C|private_rented|electricity,57,0.231947317107,publishable
+E08000003,Manchester,house|C|private_rented|mains_gas,8789,0.214525322292,publishable
+E08000003,Manchester,house|C|social_rented|electricity,469,0.111145105518,publishable
+E08000003,Manchester,house|C|social_rented|mains_gas,17393,0.183370700423,publishable
+E08000003,Manchester,house|C|unknown|electricity,128,0.120657433841,publishable
+E08000003,Manchester,house|C|unknown|mains_gas,1218,0.19030961743,publishable
+E08000003,Manchester,house|D|owner_occupied|electricity,149,0.181011972487,publishable
+E08000003,Manchester,house|D|owner_occupied|mains_gas,20705,0.269545524044,publishable
+E08000003,Manchester,house|D|private_rented|electricity,113,0.222673939486,publishable
+E08000003,Manchester,house|D|private_rented|mains_gas,10950,0.313355154119,publishable
+E08000003,Manchester,house|D|social_rented|mains_gas,9459,0.22959392742,publishable
+E08000003,Manchester,house|D|unknown|mains_gas,1317,0.274765692366,publishable
+E08000003,Manchester,house|E_G|owner_occupied|electricity,479,0.341197473373,publishable
+E08000003,Manchester,house|E_G|owner_occupied|mains_gas,6544,0.436857037026,publishable
+E08000003,Manchester,house|E_G|private_rented|electricity,158,0.317009912888,publishable
+E08000003,Manchester,house|E_G|private_rented|mains_gas,2141,0.448434792757,publishable
+E08000003,Manchester,house|E_G|social_rented|electricity,37,0.310595698367,publishable
+E08000003,Manchester,house|E_G|social_rented|mains_gas,1283,0.336446811943,publishable
+E08000003,Manchester,house|E_G|unknown|electricity,39,0.371015829547,publishable
+E08000003,Manchester,house|E_G|unknown|mains_gas,447,0.398669378924,publishable
+E08000003,Manchester,maisonette|C|owner_occupied|electricity,76,0.113148009436,publishable
+E08000003,Manchester,maisonette|C|owner_occupied|mains_gas,216,0.15038008948,publishable
+E08000003,Manchester,maisonette|C|private_rented|electricity,142,0.135027056131,publishable
+E08000003,Manchester,maisonette|C|private_rented|mains_gas,287,0.194233725302,publishable
+E08000003,Manchester,maisonette|C|social_rented|mains_gas,468,0.161792690517,publishable
+E08000003,Manchester,maisonette|C|unknown|electricity,93,0.107739427741,publishable
+E08000003,Manchester,maisonette|D|owner_occupied|electricity,88,0.154224550272,publishable
+E08000003,Manchester,maisonette|D|owner_occupied|mains_gas,119,0.280283415929,publishable
+E08000003,Manchester,maisonette|D|private_rented|electricity,129,0.197814504113,publishable
+E08000003,Manchester,maisonette|D|private_rented|mains_gas,218,0.297732965691,publishable
+E08000003,Manchester,maisonette|D|social_rented|mains_gas,155,0.212926648025,publishable
+E08000003,Manchester,maisonette|E_G|owner_occupied|electricity,53,0.235589029502,publishable
+E08000003,Manchester,maisonette|E_G|private_rented|electricity,100,0.287751546958,publishable
+E08000003,Manchester,maisonette|E_G|private_rented|mains_gas,55,0.412313707326,publishable
+E08000003,Manchester,suppressed_small_cell_pool,490,0.175271437393,pooled_small_cell
+E08000012,Liverpool,bungalow|A_B|owner_occupied|mains_gas,44,0.0834872275646,publishable
+E08000012,Liverpool,bungalow|A_B|social_rented|mains_gas,69,0.0816940137245,publishable
+E08000012,Liverpool,bungalow|A_B|unknown|mains_gas,98,0.101637676935,publishable
+E08000012,Liverpool,bungalow|C|owner_occupied|mains_gas,501,0.148771895914,publishable
+E08000012,Liverpool,bungalow|C|private_rented|mains_gas,108,0.169627883106,publishable
+E08000012,Liverpool,bungalow|C|social_rented|mains_gas,2364,0.16581290693,publishable
+E08000012,Liverpool,bungalow|C|unknown|mains_gas,79,0.16851413291,publishable
+E08000012,Liverpool,bungalow|D|owner_occupied|mains_gas,566,0.191843227245,publishable
+E08000012,Liverpool,bungalow|D|private_rented|mains_gas,60,0.193099743322,publishable
+E08000012,Liverpool,bungalow|D|social_rented|mains_gas,1019,0.192126592408,publishable
+E08000012,Liverpool,bungalow|D|unknown|mains_gas,58,0.199253417899,publishable
+E08000012,Liverpool,bungalow|E_G|owner_occupied|mains_gas,158,0.314067884052,publishable
+E08000012,Liverpool,flat|A_B|owner_occupied|electricity,1071,0.0718871226616,publishable
+E08000012,Liverpool,flat|A_B|owner_occupied|mains_gas,671,0.116279027222,publishable
+E08000012,Liverpool,flat|A_B|private_rented|electricity,1345,0.0750055246982,publishable
+E08000012,Liverpool,flat|A_B|private_rented|mains_gas,611,0.129415739398,publishable
+E08000012,Liverpool,flat|A_B|social_rented|electricity,106,0.0681112879987,publishable
+E08000012,Liverpool,flat|A_B|social_rented|mains_gas,475,0.113033617652,publishable
+E08000012,Liverpool,flat|A_B|unknown|electricity,4287,0.0735894106177,publishable
+E08000012,Liverpool,flat|A_B|unknown|mains_gas,871,0.104211705336,publishable
+E08000012,Liverpool,flat|C|owner_occupied|electricity,2837,0.11310237309,publishable
+E08000012,Liverpool,flat|C|owner_occupied|mains_gas,3610,0.156420218985,publishable
+E08000012,Liverpool,flat|C|private_rented|electricity,4654,0.129786927665,publishable
+E08000012,Liverpool,flat|C|private_rented|mains_gas,5084,0.168551198563,publishable
+E08000012,Liverpool,flat|C|social_rented|electricity,441,0.0976262243976,publishable
+E08000012,Liverpool,flat|C|social_rented|mains_gas,9166,0.140142209076,publishable
+E08000012,Liverpool,flat|C|unknown|electricity,2136,0.10386936283,publishable
+E08000012,Liverpool,flat|C|unknown|mains_gas,583,0.145820996273,publishable
+E08000012,Liverpool,flat|D|owner_occupied|electricity,1302,0.184524412382,publishable
+E08000012,Liverpool,flat|D|owner_occupied|mains_gas,1506,0.237522457581,publishable
+E08000012,Liverpool,flat|D|private_rented|electricity,2594,0.190489075902,publishable
+E08000012,Liverpool,flat|D|private_rented|mains_gas,3171,0.246225195669,publishable
+E08000012,Liverpool,flat|D|social_rented|electricity,275,0.173066279592,publishable
+E08000012,Liverpool,flat|D|social_rented|mains_gas,2323,0.213594426641,publishable
+E08000012,Liverpool,flat|D|unknown|electricity,722,0.155586343624,publishable
+E08000012,Liverpool,flat|D|unknown|mains_gas,298,0.229459119475,publishable
+E08000012,Liverpool,flat|E_G|owner_occupied|electricity,775,0.262496045508,publishable
+E08000012,Liverpool,flat|E_G|owner_occupied|mains_gas,373,0.380850191325,publishable
+E08000012,Liverpool,flat|E_G|private_rented|electricity,1832,0.268200017361,publishable
+E08000012,Liverpool,flat|E_G|private_rented|mains_gas,808,0.380380428724,publishable
+E08000012,Liverpool,flat|E_G|social_rented|electricity,278,0.27210021799,publishable
+E08000012,Liverpool,flat|E_G|social_rented|mains_gas,210,0.323972984421,publishable
+E08000012,Liverpool,flat|E_G|unknown|electricity,249,0.29808861995,publishable
+E08000012,Liverpool,flat|E_G|unknown|mains_gas,112,0.354945659871,publishable
+E08000012,Liverpool,house|A_B|owner_occupied|electricity,44,0.0554067528265,publishable
+E08000012,Liverpool,house|A_B|owner_occupied|mains_gas,2525,0.116973937875,publishable
+E08000012,Liverpool,house|A_B|private_rented|mains_gas,234,0.138106716301,publishable
+E08000012,Liverpool,house|A_B|social_rented|mains_gas,1402,0.112731985126,publishable
+E08000012,Liverpool,house|A_B|unknown|electricity,74,0.0732096954373,publishable
+E08000012,Liverpool,house|A_B|unknown|mains_gas,3870,0.119885684907,publishable
+E08000012,Liverpool,house|C|owner_occupied|electricity,75,0.129980852823,publishable
+E08000012,Liverpool,house|C|owner_occupied|mains_gas,16887,0.184498634343,publishable
+E08000012,Liverpool,house|C|private_rented|mains_gas,7697,0.215568352332,publishable
+E08000012,Liverpool,house|C|social_rented|mains_gas,18342,0.192931429896,publishable
+E08000012,Liverpool,house|C|unknown|mains_gas,1112,0.170408535182,publishable
+E08000012,Liverpool,house|D|owner_occupied|electricity,145,0.212982090796,publishable
+E08000012,Liverpool,house|D|owner_occupied|mains_gas,24167,0.246204465361,publishable
+E08000012,Liverpool,house|D|private_rented|electricity,53,0.292871446745,publishable
+E08000012,Liverpool,house|D|private_rented|mains_gas,9141,0.291419587388,publishable
+E08000012,Liverpool,house|D|social_rented|mains_gas,7443,0.256339834965,publishable
+E08000012,Liverpool,house|D|unknown|mains_gas,1705,0.245435045392,publishable
+E08000012,Liverpool,house|E_G|owner_occupied|electricity,637,0.333398622973,publishable
+E08000012,Liverpool,house|E_G|owner_occupied|mains_gas,8429,0.374444350419,publishable
+E08000012,Liverpool,house|E_G|private_rented|electricity,222,0.368082563634,publishable
+E08000012,Liverpool,house|E_G|private_rented|mains_gas,2341,0.435606745194,publishable
+E08000012,Liverpool,house|E_G|social_rented|electricity,50,0.309483967229,publishable
+E08000012,Liverpool,house|E_G|social_rented|mains_gas,410,0.410749610696,publishable
+E08000012,Liverpool,house|E_G|unknown|electricity,34,0.333096246541,publishable
+E08000012,Liverpool,house|E_G|unknown|mains_gas,834,0.378883490604,publishable
+E08000012,Liverpool,maisonette|C|owner_occupied|electricity,57,0.136625937914,publishable
+E08000012,Liverpool,maisonette|C|owner_occupied|mains_gas,77,0.205129730388,publishable
+E08000012,Liverpool,maisonette|C|private_rented|electricity,65,0.165205677746,publishable
+E08000012,Liverpool,maisonette|C|private_rented|mains_gas,93,0.21705829536,publishable
+E08000012,Liverpool,maisonette|C|social_rented|mains_gas,381,0.138691343598,publishable
+E08000012,Liverpool,maisonette|D|owner_occupied|electricity,53,0.172915000527,publishable
+E08000012,Liverpool,maisonette|D|owner_occupied|mains_gas,74,0.297419811918,publishable
+E08000012,Liverpool,maisonette|D|private_rented|electricity,65,0.202194279605,publishable
+E08000012,Liverpool,maisonette|D|private_rented|mains_gas,134,0.343462028856,publishable
+E08000012,Liverpool,maisonette|D|social_rented|mains_gas,129,0.24831507169,publishable
+E08000012,Liverpool,maisonette|E_G|owner_occupied|electricity,38,0.318475252368,publishable
+E08000012,Liverpool,maisonette|E_G|private_rented|electricity,103,0.294340087021,publishable
+E08000012,Liverpool,maisonette|E_G|private_rented|mains_gas,42,0.4041392377,publishable
+E08000012,Liverpool,suppressed_small_cell_pool,389,0.231489370811,pooled_small_cell
+E08000025,Birmingham,bungalow|A_B|owner_occupied|mains_gas,52,0.0887711350526,publishable
+E08000025,Birmingham,bungalow|A_B|social_rented|mains_gas,158,0.0673294901869,publishable
+E08000025,Birmingham,bungalow|A_B|unknown|mains_gas,76,0.0818771565678,publishable
+E08000025,Birmingham,bungalow|C|owner_occupied|mains_gas,718,0.145922630004,publishable
+E08000025,Birmingham,bungalow|C|private_rented|mains_gas,168,0.149527768047,publishable
+E08000025,Birmingham,bungalow|C|social_rented|mains_gas,2421,0.129467787536,publishable
+E08000025,Birmingham,bungalow|C|unknown|mains_gas,34,0.150825494796,publishable
+E08000025,Birmingham,bungalow|D|owner_occupied|electricity,58,0.117652631323,publishable
+E08000025,Birmingham,bungalow|D|owner_occupied|mains_gas,1892,0.191290892497,publishable
+E08000025,Birmingham,bungalow|D|private_rented|mains_gas,263,0.196547202618,publishable
+E08000025,Birmingham,bungalow|D|social_rented|electricity,51,0.119246190873,publishable
+E08000025,Birmingham,bungalow|D|social_rented|mains_gas,2343,0.156875718853,publishable
+E08000025,Birmingham,bungalow|D|unknown|mains_gas,122,0.179885300662,publishable
+E08000025,Birmingham,bungalow|E_G|owner_occupied|electricity,115,0.196691959221,publishable
+E08000025,Birmingham,bungalow|E_G|owner_occupied|mains_gas,657,0.296996819909,publishable
+E08000025,Birmingham,bungalow|E_G|private_rented|electricity,31,0.204135215726,publishable
+E08000025,Birmingham,bungalow|E_G|private_rented|mains_gas,68,0.299718791993,publishable
+E08000025,Birmingham,bungalow|E_G|social_rented|electricity,55,0.166407995652,publishable
+E08000025,Birmingham,bungalow|E_G|social_rented|mains_gas,133,0.222859221357,publishable
+E08000025,Birmingham,bungalow|E_G|unknown|mains_gas,37,0.305788011253,publishable
+E08000025,Birmingham,flat|A_B|owner_occupied|electricity,2011,0.068117551453,publishable
+E08000025,Birmingham,flat|A_B|owner_occupied|mains_gas,1388,0.11297385219,publishable
+E08000025,Birmingham,flat|A_B|private_rented|electricity,3044,0.0766979370965,publishable
+E08000025,Birmingham,flat|A_B|private_rented|mains_gas,569,0.115743794606,publishable
+E08000025,Birmingham,flat|A_B|social_rented|electricity,628,0.0749164841655,publishable
+E08000025,Birmingham,flat|A_B|social_rented|mains_gas,1251,0.109431910612,publishable
+E08000025,Birmingham,flat|A_B|unknown|electricity,8697,0.0729979743812,publishable
+E08000025,Birmingham,flat|A_B|unknown|mains_gas,1849,0.117162278241,publishable
+E08000025,Birmingham,flat|C|owner_occupied|electricity,5418,0.091640525385,publishable
+E08000025,Birmingham,flat|C|owner_occupied|mains_gas,5191,0.137927016671,publishable
+E08000025,Birmingham,flat|C|private_rented|electricity,7453,0.0991307305787,publishable
+E08000025,Birmingham,flat|C|private_rented|mains_gas,5561,0.14541462735,publishable
+E08000025,Birmingham,flat|C|social_rented|electricity,4081,0.103957049791,publishable
+E08000025,Birmingham,flat|C|social_rented|mains_gas,19421,0.14081267142,publishable
+E08000025,Birmingham,flat|C|unknown|electricity,4757,0.0988109614046,publishable
+E08000025,Birmingham,flat|C|unknown|mains_gas,1016,0.137507562626,publishable
+E08000025,Birmingham,flat|D|owner_occupied|electricity,2938,0.129869980964,publishable
+E08000025,Birmingham,flat|D|owner_occupied|mains_gas,2504,0.220974476042,publishable
+E08000025,Birmingham,flat|D|private_rented|electricity,3947,0.134195103167,publishable
+E08000025,Birmingham,flat|D|private_rented|mains_gas,4324,0.224614730413,publishable
+E08000025,Birmingham,flat|D|social_rented|electricity,4396,0.155574361182,publishable
+E08000025,Birmingham,flat|D|social_rented|mains_gas,7205,0.198072347906,publishable
+E08000025,Birmingham,flat|D|unknown|electricity,1602,0.131182128589,publishable
+E08000025,Birmingham,flat|D|unknown|mains_gas,480,0.210929420441,publishable
+E08000025,Birmingham,flat|E_G|owner_occupied|electricity,2234,0.199148922766,publishable
+E08000025,Birmingham,flat|E_G|owner_occupied|mains_gas,645,0.343681602509,publishable
+E08000025,Birmingham,flat|E_G|private_rented|electricity,3324,0.19706038774,publishable
+E08000025,Birmingham,flat|E_G|private_rented|mains_gas,1229,0.335142691482,publishable
+E08000025,Birmingham,flat|E_G|social_rented|electricity,3960,0.204589133632,publishable
+E08000025,Birmingham,flat|E_G|social_rented|mains_gas,745,0.271773899639,publishable
+E08000025,Birmingham,flat|E_G|unknown|electricity,545,0.202823885617,publishable
+E08000025,Birmingham,flat|E_G|unknown|mains_gas,159,0.313612046174,publishable
+E08000025,Birmingham,house|A_B|owner_occupied|electricity,79,0.10341101826,publishable
+E08000025,Birmingham,house|A_B|owner_occupied|mains_gas,3411,0.112809148725,publishable
+E08000025,Birmingham,house|A_B|private_rented|mains_gas,128,0.148267686508,publishable
+E08000025,Birmingham,house|A_B|social_rented|electricity,33,0.072568902909,publishable
+E08000025,Birmingham,house|A_B|social_rented|mains_gas,1236,0.11718831168,publishable
+E08000025,Birmingham,house|A_B|unknown|electricity,335,0.109503129756,publishable
+E08000025,Birmingham,house|A_B|unknown|mains_gas,5452,0.114379703916,publishable
+E08000025,Birmingham,house|C|owner_occupied|electricity,96,0.152092403946,publishable
+E08000025,Birmingham,house|C|owner_occupied|mains_gas,24366,0.190060219424,publishable
+E08000025,Birmingham,house|C|private_rented|mains_gas,9250,0.265826901768,publishable
+E08000025,Birmingham,house|C|social_rented|electricity,70,0.128416173145,publishable
+E08000025,Birmingham,house|C|social_rented|mains_gas,20960,0.187527887111,publishable
+E08000025,Birmingham,house|C|unknown|electricity,183,0.155457875203,publishable
+E08000025,Birmingham,house|C|unknown|mains_gas,1112,0.178076783522,publishable
+E08000025,Birmingham,house|D|owner_occupied|electricity,353,0.155931723611,publishable
+E08000025,Birmingham,house|D|owner_occupied|mains_gas,62682,0.264446645105,publishable
+E08000025,Birmingham,house|D|private_rented|electricity,126,0.161446895898,publishable
+E08000025,Birmingham,house|D|private_rented|mains_gas,21483,0.312855798113,publishable
+E08000025,Birmingham,house|D|social_rented|electricity,123,0.166716374344,publishable
+E08000025,Birmingham,house|D|social_rented|mains_gas,15151,0.259299794764,publishable
+E08000025,Birmingham,house|D|unknown|electricity,42,0.238869120362,publishable
+E08000025,Birmingham,house|D|unknown|mains_gas,2718,0.262689790847,publishable
+E08000025,Birmingham,house|E_G|owner_occupied|electricity,1457,0.336472715575,publishable
+E08000025,Birmingham,house|E_G|owner_occupied|mains_gas,27894,0.438025326917,publishable
+E08000025,Birmingham,house|E_G|private_rented|electricity,317,0.357928957849,publishable
+E08000025,Birmingham,house|E_G|private_rented|mains_gas,4910,0.445248734494,publishable
+E08000025,Birmingham,house|E_G|social_rented|electricity,176,0.323194125833,publishable
+E08000025,Birmingham,house|E_G|social_rented|mains_gas,1507,0.38459606293,publishable
+E08000025,Birmingham,house|E_G|unknown|electricity,107,0.318636731367,publishable
+E08000025,Birmingham,house|E_G|unknown|mains_gas,1371,0.398299059713,publishable
+E08000025,Birmingham,maisonette|A_B|social_rented|mains_gas,43,0.114109102075,publishable
+E08000025,Birmingham,maisonette|A_B|unknown|electricity,35,0.0823062101534,publishable
+E08000025,Birmingham,maisonette|A_B|unknown|mains_gas,71,0.0846737396285,publishable
+E08000025,Birmingham,maisonette|C|owner_occupied|electricity,135,0.0884756927443,publishable
+E08000025,Birmingham,maisonette|C|owner_occupied|mains_gas,1142,0.136244496936,publishable
+E08000025,Birmingham,maisonette|C|private_rented|electricity,113,0.0974215514415,publishable
+E08000025,Birmingham,maisonette|C|private_rented|mains_gas,862,0.147312605916,publishable
+E08000025,Birmingham,maisonette|C|social_rented|electricity,61,0.103014979028,publishable
+E08000025,Birmingham,maisonette|C|social_rented|mains_gas,2113,0.178786675647,publishable
+E08000025,Birmingham,maisonette|C|unknown|electricity,68,0.130012818812,publishable
+E08000025,Birmingham,maisonette|C|unknown|mains_gas,71,0.148684141623,publishable
+E08000025,Birmingham,maisonette|D|owner_occupied|electricity,344,0.115721460316,publishable
+E08000025,Birmingham,maisonette|D|owner_occupied|mains_gas,643,0.199378854347,publishable
+E08000025,Birmingham,maisonette|D|private_rented|electricity,259,0.128255890868,publishable
+E08000025,Birmingham,maisonette|D|private_rented|mains_gas,537,0.242764630552,publishable
+E08000025,Birmingham,maisonette|D|social_rented|electricity,126,0.146259508637,publishable
+E08000025,Birmingham,maisonette|D|social_rented|mains_gas,827,0.249715311031,publishable
+E08000025,Birmingham,maisonette|D|unknown|electricity,43,0.150012685515,publishable
+E08000025,Birmingham,maisonette|D|unknown|mains_gas,43,0.193927037254,publishable
+E08000025,Birmingham,maisonette|E_G|owner_occupied|electricity,291,0.179257089973,publishable
+E08000025,Birmingham,maisonette|E_G|owner_occupied|mains_gas,100,0.325392879069,publishable
+E08000025,Birmingham,maisonette|E_G|private_rented|electricity,275,0.207739021876,publishable
+E08000025,Birmingham,maisonette|E_G|private_rented|mains_gas,111,0.4111510249,publishable
+E08000025,Birmingham,maisonette|E_G|social_rented|electricity,89,0.225176047784,publishable
+E08000025,Birmingham,maisonette|E_G|social_rented|mains_gas,50,0.338730792492,publishable
+E08000025,Birmingham,suppressed_small_cell_pool,203,0.148717917874,pooled_small_cell
+E08000029,Solihull,bungalow|A_B|owner_occupied|mains_gas,34,0.089669011886,publishable
+E08000029,Solihull,bungalow|A_B|unknown|mains_gas,63,0.0735184094689,publishable
+E08000029,Solihull,bungalow|C|owner_occupied|mains_gas,352,0.133543147537,publishable
+E08000029,Solihull,bungalow|C|private_rented|mains_gas,38,0.127444653255,publishable
+E08000029,Solihull,bungalow|C|social_rented|mains_gas,731,0.105996883968,publishable
+E08000029,Solihull,bungalow|C|unknown|mains_gas,54,0.116229658613,publishable
+E08000029,Solihull,bungalow|D|owner_occupied|electricity,33,0.0854095958462,publishable
+E08000029,Solihull,bungalow|D|owner_occupied|mains_gas,991,0.176872948247,publishable
+E08000029,Solihull,bungalow|D|private_rented|mains_gas,64,0.181389426883,publishable
+E08000029,Solihull,bungalow|D|social_rented|mains_gas,347,0.132468389959,publishable
+E08000029,Solihull,bungalow|D|unknown|mains_gas,55,0.166384838744,publishable
+E08000029,Solihull,bungalow|E_G|owner_occupied|electricity,42,0.170333981631,publishable
+E08000029,Solihull,bungalow|E_G|owner_occupied|mains_gas,317,0.264398276063,publishable
+E08000029,Solihull,bungalow|E_G|social_rented|mains_gas,52,0.184557824883,publishable
+E08000029,Solihull,flat|A_B|owner_occupied|electricity,304,0.0447651483241,publishable
+E08000029,Solihull,flat|A_B|owner_occupied|mains_gas,887,0.0720373593017,publishable
+E08000029,Solihull,flat|A_B|private_rented|electricity,41,0.0452534497273,publishable
+E08000029,Solihull,flat|A_B|private_rented|mains_gas,208,0.0792539033928,publishable
+E08000029,Solihull,flat|A_B|social_rented|mains_gas,152,0.0829032501593,publishable
+E08000029,Solihull,flat|A_B|unknown|electricity,288,0.0448676779557,publishable
+E08000029,Solihull,flat|A_B|unknown|mains_gas,711,0.0711800669952,publishable
+E08000029,Solihull,flat|C|owner_occupied|electricity,736,0.0669475912681,publishable
+E08000029,Solihull,flat|C|owner_occupied|mains_gas,1776,0.103125269995,publishable
+E08000029,Solihull,flat|C|private_rented|electricity,288,0.069566945915,publishable
+E08000029,Solihull,flat|C|private_rented|mains_gas,1036,0.099275803062,publishable
+E08000029,Solihull,flat|C|social_rented|electricity,378,0.0782583033516,publishable
+E08000029,Solihull,flat|C|social_rented|mains_gas,1845,0.114348475089,publishable
+E08000029,Solihull,flat|C|unknown|electricity,320,0.0642451133559,publishable
+E08000029,Solihull,flat|C|unknown|mains_gas,322,0.102763360681,publishable
+E08000029,Solihull,flat|D|owner_occupied|electricity,539,0.096166248243,publishable
+E08000029,Solihull,flat|D|owner_occupied|mains_gas,553,0.157573106333,publishable
+E08000029,Solihull,flat|D|private_rented|electricity,296,0.092620818651,publishable
+E08000029,Solihull,flat|D|private_rented|mains_gas,432,0.150247381611,publishable
+E08000029,Solihull,flat|D|social_rented|electricity,423,0.102675517165,publishable
+E08000029,Solihull,flat|D|social_rented|mains_gas,526,0.156424342857,publishable
+E08000029,Solihull,flat|D|unknown|electricity,127,0.0983752340791,publishable
+E08000029,Solihull,flat|D|unknown|mains_gas,55,0.157612948313,publishable
+E08000029,Solihull,flat|E_G|owner_occupied|electricity,305,0.14767306237,publishable
+E08000029,Solihull,flat|E_G|owner_occupied|mains_gas,148,0.218787272985,publishable
+E08000029,Solihull,flat|E_G|private_rented|electricity,350,0.142416624291,publishable
+E08000029,Solihull,flat|E_G|private_rented|mains_gas,100,0.215353589956,publishable
+E08000029,Solihull,flat|E_G|social_rented|electricity,256,0.130834747256,publishable
+E08000029,Solihull,flat|E_G|social_rented|mains_gas,80,0.218569645849,publishable
+E08000029,Solihull,house|A_B|owner_occupied|electricity,37,0.068484945186,publishable
+E08000029,Solihull,house|A_B|owner_occupied|mains_gas,1544,0.0919452950083,publishable
+E08000029,Solihull,house|A_B|social_rented|mains_gas,49,0.0890105180363,publishable
+E08000029,Solihull,house|A_B|unknown|electricity,75,0.0926978658271,publishable
+E08000029,Solihull,house|A_B|unknown|mains_gas,2113,0.0903954580344,publishable
+E08000029,Solihull,house|C|owner_occupied|electricity,35,0.14221435576,publishable
+E08000029,Solihull,house|C|owner_occupied|mains_gas,8540,0.1572600511,publishable
+E08000029,Solihull,house|C|private_rented|mains_gas,1638,0.14137003644,publishable
+E08000029,Solihull,house|C|social_rented|mains_gas,2158,0.142930821396,publishable
+E08000029,Solihull,house|C|unknown|mains_gas,387,0.138243462166,publishable
+E08000029,Solihull,house|D|owner_occupied|electricity,101,0.135190349081,publishable
+E08000029,Solihull,house|D|owner_occupied|mains_gas,15128,0.19766265357,publishable
+E08000029,Solihull,house|D|private_rented|electricity,51,0.0979240525225,publishable
+E08000029,Solihull,house|D|private_rented|mains_gas,1878,0.181548732635,publishable
+E08000029,Solihull,house|D|social_rented|electricity,35,0.124022520426,publishable
+E08000029,Solihull,house|D|social_rented|mains_gas,873,0.187802971543,publishable
+E08000029,Solihull,house|D|unknown|mains_gas,520,0.205267408109,publishable
+E08000029,Solihull,house|E_G|owner_occupied|electricity,278,0.222147935493,publishable
+E08000029,Solihull,house|E_G|owner_occupied|mains_gas,3914,0.293535936111,publishable
+E08000029,Solihull,house|E_G|private_rented|electricity,63,0.160950212723,publishable
+E08000029,Solihull,house|E_G|private_rented|mains_gas,285,0.262073899841,publishable
+E08000029,Solihull,house|E_G|social_rented|electricity,36,0.172220280249,publishable
+E08000029,Solihull,house|E_G|social_rented|mains_gas,67,0.282291736511,publishable
+E08000029,Solihull,house|E_G|unknown|mains_gas,194,0.302459402608,publishable
+E08000029,Solihull,maisonette|A_B|unknown|mains_gas,42,0.071824545534,publishable
+E08000029,Solihull,maisonette|C|owner_occupied|mains_gas,319,0.108205075405,publishable
+E08000029,Solihull,maisonette|C|private_rented|mains_gas,240,0.104414007687,publishable
+E08000029,Solihull,maisonette|C|social_rented|mains_gas,97,0.121803489893,publishable
+E08000029,Solihull,maisonette|D|owner_occupied|electricity,69,0.0953903002995,publishable
+E08000029,Solihull,maisonette|D|owner_occupied|mains_gas,187,0.148818755736,publishable
+E08000029,Solihull,maisonette|D|private_rented|electricity,54,0.0896119876863,publishable
+E08000029,Solihull,maisonette|D|private_rented|mains_gas,123,0.150080076489,publishable
+E08000029,Solihull,maisonette|D|social_rented|mains_gas,51,0.158590817762,publishable
+E08000029,Solihull,maisonette|E_G|owner_occupied|electricity,52,0.13005194311,publishable
+E08000029,Solihull,maisonette|E_G|private_rented|electricity,82,0.161139935526,publishable
+E08000029,Solihull,suppressed_small_cell_pool,431,0.145146353244,pooled_small_cell
+E09000033,Westminster,flat|A_B|owner_occupied|electricity,479,0.0731349676089,publishable
+E09000033,Westminster,flat|A_B|owner_occupied|mains_gas,798,0.121486546648,publishable
+E09000033,Westminster,flat|A_B|private_rented|electricity,654,0.0680693133519,publishable
+E09000033,Westminster,flat|A_B|private_rented|mains_gas,730,0.111971585693,publishable
+E09000033,Westminster,flat|A_B|social_rented|electricity,130,0.0581978480386,publishable
+E09000033,Westminster,flat|A_B|social_rented|mains_gas,308,0.0994787441092,publishable
+E09000033,Westminster,flat|A_B|unknown|electricity,418,0.0648985603552,publishable
+E09000033,Westminster,flat|A_B|unknown|mains_gas,520,0.10229468547,publishable
+E09000033,Westminster,flat|C|owner_occupied|electricity,1809,0.101734695392,publishable
+E09000033,Westminster,flat|C|owner_occupied|mains_gas,8742,0.15238552827,publishable
+E09000033,Westminster,flat|C|private_rented|electricity,2544,0.0934301641476,publishable
+E09000033,Westminster,flat|C|private_rented|mains_gas,11507,0.141550983206,publishable
+E09000033,Westminster,flat|C|social_rented|electricity,655,0.0813227097676,publishable
+E09000033,Westminster,flat|C|social_rented|mains_gas,5506,0.12023548401,publishable
+E09000033,Westminster,flat|C|unknown|electricity,622,0.10218242639,publishable
+E09000033,Westminster,flat|C|unknown|mains_gas,1485,0.144552735558,publishable
+E09000033,Westminster,flat|D|owner_occupied|electricity,1454,0.144920801668,publishable
+E09000033,Westminster,flat|D|owner_occupied|mains_gas,4948,0.222055229547,publishable
+E09000033,Westminster,flat|D|private_rented|electricity,2301,0.131034292416,publishable
+E09000033,Westminster,flat|D|private_rented|mains_gas,6400,0.196457936318,publishable
+E09000033,Westminster,flat|D|social_rented|electricity,430,0.118241922574,publishable
+E09000033,Westminster,flat|D|social_rented|mains_gas,2357,0.165071850333,publishable
+E09000033,Westminster,flat|D|unknown|electricity,381,0.145754339127,publishable
+E09000033,Westminster,flat|D|unknown|mains_gas,925,0.211022982441,publishable
+E09000033,Westminster,flat|E_G|owner_occupied|electricity,1118,0.228112233003,publishable
+E09000033,Westminster,flat|E_G|owner_occupied|mains_gas,788,0.351284438068,publishable
+E09000033,Westminster,flat|E_G|private_rented|electricity,1900,0.189216961696,publishable
+E09000033,Westminster,flat|E_G|private_rented|mains_gas,828,0.313245192002,publishable
+E09000033,Westminster,flat|E_G|social_rented|electricity,280,0.1943068197,publishable
+E09000033,Westminster,flat|E_G|social_rented|mains_gas,211,0.239779115075,publishable
+E09000033,Westminster,flat|E_G|unknown|electricity,215,0.22627861048,publishable
+E09000033,Westminster,flat|E_G|unknown|mains_gas,185,0.328026465678,publishable
+E09000033,Westminster,house|A_B|owner_occupied|mains_gas,60,0.241215702939,publishable
+E09000033,Westminster,house|A_B|social_rented|mains_gas,37,0.0746923182143,publishable
+E09000033,Westminster,house|A_B|unknown|electricity,36,0.125834058466,publishable
+E09000033,Westminster,house|A_B|unknown|mains_gas,125,0.184266533617,publishable
+E09000033,Westminster,house|C|owner_occupied|mains_gas,1066,0.330554226858,publishable
+E09000033,Westminster,house|C|private_rented|mains_gas,524,0.268734117584,publishable
+E09000033,Westminster,house|C|social_rented|mains_gas,403,0.151648774537,publishable
+E09000033,Westminster,house|C|unknown|mains_gas,134,0.316451984124,publishable
+E09000033,Westminster,house|D|owner_occupied|electricity,37,0.311957387404,publishable
+E09000033,Westminster,house|D|owner_occupied|mains_gas,2121,0.457954687614,publishable
+E09000033,Westminster,house|D|private_rented|mains_gas,974,0.382469402031,publishable
+E09000033,Westminster,house|D|social_rented|mains_gas,401,0.245534256599,publishable
+E09000033,Westminster,house|D|unknown|mains_gas,167,0.518131380285,publishable
+E09000033,Westminster,house|E_G|owner_occupied|electricity,72,0.455152368477,publishable
+E09000033,Westminster,house|E_G|owner_occupied|mains_gas,719,0.693088024434,publishable
+E09000033,Westminster,house|E_G|private_rented|electricity,46,0.452656842651,publishable
+E09000033,Westminster,house|E_G|private_rented|mains_gas,217,0.522337811846,publishable
+E09000033,Westminster,house|E_G|social_rented|mains_gas,57,0.524622583365,publishable
+E09000033,Westminster,house|E_G|unknown|mains_gas,98,0.63383816085,publishable
+E09000033,Westminster,maisonette|A_B|owner_occupied|mains_gas,52,0.185742972487,publishable
+E09000033,Westminster,maisonette|A_B|private_rented|mains_gas,37,0.143241362374,publishable
+E09000033,Westminster,maisonette|A_B|social_rented|mains_gas,55,0.10878837776,publishable
+E09000033,Westminster,maisonette|A_B|unknown|mains_gas,32,0.134657119847,publishable
+E09000033,Westminster,maisonette|C|owner_occupied|electricity,60,0.13523870949,publishable
+E09000033,Westminster,maisonette|C|owner_occupied|mains_gas,688,0.198606322705,publishable
+E09000033,Westminster,maisonette|C|private_rented|electricity,69,0.12520567901,publishable
+E09000033,Westminster,maisonette|C|private_rented|mains_gas,721,0.185806352018,publishable
+E09000033,Westminster,maisonette|C|social_rented|electricity,61,0.0872675385656,publishable
+E09000033,Westminster,maisonette|C|social_rented|mains_gas,458,0.147776227363,publishable
+E09000033,Westminster,maisonette|C|unknown|mains_gas,94,0.22376508438,publishable
+E09000033,Westminster,maisonette|D|owner_occupied|electricity,66,0.213195403554,publishable
+E09000033,Westminster,maisonette|D|owner_occupied|mains_gas,571,0.29764118078,publishable
+E09000033,Westminster,maisonette|D|private_rented|electricity,100,0.171745117189,publishable
+E09000033,Westminster,maisonette|D|private_rented|mains_gas,706,0.266786815877,publishable
+E09000033,Westminster,maisonette|D|social_rented|electricity,40,0.143550034928,publishable
+E09000033,Westminster,maisonette|D|social_rented|mains_gas,266,0.217500728721,publishable
+E09000033,Westminster,maisonette|D|unknown|mains_gas,87,0.26679881085,publishable
+E09000033,Westminster,maisonette|E_G|owner_occupied|electricity,66,0.314741177536,publishable
+E09000033,Westminster,maisonette|E_G|owner_occupied|mains_gas,141,0.439656624673,publishable
+E09000033,Westminster,maisonette|E_G|private_rented|electricity,105,0.270598294609,publishable
+E09000033,Westminster,maisonette|E_G|private_rented|mains_gas,113,0.381355267448,publishable
+E09000033,Westminster,maisonette|E_G|unknown|mains_gas,39,0.419309016511,publishable
+E09000033,Westminster,suppressed_small_cell_pool,317,0.239675620488,pooled_small_cell

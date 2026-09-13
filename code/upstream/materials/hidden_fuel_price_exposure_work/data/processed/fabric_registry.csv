@@ -1,0 +1,7 @@
+source_value_normalized,target_group,interpretation,review_status
+very good,good,EPC component efficiency descriptor,reviewed
+good,good,EPC component efficiency descriptor,reviewed
+average,average,EPC component efficiency descriptor,reviewed
+poor,poor,EPC component efficiency descriptor,reviewed
+very poor,poor,EPC component efficiency descriptor,reviewed
+<missing>,missing_or_not_applicable,missing is not recoded as poor,reviewed

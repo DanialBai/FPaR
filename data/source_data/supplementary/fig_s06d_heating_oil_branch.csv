@@ -1,0 +1,4 @@
+scenario_id,value_type,period_start,period_end,oil_p_per_litre_inc_vat,index_s0_oil_100
+S0-oil,period mean,2021-04-01,2021-09-30,40.60883333333334,100.0
+S5,period mean,2022-03-01,2022-06-30,90.00874999999998,221.64820461886364
+S5,window peak,2022-06-01,2022-06-01,99.303,244.53546642150923

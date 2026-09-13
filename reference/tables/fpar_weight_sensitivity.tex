@@ -1,0 +1,23 @@
+\begin{table}[!tbp]
+\centering\scriptsize\setlength{\tabcolsep}{2.8pt}
+\caption{Sensitivity to S1--S3 analytical design weights.}
+\label{tab:supp-fpar-weight-sensitivity}
+\resizebox{\linewidth}{!}{%
+\begin{tabular}{lccccrrr}
+\toprule
+Scheme & $w_1$ & $w_2$ & $w_3$ & FPaR $\rho$ & High-risk Jaccard & Broad $n$ / Jaccard & Strict $n$ / Jaccard \\
+\midrule
+Equal & 0.33 & 0.33 & 0.33 & 1.000 & 1.000 & 182 / 1.000 & 43 / 1.000 \\
+S1 only & 1.00 & 0.00 & 0.00 & 0.984 & 0.901 & 183 / 0.843 & 42 / 0.809 \\
+S2 only & 0.00 & 1.00 & 0.00 & 0.995 & 0.922 & 181 / 0.881 & 41 / 0.826 \\
+S3 only & 0.00 & 0.00 & 1.00 & 0.997 & 0.943 & 180 / 0.926 & 44 / 0.891 \\
+Leave S1 out & 0.00 & 0.50 & 0.50 & 0.999 & 0.964 & 180 / 0.946 & 42 / 0.932 \\
+Leave S2 out & 0.50 & 0.00 & 0.50 & 1.000 & 0.995 & 182 / 1.000 & 43 / 1.000 \\
+Leave S3 out & 0.50 & 0.50 & 0.00 & 0.996 & 0.938 & 180 / 0.895 & 41 / 0.867 \\
+S1 dominant & 0.80 & 0.10 & 0.10 & 0.999 & 0.973 & 181 / 0.962 & 43 / 0.955 \\
+S2 dominant & 0.10 & 0.80 & 0.10 & 0.998 & 0.951 & 180 / 0.926 & 42 / 0.889 \\
+S3 dominant & 0.10 & 0.10 & 0.80 & 0.998 & 0.956 & 179 / 0.941 & 42 / 0.932 \\
+\bottomrule
+\end{tabular}}
+\medskip\begin{minipage}{0.98\linewidth}\footnotesize\textit{Notes:} Correlations and Jaccard overlaps are calculated across the 1,754 assessable LSOAs against the equal-weight centre. All schemes retain 441 high-risk LSOAs because the within-LAD upper-quarter rule fixes the count, although membership changes. Weights define analytical emphasis and are not occurrence probabilities.\end{minipage}
+\end{table}

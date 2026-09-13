@@ -1,0 +1,5 @@
+income_anchor,role,central,source_prefix,review_status
+msoa_mean,central,true,income_dist_msoa_mean_,reviewed
+msoa_upper,income sensitivity,false,income_dist_msoa_upper_,reviewed
+msoa_lower,income sensitivity,false,income_dist_msoa_lower_,reviewed
+

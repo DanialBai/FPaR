@@ -1,0 +1,10 @@
+threshold_id,variable,quantile,comparison,central_or_sensitivity,review_status
+risk_p75,FPaR_P90,0.75,greater_than_or_equal,central,reviewed
+fp_not_high_p75,official_fuel_poverty_rate,0.75,less_than,central,reviewed
+fp_strict_low_p25,official_fuel_poverty_rate,0.25,less_than_or_equal,central,reviewed
+risk_p70,FPaR_P90,0.70,greater_than_or_equal,sensitivity,reviewed
+risk_p80,FPaR_P90,0.80,greater_than_or_equal,sensitivity,reviewed
+fp_not_high_p70,official_fuel_poverty_rate,0.70,less_than,sensitivity,reviewed
+fp_not_high_p80,official_fuel_poverty_rate,0.80,less_than,sensitivity,reviewed
+fp_strict_low_p20,official_fuel_poverty_rate,0.20,less_than_or_equal,sensitivity,reviewed
+fp_strict_low_p30,official_fuel_poverty_rate,0.30,less_than_or_equal,sensitivity,reviewed

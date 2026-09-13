@@ -1,0 +1,56 @@
+\begin{table}[htbp]
+\centering\footnotesize\setlength{\tabcolsep}{3pt}
+\caption{Study-area context, stress response and local divergence. S0 is the April--September 2021 baseline, S3 the unmitigated October--December 2022 underlying-cap counterfactual and S4 the buffered comparison that applies Energy Price Guarantee unit rates with S3 standing charges.}
+\label{tab:central-area-results}
+\textit{a, Housing, tenure, fuel and income context of the core gas/electricity sample.}\par\smallskip
+\begin{tabular}{@{}lrrrrrrrrr@{}}
+\toprule
+Area & Flats & Private & Social & EPC & Mains & Floor & Income & Income & Official fuel \\
+ & (\%) & rent (\%) & rent (\%) & E--G (\%) & gas (\%) & area (m$^2$) & mean (\pounds k) & P10 (\pounds k) & poverty (\%) \\
+\midrule
+Bristol & 41.4 & 28.8 & 13.3 & 12.6 & 81.2 & 83 & 34.2 & 14.0 & 10.6 \\
+Manchester & 41.9 & 28.6 & 25.9 & 9.0 & 72.8 & 78 & 27.2 & 10.1 & 12.0 \\
+Liverpool & 32.3 & 23.9 & 26.5 & 10.7 & 84.2 & 81 & 26.3 & 10.8 & 11.9 \\
+Birmingham & 33.3 & 20.3 & 26.5 & 15.6 & 80.8 & 82 & 26.8 & 10.3 & 13.8 \\
+Solihull & 23.2 & 12.6 & 14.1 & 11.6 & 89.9 & 95 & 34.8 & 14.6 & 8.9 \\
+Westminster & 83.4 & 41.4 & 15.9 & 9.9 & 77.8 & 84 & 42.3 & 10.1 & 10.2 \\
+\midrule
+Six-area core & 39.2 & 24.9 & 22.9 & 12.3 & 80.2 & 82 & 29.2 & 11.2 & 12.0 \\
+\bottomrule
+\end{tabular}
+\par\medskip
+\textit{b, P90 burden response and local divergence.}\par\smallskip
+\begin{tabular}{@{}lrrrrrrrrr@{}}
+\toprule
+Area & Core & \multicolumn{3}{c}{\shortstack{Mean P90\\burden (\%)}} & \multicolumn{3}{c}{Share $\geq10\%$ (\%)} & High-exposure & Hidden LSOAs \\
+\cmidrule(lr){3-5}\cmidrule(lr){6-8}
+ & properties & S0 & S3 & S4 & S0 & S3 & S4 & LSOAs & $n$ (\% of high) \\
+\midrule
+Bristol & 136,311 & 6.8 & 26.9 & 18.9 & 12.9 & 89.3 & 76.3 & 67 & 38 (56.7) \\
+Manchester & 187,011 & 7.2 & 29.4 & 20.5 & 17.5 & 87.6 & 77.8 & 74 & 33 (44.6) \\
+Liverpool & 169,473 & 7.7 & 32.1 & 22.6 & 19.2 & 96.1 & 88.7 & 76 & 24 (31.6) \\
+Birmingham & 337,807 & 8.2 & 34.1 & 24.0 & 22.4 & 95.9 & 87.4 & 164 & 39 (23.8) \\
+Solihull & 58,401 & 5.6 & 23.8 & 16.7 & 6.1 & 93.7 & 79.9 & 34 & 26 (76.5) \\
+Westminster & 73,866 & 7.3 & 28.9 & 20.3 & 16.7 & 96.4 & 84.4 & 26 & 22 (84.6) \\
+\midrule
+Six-area core & 962,869 & 7.5 & 30.8 & 21.6 & 18.1 & 93.3 & 83.5 & 441 & 182 (41.3) \\
+\bottomrule
+\end{tabular}
+\par\medskip
+\textit{c, Small areas carrying half of modelled high-burden risk.}\par\smallskip
+\begin{tabular}{@{}lrrrr@{}}
+\toprule
+Area & LSOAs & S0 & S3 & S4 \\
+\midrule
+Bristol & 268 & 49 & 129 & 109 \\
+Manchester & 295 & 75 & 123 & 110 \\
+Liverpool & 302 & 70 & 137 & 121 \\
+Birmingham & 659 & 172 & 299 & 259 \\
+Solihull & 134 & 44 & 67 & 62 \\
+Westminster & 123 & 36 & 61 & 53 \\
+\midrule
+Six-area core & 1,781 & 446 & 816 & 714 \\
+\bottomrule
+\end{tabular}
+\medskip\begin{minipage}{0.98\linewidth}\footnotesize\textit{Notes:} Panel a shares are property-weighted within each area's core gas/electricity sample. Tenure proxies use the EPC tenure field, with owner-occupied and unrecorded tenure completing each row; the electricity carrier share is the complement of the mains-gas share. Floor area is the core-property mean. Income mean and P10 are medians across LSOAs of fitted income distributions calibrated at Middle layer Super Output Area (MSOA) level, in GBP thousands. Official fuel poverty is the household-weighted aggregate of the official 2024 LSOA estimates. Panel b means and high-burden shares refer to property P90 burden and are weighted over core-eligible properties; high-exposure LSOAs lie at or above the local P75 of mean property reference FPaR among the 1,754 assessable LSOAs, and hidden LSOAs are the subset below the local fuel-poverty P75. Panel c counts neighbourhoods representing at least half of each authority's modelled high-burden risk, ordered by mean high-burden probability. Every area enters at the 100\% target.\end{minipage}
+\end{table}

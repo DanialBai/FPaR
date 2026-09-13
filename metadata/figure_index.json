@@ -1,0 +1,87 @@
+[
+  {
+    "figure": "1",
+    "asset_stem": "fig_03_parametric_price_response",
+    "input_group": "parametric"
+  },
+  {
+    "figure": "2",
+    "asset_stem": "fig_02_dynamic_stress_response",
+    "input_group": "dynamic"
+  },
+  {
+    "figure": "3",
+    "asset_stem": "fig_03_hidden_exposure_divergence",
+    "input_group": "diagnostic"
+  },
+  {
+    "figure": "4",
+    "asset_stem": "fig_04_spatial_misalignment",
+    "input_group": "diagnostic"
+  },
+  {
+    "figure": "5",
+    "asset_stem": "fig_05_hidden_membership_transition",
+    "input_group": "membership"
+  },
+  {
+    "figure": "6",
+    "asset_stem": "fig_05_associative_structure",
+    "input_group": "city"
+  },
+  {
+    "figure": "S1",
+    "asset_stem": "fig_s01_eligibility_support_method",
+    "input_group": "supplementary"
+  },
+  {
+    "figure": "S2",
+    "asset_stem": "fig_s02_scenario_response",
+    "input_group": "supplementary"
+  },
+  {
+    "figure": "S3",
+    "asset_stem": "fig_s03_classification_sensitivity",
+    "input_group": "supplementary"
+  },
+  {
+    "figure": "S4",
+    "asset_stem": "fig_s04_exposure_landscape",
+    "input_group": "diagnostic"
+  },
+  {
+    "figure": "S5",
+    "asset_stem": "fig_s05_marginal_price_channels",
+    "input_group": "dynamic"
+  },
+  {
+    "figure": "S6",
+    "asset_stem": "fig_s06_price_context_and_scenarios",
+    "input_group": "dynamic"
+  },
+  {
+    "figure": "S7",
+    "asset_stem": "fig_s07_hidden_visibility_entry_stage",
+    "input_group": "diagnostic"
+  },
+  {
+    "figure": "S8",
+    "asset_stem": "fig_s08_parametric_robustness",
+    "input_group": "parametric"
+  },
+  {
+    "figure": "S9",
+    "asset_stem": "fig_s09_residual_income_fuel_poverty_comparison",
+    "input_group": "residual"
+  },
+  {
+    "figure": "S10",
+    "asset_stem": "fig_s10_continuous_spatial_misalignment",
+    "input_group": "diagnostic"
+  },
+  {
+    "figure": "S11",
+    "asset_stem": "fig_s11_price_space_composition",
+    "input_group": "price_space"
+  }
+]

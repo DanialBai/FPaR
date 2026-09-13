@@ -1,0 +1,58 @@
+{
+  "epc": {
+    "path": "outputs/epc_data_foundation_v1/run_20260717_03",
+    "manifest_sha256": "674acb8450d995af1f61f0bcd2f878dcc5f35df24587070f5f11276363215f20"
+  },
+  "income": {
+    "path": "outputs/six_area_income_context_v2/run_20260904_02",
+    "manifest_sha256": "6a456d14ad465ea428b2a86adabd2667097df3d99a6c1b79a8c67a105db178e0"
+  },
+  "price": {
+    "path": "outputs/six_area_price_spine_v1/run_20260729_05",
+    "manifest_sha256": "e511d65255feba9e3d22f848c7d792bc8fcbe03ab98ffa0c376c771a97b17623"
+  },
+  "cost": {
+    "path": "outputs/six_area_required_cost_scenarios_v1/run_20260803_02",
+    "manifest_sha256": "2e2c51694956d1123bef4c40a93aa7720f93e726f8901935f27a33fa4562650d"
+  },
+  "risk": {
+    "path": "outputs/six_area_income_linked_risk_v2/run_20260904_01",
+    "manifest_sha256": "469af0535ce9e4d41be0a7408ffd9957911cfc54510d5d156166dbc6f81a0bc1"
+  },
+  "hidden": {
+    "path": "outputs/six_area_hidden_fuel_price_exposure_v2/run_20260904_01",
+    "manifest_sha256": "9ce8e5c9ffa06384bd306dfa20f33f3c1bcfe155e5628226b62a6aa60b31ff34"
+  },
+  "price_corrected": {
+    "path": "outputs/six_area_price_spine_v2/run_20260907_01",
+    "manifest_sha256": "6de6d8673234b934afe27e12444c37460ff8b822e7c0ea433ef36d3059bf0b21"
+  },
+  "dynamic": {
+    "path": "outputs/six_area_dynamic_stress_response_v2/run_20260904_01",
+    "manifest_sha256": "5d729b59970bb5d8db09547b4f3c29566259717743b76502ed910c20078477ed"
+  },
+  "parametric": {
+    "path": "outputs/six_area_parametric_price_response_v2/run_20260904_01",
+    "manifest_sha256": "bdcb701609ff1f9bf7b8f5e306cf3292bbc2aa2eb0216b421ecd61d6524261c0"
+  },
+  "price_space": {
+    "path": "outputs/six_area_price_space_revision_v1/run_20260907_01",
+    "manifest_sha256": "39c0f0cbdcbac23f56f00d42ded0b1b82744646daa3f7d431e992e53cca4544f"
+  },
+  "coverage": {
+    "path": "outputs/six_area_risk_coverage_frontier_v2/run_20260904_01",
+    "manifest_sha256": "882490aea14cddbdb19826cd64fef226ddd23e7b71a20222647ef90bf33d938f"
+  },
+  "membership": {
+    "path": "outputs/six_area_hidden_membership_transition_v1/run_20260911_01",
+    "manifest_sha256": "1c6e4e1ca9042f71e6167aea82f5c542e5ccc211370a664a538a6759cc6f0992"
+  },
+  "city": {
+    "path": "outputs/six_area_city_mechanisms_v1/run_20260906_01",
+    "manifest_sha256": "c086d94688b9c6abfeb49b3e0c55f38cec0bd284959ac32ee0c2b96e54165748"
+  },
+  "residual": {
+    "path": "outputs/six_area_residual_income_fuel_poverty_comparison_v2/run_20260906_01",
+    "manifest_sha256": "93471cc48610e44646e9fc6e8050cf624aeae00152a8ecce1678220e79206f4e"
+  }
+}

@@ -1,0 +1,17 @@
+scope_dimension,scope_level,s0_burden_band,s3_burden_band,property_count,origin_band_share,scope_share
+all_core,All core,<5%,<5%,4023,0.0117246243340599,0.0041781384591258
+all_core,All core,<5%,5-<10%,60660,0.1767874004732982,0.0629992241935299
+all_core,All core,<5%,10-<20%,226670,0.6606066611487392,0.2354110476087609
+all_core,All core,<5%,>=20%,51771,0.1508813140439025,0.0537674387689291
+all_core,All core,5-<10%,<5%,0,0.0,0.0
+all_core,All core,5-<10%,5-<10%,0,0.0,0.0
+all_core,All core,5-<10%,10-<20%,35518,0.0797487055822746,0.0368876763090306
+all_core,All core,5-<10%,>=20%,409856,0.9202512944177254,0.4256612270204981
+all_core,All core,10-<20%,<5%,0,0.0,0.0
+all_core,All core,10-<20%,5-<10%,0,0.0,0.0
+all_core,All core,10-<20%,10-<20%,0,0.0,0.0
+all_core,All core,10-<20%,>=20%,142822,1.0,0.1483296273947962
+all_core,All core,>=20%,<5%,0,0.0,0.0
+all_core,All core,>=20%,5-<10%,0,0.0,0.0
+all_core,All core,>=20%,10-<20%,0,0.0,0.0
+all_core,All core,>=20%,>=20%,31549,1.0,0.0327656202453293

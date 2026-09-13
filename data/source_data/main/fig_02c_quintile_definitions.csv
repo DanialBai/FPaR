@@ -1,0 +1,6 @@
+quintile_id,display_label,rank_lower_percent,rank_upper_percent,property_count,sample_share,observed_min_p90_burden,observed_max_p90_burden,mean_p90_burden,tie_rule
+Q1 (lowest),Q1: lowest 20%,0,20,192574,0.20000020771257565,0.0,0.039293413099372336,0.029986570380055956,"burden value, then pseudonymous property identifier"
+Q2,Q2: 20-40%,20,40,192574,0.20000020771257565,0.039293413099372336,0.05294897752712088,0.04619567414803773,"burden value, then pseudonymous property identifier"
+Q3,Q3: 40-60%,40,60,192574,0.20000020771257565,0.05294897752712088,0.06827319940477508,0.060210675715761594,"burden value, then pseudonymous property identifier"
+Q4,Q4: 60-80%,60,80,192574,0.20000020771257565,0.06827320651205615,0.09566014804497333,0.08004642378415001,"burden value, then pseudonymous property identifier"
+Q5 (highest),Q5: highest 20%,80,100,192573,0.19999916914969743,0.09566014804497333,3.4422019225527376,0.1573834435641378,"burden value, then pseudonymous property identifier"

@@ -1,0 +1,19 @@
+ladnm,tenure,property_count,mean_property_FPaR_P90,archetype_publication_status
+"Bristol, City of",owner_occupied,7183,0.3160805642441997,publishable
+"Bristol, City of",private_rented,1224,0.3505351305760697,publishable
+"Bristol, City of",social_rented,327,0.2597042725949569,publishable
+Manchester,owner_occupied,6544,0.4368570370258013,publishable
+Manchester,private_rented,2141,0.448434792756713,publishable
+Manchester,social_rented,1283,0.3364468119425582,publishable
+Liverpool,owner_occupied,8429,0.3744443504185032,publishable
+Liverpool,private_rented,2341,0.435606745194477,publishable
+Liverpool,social_rented,410,0.4107496106959216,publishable
+Birmingham,owner_occupied,27894,0.4380253269166382,publishable
+Birmingham,private_rented,4910,0.445248734494111,publishable
+Birmingham,social_rented,1507,0.3845960629302668,publishable
+Solihull,owner_occupied,3914,0.2935359361112753,publishable
+Solihull,private_rented,285,0.2620738998408658,publishable
+Solihull,social_rented,67,0.2822917365112333,publishable
+Westminster,owner_occupied,719,0.69308802443443,publishable
+Westminster,private_rented,217,0.5223378118456664,publishable
+Westminster,social_rented,57,0.524622583365376,publishable

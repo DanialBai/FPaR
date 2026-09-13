@@ -1,0 +1,6 @@
+﻿# The scientific release is byte-preserved: line-ending conversion would
+# invalidate the file-level SHA-256 provenance and reproducibility audit.
+* -text
+*.py diff=python
+*.gpkg binary
+

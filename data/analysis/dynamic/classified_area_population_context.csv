@@ -1,0 +1,5 @@
+class_id,lsoa_count,official_households_located_in_classified_lsoas,official_fuel_poor_households_located_in_classified_lsoas,coverage_properties_located_in_classified_lsoas,core_properties_located_in_classified_lsoas,interpretation
+all_assessable,1754,1262072,151681,1010785,954350,location total only; not a count of diagnosed high-risk households
+high_future_risk,441,291553,45722,244371,229434,location total only; not a count of diagnosed high-risk households
+broad_hidden_exposure,182,122114,13251,96214,87962,location total only; not a count of diagnosed high-risk households
+strict_hidden_exposure,43,26982,1901,18241,16616,location total only; not a count of diagnosed high-risk households

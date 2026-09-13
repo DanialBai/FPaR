@@ -1,0 +1,38 @@
+raw_main_fuel,canonical_price_carrier,regulated_price_supported_flag,price_branch,mapping_rationale,review_status
+B30D (community),heat_network_or_community,False,unsupported,Community-labelled non-standard fuel code cannot be assigned an individual regulated carrier,reviewed
+B30K (not community),unknown,False,unsupported,Non-standard fuel code does not identify a safe canonical commodity price,reviewed
+"Electricity: electricity, unspecified tariff",electricity,True,ofgem_regulated_region,Explicit non-community electricity fuel with tariff intentionally unspecified,reviewed
+Gas: bottled LPG,lpg,False,unsupported,Explicit bottled LPG is outside the regulated mains-gas price branch,reviewed
+Gas: bulk LPG,lpg,False,unsupported,Explicit bulk LPG is outside the regulated mains-gas price branch,reviewed
+Gas: mains gas,mains_gas,True,ofgem_regulated_region,Explicit mains-gas fuel is eligible for the regional regulated price branch,reviewed
+LPG (community),heat_network_or_community,False,unsupported,Community-supplied LPG is a communal system rather than an individual regulated mains-gas tariff,reviewed
+LPG (not community),lpg,False,unsupported,Explicit non-community LPG is outside the regulated mains-gas price branch,reviewed
+LPG special condition,lpg,False,unsupported,Explicit LPG special-condition fuel is outside the regulated mains-gas price branch,reviewed
+Oil: heating oil,heating_oil,True,heating_oil_national,Explicit heating oil is eligible for the national heating-oil branch,reviewed
+Solid fuel: wood logs,solid_fuel_or_biomass,False,unsupported,Explicit wood-log solid fuel has no canonical regulated gas or electricity price,reviewed
+"Solid fuel: wood pellets (bulk supply in bags, for main heating)",solid_fuel_or_biomass,False,unsupported,Explicit wood-pellet solid fuel has no canonical regulated gas or electricity price,reviewed
+To be used only when there is no heating/hot-water system,no_system,False,unsupported,Explicit no heating or hot-water system placeholder has no price carrier,reviewed
+To be used only when there is no heating/hot-water system or data is from a community network,unknown,False,unsupported,Mixed no-system or community-network placeholder cannot identify one safe carrier,reviewed
+anthracite,solid_fuel_or_biomass,False,unsupported,Explicit anthracite solid fuel has no canonical regulated gas or electricity price,reviewed
+appliances able to use mineral oil or liquid biofuel,unknown,False,unsupported,Fuel-switching capability between mineral oil and liquid biofuel does not identify one observed carrier,reviewed
+biogas (community),heat_network_or_community,False,unsupported,Community biogas denotes communal supply and cannot receive an individual regulated gas tariff,reviewed
+biogas (not community),solid_fuel_or_biomass,False,unsupported,Non-community biogas is biomass-derived fuel outside the regulated mains-gas branch,reviewed
+biomass (community),heat_network_or_community,False,unsupported,Community biomass denotes communal heat supply rather than an individual regulated tariff,reviewed
+bottled LPG,lpg,False,unsupported,Explicit bottled LPG is outside the regulated mains-gas price branch,reviewed
+bulk wood pellets,solid_fuel_or_biomass,False,unsupported,Explicit bulk wood-pellet fuel has no canonical regulated gas or electricity price,reviewed
+coal (community),heat_network_or_community,False,unsupported,Community coal denotes communal heat supply rather than an individual regulated tariff,reviewed
+dual fuel - mineral + wood,solid_fuel_or_biomass,False,unsupported,Explicit mineral-and-wood solid-fuel system has no single regulated gas or electricity price,reviewed
+electricity (community),heat_network_or_community,False,unsupported,Community electricity denotes communal supply rather than an individual regulated electricity tariff,reviewed
+electricity (not community),electricity,True,ofgem_regulated_region,Explicit non-community electricity is eligible for the regional regulated price branch,reviewed
+from heat network data (community),heat_network_or_community,False,unsupported,Explicit heat-network record cannot receive an individual regulated gas or electricity tariff,reviewed
+heat from boilers that can use mineral oil or biodiesel (community),heat_network_or_community,False,unsupported,Community boiler network with fuel-switching capability cannot be assigned an individual commodity tariff,reviewed
+heat from boilers using biodiesel from any biomass source (community),heat_network_or_community,False,unsupported,Community biodiesel boiler network cannot be assigned an individual regulated commodity tariff,reviewed
+house coal (not community),solid_fuel_or_biomass,False,unsupported,Explicit non-community house coal has no canonical regulated gas or electricity price,reviewed
+mains gas (community),heat_network_or_community,False,unsupported,Community mains-gas heat is communal supply and cannot receive an individual regulated gas tariff,reviewed
+mains gas (not community),mains_gas,True,ofgem_regulated_region,Explicit non-community mains gas is eligible for the regional regulated price branch,reviewed
+oil (community),heat_network_or_community,False,unsupported,Community oil heat is communal supply and cannot receive an individual national oil price assignment,reviewed
+oil (not community),heating_oil,True,heating_oil_national,Explicit non-community oil is eligible for the national heating-oil branch,reviewed
+smokeless coal,solid_fuel_or_biomass,False,unsupported,Explicit smokeless solid fuel has no canonical regulated gas or electricity price,reviewed
+waste combustion (community),heat_network_or_community,False,unsupported,Community waste-combustion heat is a communal system without an individual regulated tariff,reviewed
+wood chips,solid_fuel_or_biomass,False,unsupported,Explicit wood-chip biomass fuel has no canonical regulated gas or electricity price,reviewed
+wood logs,solid_fuel_or_biomass,False,unsupported,Explicit wood-log biomass fuel has no canonical regulated gas or electricity price,reviewed

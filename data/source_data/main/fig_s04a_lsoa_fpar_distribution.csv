@@ -1,0 +1,1755 @@
+lsoa21cd,ladnm,mean_property_FPaR_P90_core_eligible,high_future_risk,hidden_exposure_assessability_status
+E01014601,"Bristol, City of",0.1359063740861764,False,hidden_exposure_assessable_high_support
+E01014602,"Bristol, City of",0.1423708131564682,False,hidden_exposure_assessable_high_support
+E01014603,"Bristol, City of",0.1224266079965008,False,hidden_exposure_assessable_high_support
+E01014605,"Bristol, City of",0.1501951443819853,False,hidden_exposure_bounded_incomplete_support
+E01032516,"Bristol, City of",0.1492968659041568,False,hidden_exposure_assessable_high_support
+E01032517,"Bristol, City of",0.1572299262166497,False,hidden_exposure_assessable_high_support
+E01014688,"Bristol, City of",0.1522091499320767,False,hidden_exposure_assessable_high_support
+E01014689,"Bristol, City of",0.1475380349556156,False,hidden_exposure_assessable_high_support
+E01014690,"Bristol, City of",0.1202531411001586,False,hidden_exposure_assessable_high_support
+E01014691,"Bristol, City of",0.115956706780435,False,hidden_exposure_assessable_high_support
+E01014692,"Bristol, City of",0.1525001524995149,False,hidden_exposure_assessable_high_support
+E01014693,"Bristol, City of",0.1128645328928712,False,hidden_exposure_assessable_high_support
+E01014694,"Bristol, City of",0.113611127445458,False,hidden_exposure_assessable_high_support
+E01014497,"Bristol, City of",0.1509796693249976,False,hidden_exposure_assessable_high_support
+E01014498,"Bristol, City of",0.1579815291234874,False,hidden_exposure_assessable_high_support
+E01014638,"Bristol, City of",0.1211065844812458,False,hidden_exposure_bounded_incomplete_support
+E01014639,"Bristol, City of",0.1330746667929367,False,hidden_exposure_assessable_high_support
+E01014640,"Bristol, City of",0.1366795993121711,False,hidden_exposure_assessable_high_support
+E01014631,"Bristol, City of",0.1235688163067754,False,hidden_exposure_assessable_high_support
+E01014632,"Bristol, City of",0.1203486528664453,False,hidden_exposure_assessable_high_support
+E01014633,"Bristol, City of",0.1575620407203198,False,hidden_exposure_assessable_high_support
+E01014636,"Bristol, City of",0.1447437779813775,False,hidden_exposure_assessable_high_support
+E01014630,"Bristol, City of",0.1340695627223423,False,hidden_exposure_assessable_high_support
+E01014634,"Bristol, City of",0.1821585907999933,True,hidden_exposure_assessable_high_support
+E01014659,"Bristol, City of",0.1376357431451792,False,hidden_exposure_assessable_high_support
+E01014661,"Bristol, City of",0.1874143879204961,True,hidden_exposure_assessable_high_support
+E01014616,"Bristol, City of",0.1826230764174992,True,hidden_exposure_assessable_high_support
+E01014719,"Bristol, City of",0.156916301280533,False,hidden_exposure_assessable_high_support
+E01014720,"Bristol, City of",0.1297733558856492,False,hidden_exposure_assessable_high_support
+E01014721,"Bristol, City of",0.1315494900291401,False,hidden_exposure_assessable_high_support
+E01014641,"Bristol, City of",0.1908341168825273,True,hidden_exposure_assessable_high_support
+E01014642,"Bristol, City of",0.1443135347784597,False,hidden_exposure_assessable_high_support
+E01014643,"Bristol, City of",0.1510962347124142,False,hidden_exposure_assessable_high_support
+E01014644,"Bristol, City of",0.1571217298283312,False,hidden_exposure_assessable_high_support
+E01014492,"Bristol, City of",0.131379472151984,False,hidden_exposure_assessable_high_support
+E01014493,"Bristol, City of",0.1332970262407531,False,hidden_exposure_assessable_high_support
+E01014494,"Bristol, City of",0.138330121475854,False,hidden_exposure_assessable_high_support
+E01014495,"Bristol, City of",0.1302726476103106,False,hidden_exposure_assessable_high_support
+E01014496,"Bristol, City of",0.1246862876845706,False,hidden_exposure_assessable_high_support
+E01014499,"Bristol, City of",0.1422687255970464,False,hidden_exposure_assessable_high_support
+E01014715,"Bristol, City of",0.164855735251029,False,hidden_exposure_assessable_high_support
+E01014716,"Bristol, City of",0.177203706930624,True,hidden_exposure_assessable_high_support
+E01014717,"Bristol, City of",0.1451702691200562,False,hidden_exposure_bounded_incomplete_support
+E01014718,"Bristol, City of",0.1402138578386139,False,hidden_exposure_assessable_high_support
+E01014510,"Bristol, City of",0.1599633469972934,False,hidden_exposure_assessable_high_support
+E01014635,"Bristol, City of",0.1380953697503266,False,hidden_exposure_assessable_high_support
+E01014637,"Bristol, City of",0.17029793434139,False,hidden_exposure_assessable_high_support
+E01014662,"Bristol, City of",0.1472741301647159,False,hidden_exposure_assessable_high_support
+E01014615,"Bristol, City of",0.1630481312261069,False,hidden_exposure_assessable_high_support
+E01014617,"Bristol, City of",0.1787942504651622,True,hidden_exposure_assessable_high_support
+E01014618,"Bristol, City of",0.1640755863571069,False,hidden_exposure_assessable_high_support
+E01014620,"Bristol, City of",0.1551520697813758,False,hidden_exposure_assessable_high_support
+E01014571,"Bristol, City of",0.1701214350367124,False,hidden_exposure_assessable_high_support
+E01014577,"Bristol, City of",0.1746390370947813,False,hidden_exposure_assessable_high_support
+E01014586,"Bristol, City of",0.1491723473962171,False,hidden_exposure_assessable_high_support
+E01014587,"Bristol, City of",0.1846020415424773,True,hidden_exposure_assessable_high_support
+E01014588,"Bristol, City of",0.1426999167430285,False,hidden_exposure_assessable_high_support
+E01014589,"Bristol, City of",0.1441030942715438,False,hidden_exposure_assessable_high_support
+E01014590,"Bristol, City of",0.1472809505706626,False,hidden_exposure_assessable_high_support
+E01014591,"Bristol, City of",0.1476957561451594,False,hidden_exposure_assessable_high_support
+E01014592,"Bristol, City of",0.1791171467469717,True,hidden_exposure_assessable_high_support
+E01014660,"Bristol, City of",0.1034812362229412,False,hidden_exposure_assessable_high_support
+E01014663,"Bristol, City of",0.154198902157554,False,hidden_exposure_assessable_high_support
+E01014664,"Bristol, City of",0.1485322102074799,False,hidden_exposure_assessable_high_support
+E01014665,"Bristol, City of",0.2209132268897941,True,hidden_exposure_assessable_high_support
+E01014709,"Bristol, City of",0.1925223112792324,True,hidden_exposure_assessable_high_support
+E01014710,"Bristol, City of",0.2398168098154224,True,hidden_exposure_assessable_high_support
+E01014711,"Bristol, City of",0.2127157197500609,True,hidden_exposure_assessable_high_support
+E01014712,"Bristol, City of",0.1978702272612107,True,hidden_exposure_assessable_high_support
+E01014713,"Bristol, City of",0.1630926393439989,False,hidden_exposure_assessable_high_support
+E01014714,"Bristol, City of",0.3085252226769983,True,hidden_exposure_assessable_high_support
+E01014507,"Bristol, City of",0.1441673202324534,False,hidden_exposure_assessable_high_support
+E01014508,"Bristol, City of",0.1595409064618773,False,hidden_exposure_assessable_high_support
+E01014509,"Bristol, City of",0.1305269604322992,False,hidden_exposure_assessable_high_support
+E01014511,"Bristol, City of",0.1725523425574662,False,hidden_exposure_assessable_high_support
+E01014512,"Bristol, City of",0.1512849812694131,False,hidden_exposure_assessable_high_support
+E01014513,"Bristol, City of",0.147859993281555,False,hidden_exposure_assessable_high_support
+E01014514,"Bristol, City of",0.1393059275646265,False,hidden_exposure_assessable_high_support
+E01014619,"Bristol, City of",0.200541696279644,True,hidden_exposure_assessable_high_support
+E01014621,"Bristol, City of",0.1761103370788649,True,hidden_exposure_assessable_high_support
+E01014666,"Bristol, City of",0.1627686972421716,False,hidden_exposure_assessable_high_support
+E01014667,"Bristol, City of",0.1967357293118018,True,hidden_exposure_assessable_high_support
+E01014672,"Bristol, City of",0.1683851046072726,False,hidden_exposure_assessable_high_support
+E01014624,"Bristol, City of",0.1533456665679895,False,hidden_exposure_assessable_high_support
+E01014629,"Bristol, City of",0.1611070040212108,False,hidden_exposure_assessable_high_support
+E01032518,"Bristol, City of",0.1731108110168627,False,hidden_exposure_assessable_high_support
+E01032519,"Bristol, City of",0.1771009889945899,True,hidden_exposure_assessable_high_support
+E01014572,"Bristol, City of",0.1593821511084863,False,hidden_exposure_assessable_high_support
+E01014573,"Bristol, City of",0.1411941639493878,False,hidden_exposure_assessable_high_support
+E01014575,"Bristol, City of",0.1431172511285701,False,hidden_exposure_assessable_high_support
+E01014576,"Bristol, City of",0.1201004557893683,False,hidden_exposure_assessable_high_support
+E01014487,"Bristol, City of",0.2349991476618155,True,hidden_exposure_assessable_high_support
+E01014491,"Bristol, City of",0.2160212655929652,True,hidden_exposure_assessable_high_support
+E01014668,"Bristol, City of",0.1851564933209775,True,hidden_exposure_assessable_high_support
+E01014669,"Bristol, City of",0.2254049213461584,True,hidden_exposure_assessable_high_support
+E01014670,"Bristol, City of",0.1925212037543782,True,hidden_exposure_assessable_high_support
+E01014671,"Bristol, City of",0.1803296272217886,True,hidden_exposure_assessable_high_support
+E01014622,"Bristol, City of",0.1780578562730133,True,hidden_exposure_assessable_high_support
+E01014623,"Bristol, City of",0.1706238559449132,False,hidden_exposure_assessable_high_support
+E01014626,"Bristol, City of",0.1471243165358594,False,hidden_exposure_assessable_high_support
+E01014627,"Bristol, City of",0.1178562587419359,False,hidden_exposure_assessable_high_support
+E01014557,"Bristol, City of",0.4453821032784848,True,hidden_exposure_assessable_high_support
+E01014558,"Bristol, City of",0.696572996636929,True,hidden_exposure_assessable_high_support
+E01014559,"Bristol, City of",0.2811017499493058,True,hidden_exposure_assessable_high_support
+E01014560,"Bristol, City of",0.3076368590651376,True,hidden_exposure_assessable_high_support
+E01014562,"Bristol, City of",0.7909783635842547,True,hidden_exposure_assessable_high_support
+E01014539,"Bristol, City of",0.346923974439221,True,hidden_exposure_assessable_high_support
+E01014561,"Bristol, City of",0.2110315260533566,True,hidden_exposure_assessable_high_support
+E01014563,"Bristol, City of",0.2508673484057735,True,hidden_exposure_assessable_high_support
+E01033342,"Bristol, City of",0.2931992044739763,True,hidden_exposure_assessable_high_support
+E01033367,"Bristol, City of",0.1759284252893971,True,hidden_exposure_assessable_high_support
+E01014551,"Bristol, City of",0.4309581687436597,True,hidden_exposure_assessable_high_support
+E01014552,"Bristol, City of",0.4292465562526177,True,hidden_exposure_assessable_high_support
+E01014553,"Bristol, City of",0.3792441130009125,True,hidden_exposure_assessable_high_support
+E01014554,"Bristol, City of",0.2623497884055375,True,hidden_exposure_assessable_high_support
+E01014556,"Bristol, City of",0.211799112767273,True,hidden_exposure_assessable_high_support
+E01014673,"Bristol, City of",0.1225513629926434,False,hidden_exposure_assessable_high_support
+E01014674,"Bristol, City of",0.1421879043472614,False,hidden_exposure_assessable_high_support
+E01014675,"Bristol, City of",0.1364968447106901,False,hidden_exposure_assessable_high_support
+E01014676,"Bristol, City of",0.1394494309296245,False,hidden_exposure_assessable_high_support
+E01014682,"Bristol, City of",0.1384277739104014,False,hidden_exposure_assessable_high_support
+E01014683,"Bristol, City of",0.1222473527461036,False,hidden_exposure_assessable_high_support
+E01014685,"Bristol, City of",0.1624468321153457,False,hidden_exposure_assessable_high_support
+E01014686,"Bristol, City of",0.1346920819750386,False,hidden_exposure_assessable_high_support
+E01014687,"Bristol, City of",0.1370150604846683,False,hidden_exposure_assessable_high_support
+E01014565,"Bristol, City of",0.1358938109248866,False,hidden_exposure_assessable_high_support
+E01014566,"Bristol, City of",0.1143955773124803,False,hidden_exposure_assessable_high_support
+E01014567,"Bristol, City of",0.13034241905261,False,hidden_exposure_assessable_high_support
+E01014681,"Bristol, City of",0.1164635189862948,False,hidden_exposure_assessable_high_support
+E01014684,"Bristol, City of",0.1047210310365523,False,hidden_exposure_assessable_high_support
+E01014544,"Bristol, City of",0.2137107436509351,True,hidden_exposure_assessable_high_support
+E01014545,"Bristol, City of",0.191708440573665,True,hidden_exposure_assessable_high_support
+E01014546,"Bristol, City of",0.334122298386778,True,hidden_exposure_assessable_high_support
+E01014547,"Bristol, City of",0.1861473910897126,True,hidden_exposure_assessable_high_support
+E01014677,"Bristol, City of",0.1035856834270665,False,hidden_exposure_assessable_high_support
+E01014678,"Bristol, City of",0.137416013553561,False,hidden_exposure_assessable_high_support
+E01014679,"Bristol, City of",0.1249789083432463,False,hidden_exposure_assessable_high_support
+E01014680,"Bristol, City of",0.141774746502339,False,hidden_exposure_assessable_high_support
+E01014548,"Bristol, City of",0.184479279563513,True,hidden_exposure_assessable_high_support
+E01014549,"Bristol, City of",0.27778730070369,True,hidden_exposure_assessable_high_support
+E01014550,"Bristol, City of",0.2334796933246523,True,hidden_exposure_assessable_high_support
+E01014555,"Bristol, City of",0.2977873819447752,True,hidden_exposure_assessable_high_support
+E01014528,"Bristol, City of",0.1150720165168343,False,hidden_exposure_assessable_high_support
+E01014529,"Bristol, City of",0.1264738244673614,False,hidden_exposure_assessable_high_support
+E01014530,"Bristol, City of",0.1011055784829089,False,hidden_exposure_assessable_high_support
+E01014531,"Bristol, City of",0.1209236799739652,False,hidden_exposure_assessable_high_support
+E01014532,"Bristol, City of",0.1298572853162227,False,hidden_exposure_assessable_high_support
+E01014537,"Bristol, City of",0.1230282318110251,False,hidden_exposure_assessable_high_support
+E01014695,"Bristol, City of",0.1186154941162969,False,hidden_exposure_bounded_incomplete_support
+E01014696,"Bristol, City of",0.1349723704302976,False,hidden_exposure_assessable_high_support
+E01014698,"Bristol, City of",0.1163642718532243,False,hidden_exposure_assessable_high_support
+E01014699,"Bristol, City of",0.1074877639349392,False,hidden_exposure_assessable_high_support
+E01014700,"Bristol, City of",0.1317885962558437,False,hidden_exposure_assessable_high_support
+E01014701,"Bristol, City of",0.134581826801803,False,hidden_exposure_assessable_high_support
+E01014730,"Bristol, City of",0.1053395801015486,False,hidden_exposure_assessable_high_support
+E01014731,"Bristol, City of",0.1367113882684126,False,hidden_exposure_assessable_high_support
+E01014732,"Bristol, City of",0.1384553132187192,False,hidden_exposure_assessable_high_support
+E01014735,"Bristol, City of",0.1325922455275093,False,hidden_exposure_assessable_high_support
+E01014523,"Bristol, City of",0.1132449159354609,False,hidden_exposure_assessable_high_support
+E01014524,"Bristol, City of",0.134312033635192,False,hidden_exposure_assessable_high_support
+E01014525,"Bristol, City of",0.1332767501382451,False,hidden_exposure_assessable_high_support
+E01014526,"Bristol, City of",0.1343939884252266,False,hidden_exposure_assessable_high_support
+E01014527,"Bristol, City of",0.1255493932669643,False,hidden_exposure_assessable_high_support
+E01014500,"Bristol, City of",0.1195835176063321,False,hidden_exposure_assessable_high_support
+E01014502,"Bristol, City of",0.1170847294816699,False,hidden_exposure_assessable_high_support
+E01033359,"Bristol, City of",0.0788503950750913,False,hidden_exposure_assessable_high_support
+E01033361,"Bristol, City of",0.1103323508869584,False,hidden_exposure_assessable_high_support
+E01033362,"Bristol, City of",0.0754510348907738,False,hidden_exposure_assessable_high_support
+E01033364,"Bristol, City of",0.1151827489867933,False,hidden_exposure_assessable_high_support
+E01014729,"Bristol, City of",0.1279378658370989,False,hidden_exposure_assessable_high_support
+E01014733,"Bristol, City of",0.1547542423138595,False,hidden_exposure_assessable_high_support
+E01014734,"Bristol, City of",0.1736812085475845,False,hidden_exposure_assessable_high_support
+E01014736,"Bristol, City of",0.1270082113974468,False,hidden_exposure_assessable_high_support
+E01014501,"Bristol, City of",0.1293244488452608,False,hidden_exposure_assessable_high_support
+E01014504,"Bristol, City of",0.1389022034268529,False,hidden_exposure_assessable_high_support
+E01014505,"Bristol, City of",0.1221916393974301,False,hidden_exposure_assessable_high_support
+E01014506,"Bristol, City of",0.1348847761451016,False,hidden_exposure_assessable_high_support
+E01014645,"Bristol, City of",0.1374962065176626,False,hidden_exposure_assessable_high_support
+E01014646,"Bristol, City of",0.1306579668829571,False,hidden_exposure_assessable_high_support
+E01014648,"Bristol, City of",0.1726701444486414,False,hidden_exposure_assessable_high_support
+E01014649,"Bristol, City of",0.1514076696302867,False,hidden_exposure_assessable_high_support
+E01014651,"Bristol, City of",0.150198839403988,False,hidden_exposure_assessable_high_support
+E01014533,"Bristol, City of",0.1420302285451062,False,hidden_exposure_assessable_high_support
+E01014534,"Bristol, City of",0.1378350754170386,False,hidden_exposure_assessable_high_support
+E01014535,"Bristol, City of",0.1619915307138402,False,hidden_exposure_assessable_high_support
+E01014536,"Bristol, City of",0.1276372015117069,False,hidden_exposure_assessable_high_support
+E01014578,"Bristol, City of",0.1560356990695677,False,hidden_exposure_assessable_high_support
+E01014583,"Bristol, City of",0.1173698690124492,False,hidden_exposure_assessable_high_support
+E01014585,"Bristol, City of",0.1339756155420718,False,hidden_exposure_assessable_high_support
+E01014647,"Bristol, City of",0.148676091332289,False,hidden_exposure_assessable_high_support
+E01014650,"Bristol, City of",0.162614684057122,False,hidden_exposure_assessable_high_support
+E01014579,"Bristol, City of",0.1523679427666391,False,hidden_exposure_assessable_high_support
+E01014580,"Bristol, City of",0.1598198741020921,False,hidden_exposure_assessable_high_support
+E01014581,"Bristol, City of",0.1512367999923202,False,hidden_exposure_assessable_high_support
+E01014582,"Bristol, City of",0.1434279400089608,False,hidden_exposure_assessable_high_support
+E01014584,"Bristol, City of",0.1656926705086078,False,hidden_exposure_assessable_high_support
+E01014518,"Bristol, City of",0.1207662576117682,False,hidden_exposure_assessable_high_support
+E01014519,"Bristol, City of",0.1178595291189439,False,hidden_exposure_assessable_high_support
+E01014520,"Bristol, City of",0.1269249670657562,False,hidden_exposure_assessable_high_support
+E01014521,"Bristol, City of",0.1609266176743318,False,hidden_exposure_assessable_high_support
+E01014607,"Bristol, City of",0.0924550178516032,False,hidden_exposure_assessable_high_support
+E01014608,"Bristol, City of",0.1288244228328527,False,hidden_exposure_assessable_high_support
+E01014609,"Bristol, City of",0.1273228152613305,False,hidden_exposure_assessable_high_support
+E01014610,"Bristol, City of",0.1066756538991096,False,hidden_exposure_assessable_high_support
+E01014613,"Bristol, City of",0.1385206150788599,False,hidden_exposure_assessable_high_support
+E01014614,"Bristol, City of",0.1507629106042818,False,hidden_exposure_assessable_high_support
+E01014594,"Bristol, City of",0.1842812357738269,True,hidden_exposure_assessable_high_support
+E01014598,"Bristol, City of",0.1128827394417866,False,hidden_exposure_bounded_incomplete_support
+E01014599,"Bristol, City of",0.1540565690244296,False,hidden_exposure_assessable_high_support
+E01014600,"Bristol, City of",0.1486865229204618,False,hidden_exposure_assessable_high_support
+E01014702,"Bristol, City of",0.1427283874883862,False,hidden_exposure_assessable_high_support
+E01014703,"Bristol, City of",0.1384241892700063,False,hidden_exposure_assessable_high_support
+E01014704,"Bristol, City of",0.1452204468591583,False,hidden_exposure_assessable_high_support
+E01014705,"Bristol, City of",0.119423185615681,False,hidden_exposure_assessable_high_support
+E01014706,"Bristol, City of",0.1203015003169105,False,hidden_exposure_bounded_incomplete_support
+E01014707,"Bristol, City of",0.1369281969879102,False,hidden_exposure_assessable_high_support
+E01014708,"Bristol, City of",0.1551418893944415,False,hidden_exposure_assessable_high_support
+E01014515,"Bristol, City of",0.1509209008208749,False,hidden_exposure_assessable_high_support
+E01014516,"Bristol, City of",0.1584474870779302,False,hidden_exposure_assessable_high_support
+E01014517,"Bristol, City of",0.1649299241200987,False,hidden_exposure_assessable_high_support
+E01014522,"Bristol, City of",0.152003804742202,False,hidden_exposure_assessable_high_support
+E01014593,"Bristol, City of",0.168961424431233,False,hidden_exposure_assessable_high_support
+E01014595,"Bristol, City of",0.1270428681366188,False,hidden_exposure_assessable_high_support
+E01014596,"Bristol, City of",0.1352744021808699,False,hidden_exposure_assessable_high_support
+E01014597,"Bristol, City of",0.1601532155016859,False,hidden_exposure_assessable_high_support
+E01014611,"Bristol, City of",0.138043024931281,False,hidden_exposure_assessable_high_support
+E01014612,"Bristol, City of",0.1408546497388171,False,hidden_exposure_assessable_high_support
+E01014722,"Bristol, City of",0.1351802860882244,False,hidden_exposure_assessable_high_support
+E01014723,"Bristol, City of",0.1385861046394558,False,hidden_exposure_assessable_high_support
+E01014725,"Bristol, City of",0.1430562789346444,False,hidden_exposure_assessable_high_support
+E01014726,"Bristol, City of",0.1736575898434298,False,hidden_exposure_assessable_high_support
+E01014727,"Bristol, City of",0.1492727761641731,False,hidden_exposure_assessable_high_support
+E01032514,"Bristol, City of",0.1682171216995348,False,hidden_exposure_bounded_incomplete_support
+E01032515,"Bristol, City of",0.0908708707634334,False,hidden_exposure_assessable_high_support
+E01033352,"Bristol, City of",0.0967516505007417,False,hidden_exposure_assessable_high_support
+E01033353,"Bristol, City of",0.1227384424584741,False,hidden_exposure_assessable_high_support
+E01033358,"Bristol, City of",0.1889552427200518,True,hidden_exposure_assessable_high_support
+E01033902,"Bristol, City of",0.1037418239683361,False,hidden_exposure_assessable_high_support
+E01033903,"Bristol, City of",0.1147852984554833,False,hidden_exposure_assessable_high_support
+E01014564,"Bristol, City of",0.202046745486217,True,hidden_exposure_assessable_high_support
+E01014653,"Bristol, City of",0.1881319287527359,True,hidden_exposure_assessable_high_support
+E01014655,"Bristol, City of",0.1931071598824869,True,hidden_exposure_assessable_high_support
+E01014654,"Bristol, City of",0.2170819958727217,True,hidden_exposure_assessable_high_support
+E01014658,"Bristol, City of",0.2029254196238329,True,hidden_exposure_bounded_incomplete_support
+E01033356,"Bristol, City of",0.1814639509657279,True,hidden_exposure_bounded_incomplete_support
+E01033369,"Bristol, City of",0.1847734934246996,True,hidden_exposure_assessable_high_support
+E01014568,"Bristol, City of",0.165808544959808,False,hidden_exposure_assessable_high_support
+E01014569,"Bristol, City of",0.1967209530497564,True,hidden_exposure_assessable_high_support
+E01014570,"Bristol, City of",0.1582364437177845,False,hidden_exposure_assessable_high_support
+E01014574,"Bristol, City of",0.1575767005008064,False,hidden_exposure_assessable_high_support
+E01014485,"Bristol, City of",0.1676458211430642,False,hidden_exposure_assessable_high_support
+E01014486,"Bristol, City of",0.1741729611494245,False,hidden_exposure_assessable_high_support
+E01014488,"Bristol, City of",0.1776599355747044,True,hidden_exposure_assessable_high_support
+E01014489,"Bristol, City of",0.1585351502335735,False,hidden_exposure_assessable_high_support
+E01033347,"Bristol, City of",0.1073382499213882,False,hidden_exposure_assessable_high_support
+E01033348,"Bristol, City of",0.1200973502847419,False,hidden_exposure_assessable_high_support
+E01033366,"Bristol, City of",0.2282532109986322,True,hidden_exposure_assessable_high_support
+E01014538,"Bristol, City of",0.8844660463929378,True,hidden_exposure_assessable_high_support
+E01033344,"Bristol, City of",0.2773588870842101,True,hidden_exposure_assessable_high_support
+E01033904,"Bristol, City of",0.6308247958409061,True,hidden_exposure_bounded_incomplete_support
+E01033905,"Bristol, City of",0.6474957625140341,True,hidden_exposure_assessable_high_support
+E01033906,"Bristol, City of",0.1653427073480461,False,hidden_exposure_assessable_high_support
+E01033350,"Bristol, City of",0.0892600871214303,False,hidden_exposure_assessable_high_support
+E01033907,"Bristol, City of",0.2904644790010017,True,hidden_exposure_bounded_incomplete_support
+E01033908,"Bristol, City of",0.2131673624516936,True,hidden_exposure_assessable_high_support
+E01033909,"Bristol, City of",0.3642777119346704,True,hidden_exposure_bounded_incomplete_support
+E01005098,Manchester,0.155916428672535,False,hidden_exposure_assessable_high_support
+E01005099,Manchester,0.2114294208920732,False,hidden_exposure_assessable_high_support
+E01005100,Manchester,0.1914793884450656,False,hidden_exposure_assessable_high_support
+E01005102,Manchester,0.1589567708059946,False,hidden_exposure_assessable_high_support
+E01005103,Manchester,0.1682397147267629,False,hidden_exposure_assessable_high_support
+E01005101,Manchester,0.1672442958745575,False,hidden_exposure_assessable_high_support
+E01005135,Manchester,0.1977943173721763,False,hidden_exposure_assessable_high_support
+E01005136,Manchester,0.1969843319927351,False,hidden_exposure_assessable_high_support
+E01005138,Manchester,0.1560083478709559,False,hidden_exposure_assessable_high_support
+E01034107,Manchester,0.1508746310761735,False,hidden_exposure_assessable_high_support
+E01034108,Manchester,0.2036666046984228,False,hidden_exposure_assessable_high_support
+E01005139,Manchester,0.1732555245777016,False,hidden_exposure_assessable_high_support
+E01005141,Manchester,0.1733485019932387,False,hidden_exposure_assessable_high_support
+E01005251,Manchester,0.2036370000947913,False,hidden_exposure_assessable_high_support
+E01005252,Manchester,0.1602618511612286,False,hidden_exposure_assessable_high_support
+E01033685,Manchester,0.1471067262377868,False,hidden_exposure_assessable_high_support
+E01005104,Manchester,0.1374345426454814,False,hidden_exposure_assessable_high_support
+E01005160,Manchester,0.2535968059267155,True,hidden_exposure_assessable_high_support
+E01005161,Manchester,0.2325411267221896,True,hidden_exposure_assessable_high_support
+E01005162,Manchester,0.1900158665551566,False,hidden_exposure_assessable_high_support
+E01005163,Manchester,0.2702330606705385,True,hidden_exposure_assessable_high_support
+E01005247,Manchester,0.1815458862603601,False,hidden_exposure_assessable_high_support
+E01005248,Manchester,0.1486470978519783,False,hidden_exposure_assessable_high_support
+E01005249,Manchester,0.1428206301401876,False,hidden_exposure_assessable_high_support
+E01005250,Manchester,0.1837411270200328,False,hidden_exposure_assessable_high_support
+E01005253,Manchester,0.2127364240756536,False,hidden_exposure_assessable_high_support
+E01005254,Manchester,0.1629550999148807,False,hidden_exposure_assessable_high_support
+E01005164,Manchester,0.2706126504986964,True,hidden_exposure_assessable_high_support
+E01005205,Manchester,0.1909669872593251,False,hidden_exposure_assessable_high_support
+E01005206,Manchester,0.1869880641455588,False,hidden_exposure_assessable_high_support
+E01005207,Manchester,0.2416369376196813,True,hidden_exposure_assessable_high_support
+E01005223,Manchester,0.2109215626547844,False,hidden_exposure_assessable_high_support
+E01005224,Manchester,0.2126168271849594,False,hidden_exposure_assessable_high_support
+E01005225,Manchester,0.1929399681325309,False,hidden_exposure_assessable_high_support
+E01005226,Manchester,0.2706171723768293,True,hidden_exposure_assessable_high_support
+E01005229,Manchester,0.1764647296666326,False,hidden_exposure_assessable_high_support
+E01005145,Manchester,0.3720645866054299,True,hidden_exposure_assessable_high_support
+E01005149,Manchester,0.4048126360418915,True,hidden_exposure_assessable_high_support
+E01005165,Manchester,0.2187551910832718,False,hidden_exposure_assessable_high_support
+E01005166,Manchester,0.3443123078310675,True,hidden_exposure_assessable_high_support
+E01005167,Manchester,0.3599954540713405,True,hidden_exposure_assessable_high_support
+E01034109,Manchester,0.3408934976317794,True,hidden_exposure_assessable_high_support
+E01034110,Manchester,0.2916320063646551,True,hidden_exposure_assessable_high_support
+E01005202,Manchester,0.2261724611920512,False,hidden_exposure_assessable_high_support
+E01005203,Manchester,0.2009150092099992,False,hidden_exposure_assessable_high_support
+E01005227,Manchester,0.2462847350578531,True,hidden_exposure_assessable_high_support
+E01005228,Manchester,0.2050273342153981,False,hidden_exposure_assessable_high_support
+E01033678,Manchester,0.2298233284347417,False,hidden_exposure_assessable_high_support
+E01033679,Manchester,0.1551808736203412,False,hidden_exposure_assessable_high_support
+E01005256,Manchester,0.1482860683955261,False,hidden_exposure_assessable_high_support
+E01005257,Manchester,0.2421435680887767,True,hidden_exposure_assessable_high_support
+E01005258,Manchester,0.1801465080354514,False,hidden_exposure_assessable_high_support
+E01005259,Manchester,0.1989390960091868,False,hidden_exposure_assessable_high_support
+E01005260,Manchester,0.1750571581970885,False,hidden_exposure_assessable_high_support
+E01005093,Manchester,0.2123275222483253,False,hidden_exposure_assessable_high_support
+E01005094,Manchester,0.216238393932677,False,hidden_exposure_assessable_high_support
+E01005097,Manchester,0.224725931596855,False,hidden_exposure_assessable_high_support
+E01005255,Manchester,0.1795720412712323,False,hidden_exposure_assessable_high_support
+E01005261,Manchester,0.1921750739153118,False,hidden_exposure_assessable_high_support
+E01005092,Manchester,0.2055452223880432,False,hidden_exposure_assessable_high_support
+E01005105,Manchester,0.1651009197134844,False,hidden_exposure_assessable_high_support
+E01005106,Manchester,0.1842400718416184,False,hidden_exposure_assessable_high_support
+E01005107,Manchester,0.1477063037676061,False,hidden_exposure_assessable_high_support
+E01033668,Manchester,0.0989105783245278,False,hidden_exposure_assessable_high_support
+E01033669,Manchester,0.1428936976723551,False,hidden_exposure_assessable_high_support
+E01005189,Manchester,0.1656025384371105,False,hidden_exposure_assessable_high_support
+E01005190,Manchester,0.241076073704315,True,hidden_exposure_assessable_high_support
+E01034111,Manchester,0.1953252724160105,False,hidden_exposure_assessable_high_support
+E01034112,Manchester,0.1612518479196872,False,hidden_exposure_assessable_high_support
+E01034113,Manchester,0.2049841586979196,False,hidden_exposure_assessable_high_support
+E01034114,Manchester,0.2054136902011765,False,hidden_exposure_assessable_high_support
+E01005061,Manchester,0.1183124833488784,False,hidden_exposure_assessable_high_support
+E01005063,Manchester,0.1240489085302614,False,hidden_exposure_bounded_incomplete_support
+E01005065,Manchester,0.1505268473075885,False,hidden_exposure_assessable_high_support
+E01005066,Manchester,0.1564579129140533,False,hidden_exposure_bounded_incomplete_support
+E01034115,Manchester,0.2556293828688619,True,hidden_exposure_assessable_high_support
+E01034116,Manchester,0.2616775152808318,True,hidden_exposure_assessable_high_support
+E01005208,Manchester,0.1881127036047265,False,hidden_exposure_assessable_high_support
+E01005210,Manchester,0.1790629435009207,False,hidden_exposure_assessable_high_support
+E01005214,Manchester,0.1593084354491227,False,hidden_exposure_assessable_high_support
+E01034117,Manchester,0.3376585621587621,True,hidden_exposure_assessable_high_support
+E01034118,Manchester,0.5110592637959057,True,hidden_exposure_assessable_high_support
+E01005067,Manchester,0.1133288190335369,False,hidden_exposure_assessable_high_support
+E01005186,Manchester,0.1494996256897858,False,hidden_exposure_assessable_high_support
+E01005232,Manchester,0.2509930817799703,True,hidden_exposure_assessable_high_support
+E01005235,Manchester,0.2033033979741852,False,hidden_exposure_assessable_high_support
+E01005239,Manchester,0.2194392867947774,False,hidden_exposure_assessable_high_support
+E01005187,Manchester,0.2543854463875866,True,hidden_exposure_assessable_high_support
+E01005188,Manchester,0.2033768682127893,False,hidden_exposure_assessable_high_support
+E01005191,Manchester,0.2232184508486438,False,hidden_exposure_assessable_high_support
+E01005192,Manchester,0.2391483449138645,True,hidden_exposure_assessable_high_support
+E01005193,Manchester,0.2076701935724795,False,hidden_exposure_assessable_high_support
+E01005230,Manchester,0.2761225200962211,True,hidden_exposure_assessable_high_support
+E01005231,Manchester,0.6573852703982322,True,hidden_exposure_assessable_high_support
+E01005236,Manchester,0.3271836274558063,True,hidden_exposure_assessable_high_support
+E01005237,Manchester,0.3868513598756396,True,hidden_exposure_assessable_high_support
+E01034119,Manchester,0.2489859543476293,True,hidden_exposure_assessable_high_support
+E01005195,Manchester,0.1855867802755448,False,hidden_exposure_assessable_high_support
+E01005197,Manchester,0.216521311783756,False,hidden_exposure_assessable_high_support
+E01005198,Manchester,0.2014715601041028,False,hidden_exposure_bounded_incomplete_support
+E01005201,Manchester,0.2228222404341836,False,hidden_exposure_assessable_high_support
+E01034120,Manchester,0.2028918329792985,False,hidden_exposure_assessable_high_support
+E01034121,Manchester,0.1690271772512902,False,hidden_exposure_assessable_high_support
+E01005243,Manchester,0.1708529870406108,False,hidden_exposure_assessable_high_support
+E01005245,Manchester,0.2005795538650644,False,hidden_exposure_assessable_high_support
+E01005246,Manchester,0.3132894693890863,True,hidden_exposure_assessable_high_support
+E01034122,Manchester,0.2200126906879384,False,hidden_exposure_assessable_high_support
+E01034123,Manchester,0.2312477264623234,False,hidden_exposure_assessable_high_support
+E01005244,Manchester,0.4461284408269909,True,hidden_exposure_assessable_high_support
+E01005285,Manchester,0.23201478209737,False,hidden_exposure_assessable_high_support
+E01005288,Manchester,0.3380904799120222,True,hidden_exposure_assessable_high_support
+E01034124,Manchester,0.2449176332745074,True,hidden_exposure_assessable_high_support
+E01034125,Manchester,0.2472339096816266,True,hidden_exposure_assessable_high_support
+E01034126,Manchester,0.1628819264278159,False,hidden_exposure_assessable_high_support
+E01034127,Manchester,0.2050476465781025,False,hidden_exposure_assessable_high_support
+E01005280,Manchester,0.3129477234347249,True,hidden_exposure_assessable_high_support
+E01005281,Manchester,0.4278233706289026,True,hidden_exposure_bounded_incomplete_support
+E01005284,Manchester,0.4763438183387281,True,hidden_exposure_assessable_high_support
+E01005286,Manchester,0.3789912807410533,True,hidden_exposure_assessable_high_support
+E01005287,Manchester,0.3124362924494772,True,hidden_exposure_assessable_high_support
+E01005297,Manchester,0.2491368911675976,True,hidden_exposure_assessable_high_support
+E01005298,Manchester,0.299693749498374,True,hidden_exposure_assessable_high_support
+E01005302,Manchester,0.2003737314874475,False,hidden_exposure_assessable_high_support
+E01033680,Manchester,0.1786949359017046,False,hidden_exposure_assessable_high_support
+E01033686,Manchester,0.1822202442242812,False,hidden_exposure_assessable_high_support
+E01005150,Manchester,0.1187303930459204,False,hidden_exposure_assessable_high_support
+E01005151,Manchester,0.1210412300128215,False,hidden_exposure_assessable_high_support
+E01005152,Manchester,0.1426776463499602,False,hidden_exposure_assessable_high_support
+E01005159,Manchester,0.1479956031385928,False,hidden_exposure_assessable_high_support
+E01005296,Manchester,0.2001148882527238,False,hidden_exposure_assessable_high_support
+E01005299,Manchester,0.2452696642418253,True,hidden_exposure_assessable_high_support
+E01005178,Manchester,0.2160939285169645,False,hidden_exposure_assessable_high_support
+E01005179,Manchester,0.1881625065867658,False,hidden_exposure_assessable_high_support
+E01005180,Manchester,0.2014971626758371,False,hidden_exposure_assessable_high_support
+E01005181,Manchester,0.2518304790706241,True,hidden_exposure_assessable_high_support
+E01005182,Manchester,0.2165867901337975,False,hidden_exposure_assessable_high_support
+E01005183,Manchester,0.2181739760031483,False,hidden_exposure_assessable_high_support
+E01005219,Manchester,0.2336402485793087,True,hidden_exposure_assessable_high_support
+E01005220,Manchester,0.2678120244819925,True,hidden_exposure_assessable_high_support
+E01005221,Manchester,0.2587026048457227,True,hidden_exposure_assessable_high_support
+E01005222,Manchester,0.2388415018448608,True,hidden_exposure_assessable_high_support
+E01005184,Manchester,0.3390371746277972,True,hidden_exposure_assessable_high_support
+E01005185,Manchester,0.8522706694335535,True,hidden_exposure_assessable_high_support
+E01005271,Manchester,0.4982435180163057,True,hidden_exposure_assessable_high_support
+E01034128,Manchester,0.4295352925111726,True,hidden_exposure_assessable_high_support
+E01005154,Manchester,0.1643332838737304,False,hidden_exposure_assessable_high_support
+E01005156,Manchester,0.1321894766255327,False,hidden_exposure_assessable_high_support
+E01005158,Manchester,0.1539886219739012,False,hidden_exposure_assessable_high_support
+E01005300,Manchester,0.2725167164898916,True,hidden_exposure_assessable_high_support
+E01005301,Manchester,0.2265811944208274,False,hidden_exposure_assessable_high_support
+E01005118,Manchester,0.3062950520541151,True,hidden_exposure_assessable_high_support
+E01005120,Manchester,0.2395502060770439,True,hidden_exposure_assessable_high_support
+E01005215,Manchester,0.2489287499030807,True,hidden_exposure_assessable_high_support
+E01005216,Manchester,0.2310389156933551,False,hidden_exposure_assessable_high_support
+E01005217,Manchester,0.262864457219278,True,hidden_exposure_assessable_high_support
+E01005218,Manchester,0.264606887876905,True,hidden_exposure_assessable_high_support
+E01005270,Manchester,0.1635812625531514,False,hidden_exposure_assessable_high_support
+E01005272,Manchester,0.1776179371039159,False,hidden_exposure_assessable_high_support
+E01005273,Manchester,0.3142521839156258,True,hidden_exposure_assessable_high_support
+E01005278,Manchester,0.3098041306921388,True,hidden_exposure_assessable_high_support
+E01005279,Manchester,0.1730491907882648,False,hidden_exposure_assessable_high_support
+E01005305,Manchester,0.2820088867304546,True,hidden_exposure_assessable_high_support
+E01005309,Manchester,0.3426351352077281,True,hidden_exposure_assessable_high_support
+E01005310,Manchester,0.4884939133473138,True,hidden_exposure_assessable_high_support
+E01005311,Manchester,0.2973747876397335,True,hidden_exposure_assessable_high_support
+E01005312,Manchester,0.5518178424763002,True,hidden_exposure_bounded_incomplete_support
+E01005082,Manchester,0.1676355814112521,False,hidden_exposure_assessable_high_support
+E01005153,Manchester,0.1626597035912417,False,hidden_exposure_assessable_high_support
+E01005155,Manchester,0.1423098882669335,False,hidden_exposure_assessable_high_support
+E01005157,Manchester,0.1746717842627044,False,hidden_exposure_assessable_high_support
+E01005274,Manchester,0.2475262119200917,True,hidden_exposure_assessable_high_support
+E01005275,Manchester,0.1636054144580382,False,hidden_exposure_assessable_high_support
+E01005276,Manchester,0.2157964749293508,False,hidden_exposure_assessable_high_support
+E01005277,Manchester,0.1393813170893628,False,hidden_exposure_assessable_high_support
+E01005076,Manchester,0.130131504152013,False,hidden_exposure_assessable_high_support
+E01005081,Manchester,0.1945709089600049,False,hidden_exposure_assessable_high_support
+E01005083,Manchester,0.1516724757641403,False,hidden_exposure_assessable_high_support
+E01033670,Manchester,0.0603846923072513,False,hidden_exposure_assessable_high_support
+E01033671,Manchester,0.1270303702340837,False,hidden_exposure_assessable_high_support
+E01005125,Manchester,0.2067422893305649,False,hidden_exposure_assessable_high_support
+E01005304,Manchester,0.329488271488018,True,hidden_exposure_assessable_high_support
+E01005306,Manchester,0.1643723388834122,False,hidden_exposure_assessable_high_support
+E01005307,Manchester,0.2137749958833825,False,hidden_exposure_assessable_high_support
+E01005308,Manchester,0.2310243051010145,False,hidden_exposure_assessable_high_support
+E01005119,Manchester,0.1796542782950146,False,hidden_exposure_assessable_high_support
+E01005121,Manchester,0.1911861870858327,False,hidden_exposure_assessable_high_support
+E01005122,Manchester,0.2020044283351338,False,hidden_exposure_assessable_high_support
+E01005123,Manchester,0.2072975684084417,False,hidden_exposure_assessable_high_support
+E01005124,Manchester,0.152755322535039,False,hidden_exposure_assessable_high_support
+E01005077,Manchester,0.2153409790010644,False,hidden_exposure_assessable_high_support
+E01005078,Manchester,0.1048519069511815,False,hidden_exposure_assessable_high_support
+E01005079,Manchester,0.2121832251624752,False,hidden_exposure_assessable_high_support
+E01005084,Manchester,0.1806064280897606,False,hidden_exposure_assessable_high_support
+E01005172,Manchester,0.1461062277168725,False,hidden_exposure_assessable_high_support
+E01005173,Manchester,0.143368353586791,False,hidden_exposure_assessable_high_support
+E01005174,Manchester,0.1834743749996437,False,hidden_exposure_assessable_high_support
+E01005175,Manchester,0.1597061542235843,False,hidden_exposure_assessable_high_support
+E01005176,Manchester,0.129698054765035,False,hidden_exposure_assessable_high_support
+E01005177,Manchester,0.1352976099812467,False,hidden_exposure_assessable_high_support
+E01005115,Manchester,0.1320702955925444,False,hidden_exposure_assessable_high_support
+E01005262,Manchester,0.1340850898600518,False,hidden_exposure_assessable_high_support
+E01005264,Manchester,0.1262422840366707,False,hidden_exposure_assessable_high_support
+E01005265,Manchester,0.1535882643930677,False,hidden_exposure_assessable_high_support
+E01005266,Manchester,0.1485786672637462,False,hidden_exposure_assessable_high_support
+E01005126,Manchester,0.1695533789244439,False,hidden_exposure_assessable_high_support
+E01005168,Manchester,0.1504736523846403,False,hidden_exposure_assessable_high_support
+E01005169,Manchester,0.1499440073735132,False,hidden_exposure_assessable_high_support
+E01005170,Manchester,0.1632410360903128,False,hidden_exposure_assessable_high_support
+E01005171,Manchester,0.1386632898584074,False,hidden_exposure_assessable_high_support
+E01005263,Manchester,0.1290080226219636,False,hidden_exposure_bounded_incomplete_support
+E01005267,Manchester,0.1680037829247576,False,hidden_exposure_assessable_high_support
+E01005268,Manchester,0.1255279552934003,False,hidden_exposure_assessable_high_support
+E01005269,Manchester,0.1954955387832945,False,hidden_exposure_assessable_high_support
+E01005069,Manchester,0.120801553978225,False,hidden_exposure_assessable_high_support
+E01005111,Manchester,0.1619930444203862,False,hidden_exposure_assessable_high_support
+E01005113,Manchester,0.1425422218071305,False,hidden_exposure_assessable_high_support
+E01005114,Manchester,0.1460658454120155,False,hidden_exposure_assessable_high_support
+E01005116,Manchester,0.1221690533482768,False,hidden_exposure_assessable_high_support
+E01005071,Manchester,0.1415196453934686,False,hidden_exposure_assessable_high_support
+E01005072,Manchester,0.1205259864573576,False,hidden_exposure_assessable_high_support
+E01005073,Manchester,0.1747904361692871,False,hidden_exposure_assessable_high_support
+E01005112,Manchester,0.1981568219956791,False,hidden_exposure_assessable_high_support
+E01005117,Manchester,0.1690007193967243,False,hidden_exposure_assessable_high_support
+E01005085,Manchester,0.1746605349307864,False,hidden_exposure_assessable_high_support
+E01005086,Manchester,0.1807759693320339,False,hidden_exposure_assessable_high_support
+E01005089,Manchester,0.1769856187629871,False,hidden_exposure_assessable_high_support
+E01005289,Manchester,0.1620462322798337,False,hidden_exposure_assessable_high_support
+E01005295,Manchester,0.1282124601970605,False,hidden_exposure_assessable_high_support
+E01005087,Manchester,0.1740656371193089,False,hidden_exposure_assessable_high_support
+E01005088,Manchester,0.1783887958712106,False,hidden_exposure_assessable_high_support
+E01005090,Manchester,0.1427696255195195,False,hidden_exposure_assessable_high_support
+E01005091,Manchester,0.1689447285554526,False,hidden_exposure_assessable_high_support
+E01005291,Manchester,0.1315361483245896,False,hidden_exposure_assessable_high_support
+E01005068,Manchester,0.1382723053886189,False,hidden_exposure_assessable_high_support
+E01005070,Manchester,0.1460600825798764,False,hidden_exposure_assessable_high_support
+E01005074,Manchester,0.1863026734263656,False,hidden_exposure_assessable_high_support
+E01005075,Manchester,0.1125215358587264,False,hidden_exposure_assessable_high_support
+E01005319,Manchester,0.1608675429217964,False,hidden_exposure_assessable_high_support
+E01005290,Manchester,0.156519318264323,False,hidden_exposure_assessable_high_support
+E01005292,Manchester,0.1679463675932028,False,hidden_exposure_assessable_high_support
+E01005293,Manchester,0.1338819736595141,False,hidden_exposure_assessable_high_support
+E01005294,Manchester,0.1727917637904412,False,hidden_exposure_assessable_high_support
+E01005317,Manchester,0.1333382334923638,False,hidden_exposure_assessable_high_support
+E01005313,Manchester,0.1542490017780381,False,hidden_exposure_assessable_high_support
+E01005314,Manchester,0.1436784660811548,False,hidden_exposure_assessable_high_support
+E01005315,Manchester,0.1247314897540795,False,hidden_exposure_assessable_high_support
+E01005316,Manchester,0.1474550561439358,False,hidden_exposure_assessable_high_support
+E01005318,Manchester,0.1512443283150924,False,hidden_exposure_assessable_high_support
+E01005130,Manchester,0.1292528945498245,False,hidden_exposure_assessable_high_support
+E01033651,Manchester,0.0674939469798674,False,hidden_exposure_bounded_incomplete_support
+E01033658,Manchester,0.0703107304432817,False,hidden_exposure_assessable_high_support
+E01033664,Manchester,0.0557493768780408,False,hidden_exposure_assessable_high_support
+E01033667,Manchester,0.0721847485577697,False,hidden_exposure_assessable_high_support
+E01005128,Manchester,0.2197240792977392,False,hidden_exposure_assessable_high_support
+E01033653,Manchester,0.0815827161936062,False,hidden_exposure_assessable_high_support
+E01033654,Manchester,0.2128100600015872,False,hidden_exposure_assessable_high_support
+E01033661,Manchester,0.0465277116904771,False,hidden_exposure_assessable_high_support
+E01034129,Manchester,0.0634260409944809,False,hidden_exposure_assessable_high_support
+E01034130,Manchester,0.0577480928801898,False,hidden_exposure_assessable_high_support
+E01005143,Manchester,0.4534515587023557,True,hidden_exposure_assessable_high_support
+E01033655,Manchester,0.0610716975979333,False,hidden_exposure_assessable_high_support
+E01033665,Manchester,0.0757661216180493,False,hidden_exposure_assessable_high_support
+E01033676,Manchester,0.2391172226519688,True,hidden_exposure_assessable_high_support
+E01005212,Manchester,0.2687028485995042,True,hidden_exposure_assessable_high_support
+E01033662,Manchester,0.181142614171029,False,hidden_exposure_assessable_high_support
+E01005142,Manchester,0.2412425407179733,True,hidden_exposure_assessable_high_support
+E01005147,Manchester,0.1927907467210206,False,hidden_exposure_assessable_high_support
+E01033674,Manchester,0.151764164960683,False,hidden_exposure_assessable_high_support
+E01033675,Manchester,0.1798404183198833,False,hidden_exposure_assessable_high_support
+E01005213,Manchester,0.1759398661010873,False,hidden_exposure_assessable_high_support
+E01033660,Manchester,0.0509575878473435,False,hidden_exposure_assessable_high_support
+E01033672,Manchester,0.1118206614949285,False,hidden_exposure_assessable_high_support
+E01033673,Manchester,0.0612920229312482,False,hidden_exposure_assessable_high_support
+E01033677,Manchester,0.1205926630439409,False,hidden_exposure_assessable_high_support
+E01033681,Manchester,0.0576588432285875,False,hidden_exposure_bounded_incomplete_support
+E01033682,Manchester,0.0653830898549985,False,hidden_exposure_assessable_high_support
+E01034131,Manchester,0.0707382305480902,False,hidden_exposure_assessable_high_support
+E01034132,Manchester,0.0627349632274921,False,hidden_exposure_assessable_high_support
+E01005129,Manchester,0.1375989640064488,False,hidden_exposure_assessable_high_support
+E01005132,Manchester,0.1475081265665833,False,hidden_exposure_assessable_high_support
+E01034133,Manchester,0.0890157378338734,False,hidden_exposure_assessable_high_support
+E01034134,Manchester,0.0707865351440629,False,hidden_exposure_assessable_high_support
+E01033684,Manchester,0.0570232407242845,False,hidden_exposure_assessable_high_support
+E01033688,Manchester,0.1591860294908407,False,hidden_exposure_assessable_high_support
+E01034135,Manchester,0.0589502313536268,False,hidden_exposure_assessable_high_support
+E01034136,Manchester,0.067320068769407,False,hidden_exposure_bounded_incomplete_support
+E01005233,Manchester,0.3276480279259437,True,hidden_exposure_assessable_high_support
+E01005234,Manchester,0.327348931959929,True,hidden_exposure_assessable_high_support
+E01005238,Manchester,0.4286909597195419,True,hidden_exposure_assessable_high_support
+E01034137,Manchester,0.327923415143927,True,hidden_exposure_assessable_high_support
+E01005199,Manchester,0.2828931144269192,True,hidden_exposure_assessable_high_support
+E01005200,Manchester,0.202260556541609,False,hidden_exposure_assessable_high_support
+E01034138,Manchester,0.2727342787000169,True,hidden_exposure_assessable_high_support
+E01006651,Liverpool,0.1694367534902509,False,hidden_exposure_assessable_high_support
+E01006653,Liverpool,0.1588464473767119,False,hidden_exposure_assessable_high_support
+E01006655,Liverpool,0.2150486395172149,False,hidden_exposure_assessable_high_support
+E01006658,Liverpool,0.1858194671767169,False,hidden_exposure_assessable_high_support
+E01006660,Liverpool,0.1794314408910347,False,hidden_exposure_assessable_high_support
+E01006652,Liverpool,0.2032874999541049,False,hidden_exposure_assessable_high_support
+E01006656,Liverpool,0.1977997341503531,False,hidden_exposure_assessable_high_support
+E01006657,Liverpool,0.1634033316030459,False,hidden_exposure_assessable_high_support
+E01006780,Liverpool,0.2253750049848549,True,hidden_exposure_assessable_high_support
+E01006783,Liverpool,0.2076053149078473,False,hidden_exposure_assessable_high_support
+E01006781,Liverpool,0.1640660968455579,False,hidden_exposure_assessable_high_support
+E01006782,Liverpool,0.2266663172233263,True,hidden_exposure_assessable_high_support
+E01006784,Liverpool,0.1913580148145321,False,hidden_exposure_assessable_high_support
+E01006785,Liverpool,0.1896321301159614,False,hidden_exposure_assessable_high_support
+E01006786,Liverpool,0.17396518791554,False,hidden_exposure_assessable_high_support
+E01006661,Liverpool,0.179654740279207,False,hidden_exposure_assessable_high_support
+E01006662,Liverpool,0.141005398190723,False,hidden_exposure_assessable_high_support
+E01006663,Liverpool,0.1577574063579368,False,hidden_exposure_assessable_high_support
+E01006664,Liverpool,0.229884657845347,True,hidden_exposure_assessable_high_support
+E01006669,Liverpool,0.1955353230153324,False,hidden_exposure_assessable_high_support
+E01006654,Liverpool,0.1735408428918775,False,hidden_exposure_assessable_high_support
+E01006659,Liverpool,0.1696345519268418,False,hidden_exposure_assessable_high_support
+E01006734,Liverpool,0.1999205210052997,False,hidden_exposure_assessable_high_support
+E01006735,Liverpool,0.1785096801842045,False,hidden_exposure_assessable_high_support
+E01006736,Liverpool,0.2023371888915747,False,hidden_exposure_assessable_high_support
+E01006737,Liverpool,0.1945754944038948,False,hidden_exposure_assessable_high_support
+E01006787,Liverpool,0.2476166330635908,True,hidden_exposure_assessable_high_support
+E01006788,Liverpool,0.2603398584587013,True,hidden_exposure_assessable_high_support
+E01006790,Liverpool,0.2040995111436115,False,hidden_exposure_assessable_high_support
+E01006791,Liverpool,0.179075569606559,False,hidden_exposure_assessable_high_support
+E01006665,Liverpool,0.1445785318225243,False,hidden_exposure_assessable_high_support
+E01006666,Liverpool,0.17393700310104,False,hidden_exposure_assessable_high_support
+E01006667,Liverpool,0.1566166416252915,False,hidden_exposure_assessable_high_support
+E01006668,Liverpool,0.1504624906876884,False,hidden_exposure_assessable_high_support
+E01006670,Liverpool,0.1461650273748602,False,hidden_exposure_assessable_high_support
+E01006607,Liverpool,0.1800737964535227,False,hidden_exposure_assessable_high_support
+E01006612,Liverpool,0.1601836680567564,False,hidden_exposure_assessable_high_support
+E01006729,Liverpool,0.1966289312135685,False,hidden_exposure_assessable_high_support
+E01032510,Liverpool,0.1584801079045522,False,hidden_exposure_assessable_high_support
+E01032511,Liverpool,0.1563503147908691,False,hidden_exposure_assessable_high_support
+E01006608,Liverpool,0.2306791003192376,True,hidden_exposure_assessable_high_support
+E01006609,Liverpool,0.2721194305748247,True,hidden_exposure_assessable_high_support
+E01006610,Liverpool,0.2426010352970474,True,hidden_exposure_assessable_high_support
+E01006613,Liverpool,0.1863228954493101,False,hidden_exposure_assessable_high_support
+E01006705,Liverpool,0.2561202948713758,True,hidden_exposure_assessable_high_support
+E01006598,Liverpool,0.1818317422887867,False,hidden_exposure_assessable_high_support
+E01006599,Liverpool,0.1491581175654206,False,hidden_exposure_assessable_high_support
+E01006672,Liverpool,0.2035785014987266,False,hidden_exposure_assessable_high_support
+E01034396,Liverpool,0.1350788803910155,False,hidden_exposure_assessable_high_support
+E01034397,Liverpool,0.1124740323135643,False,hidden_exposure_assessable_high_support
+E01006600,Liverpool,0.2022509150804403,False,hidden_exposure_assessable_high_support
+E01006603,Liverpool,0.1875367564948755,False,hidden_exposure_assessable_high_support
+E01006730,Liverpool,0.1978097122173514,False,hidden_exposure_assessable_high_support
+E01006731,Liverpool,0.1974257238786843,False,hidden_exposure_assessable_high_support
+E01006732,Liverpool,0.2145398646703951,False,hidden_exposure_assessable_high_support
+E01006611,Liverpool,0.2788787300415644,True,hidden_exposure_assessable_high_support
+E01006614,Liverpool,0.2113115696616477,False,hidden_exposure_assessable_high_support
+E01006615,Liverpool,0.265149392470269,True,hidden_exposure_assessable_high_support
+E01006698,Liverpool,0.2416135014984544,True,hidden_exposure_assessable_high_support
+E01006700,Liverpool,0.2477913011825747,True,hidden_exposure_assessable_high_support
+E01006623,Liverpool,0.1752526460156854,False,hidden_exposure_assessable_high_support
+E01006624,Liverpool,0.1793999251877629,False,hidden_exposure_assessable_high_support
+E01006627,Liverpool,0.1924604688368171,False,hidden_exposure_assessable_high_support
+E01006671,Liverpool,0.2066148723628668,False,hidden_exposure_assessable_high_support
+E01006699,Liverpool,0.2234621427033575,True,hidden_exposure_assessable_high_support
+E01006701,Liverpool,0.2001540196048629,False,hidden_exposure_assessable_high_support
+E01006702,Liverpool,0.2797270021398273,True,hidden_exposure_assessable_high_support
+E01006703,Liverpool,0.1868489234656724,False,hidden_exposure_assessable_high_support
+E01006778,Liverpool,0.2063005681261249,False,hidden_exposure_assessable_high_support
+E01006541,Liverpool,0.1977104618940474,False,hidden_exposure_assessable_high_support
+E01006543,Liverpool,0.2184275620124049,False,hidden_exposure_assessable_high_support
+E01006544,Liverpool,0.2182718469797938,False,hidden_exposure_assessable_high_support
+E01006616,Liverpool,0.1826177138453611,False,hidden_exposure_assessable_high_support
+E01006762,Liverpool,0.1791803347793759,False,hidden_exposure_assessable_high_support
+E01006604,Liverpool,0.1887448094526534,False,hidden_exposure_assessable_high_support
+E01006605,Liverpool,0.1935318807443753,False,hidden_exposure_assessable_high_support
+E01006618,Liverpool,0.1664976518672698,False,hidden_exposure_assessable_high_support
+E01006625,Liverpool,0.1749276261866702,False,hidden_exposure_assessable_high_support
+E01006626,Liverpool,0.1763444472211511,False,hidden_exposure_assessable_high_support
+E01006637,Liverpool,0.1948538880673026,False,hidden_exposure_assessable_high_support
+E01006638,Liverpool,0.1916254953939839,False,hidden_exposure_assessable_high_support
+E01006639,Liverpool,0.1946109138676311,False,hidden_exposure_assessable_high_support
+E01006644,Liverpool,0.163541071494236,False,hidden_exposure_assessable_high_support
+E01006645,Liverpool,0.1984982565296944,False,hidden_exposure_assessable_high_support
+E01006542,Liverpool,0.2274194191882864,True,hidden_exposure_assessable_high_support
+E01006558,Liverpool,0.2352218207537687,True,hidden_exposure_assessable_high_support
+E01006562,Liverpool,0.2661366381163463,True,hidden_exposure_assessable_high_support
+E01033747,Liverpool,0.1669710696441441,False,hidden_exposure_assessable_high_support
+E01006545,Liverpool,0.2730814662064172,True,hidden_exposure_assessable_high_support
+E01006546,Liverpool,0.2587386543030294,True,hidden_exposure_assessable_high_support
+E01006547,Liverpool,0.2764232500943571,True,hidden_exposure_assessable_high_support
+E01006548,Liverpool,0.2721558259667726,True,hidden_exposure_assessable_high_support
+E01006766,Liverpool,0.2963162463735634,True,hidden_exposure_assessable_high_support
+E01006767,Liverpool,0.2546541234045494,True,hidden_exposure_assessable_high_support
+E01006606,Liverpool,0.2042397145720351,False,hidden_exposure_assessable_high_support
+E01006761,Liverpool,0.2057287115834336,False,hidden_exposure_assessable_high_support
+E01006763,Liverpool,0.2193925090168817,False,hidden_exposure_assessable_high_support
+E01006764,Liverpool,0.3201997917261187,True,hidden_exposure_assessable_high_support
+E01006765,Liverpool,0.2192296319235597,False,hidden_exposure_assessable_high_support
+E01006768,Liverpool,0.2551206414760508,True,hidden_exposure_assessable_high_support
+E01006617,Liverpool,0.1645396010621827,False,hidden_exposure_assessable_high_support
+E01006619,Liverpool,0.1605602210915103,False,hidden_exposure_assessable_high_support
+E01006620,Liverpool,0.1731562086736205,False,hidden_exposure_assessable_high_support
+E01006621,Liverpool,0.1718662690695484,False,hidden_exposure_assessable_high_support
+E01006622,Liverpool,0.1872559038350701,False,hidden_exposure_assessable_high_support
+E01006640,Liverpool,0.1859413746543523,False,hidden_exposure_assessable_high_support
+E01006776,Liverpool,0.171811549553277,False,hidden_exposure_assessable_high_support
+E01006779,Liverpool,0.2077774428849371,False,hidden_exposure_assessable_high_support
+E01034398,Liverpool,0.1820811262052955,False,hidden_exposure_assessable_high_support
+E01034399,Liverpool,0.195265200081606,False,hidden_exposure_bounded_incomplete_support
+E01034400,Liverpool,0.1683730291335695,False,hidden_exposure_assessable_high_support
+E01006560,Liverpool,0.1852304744547043,False,hidden_exposure_assessable_high_support
+E01006564,Liverpool,0.1616448111756208,False,hidden_exposure_assessable_high_support
+E01006646,Liverpool,0.1909634857125435,False,hidden_exposure_assessable_high_support
+E01006648,Liverpool,0.1324266121978531,False,hidden_exposure_assessable_high_support
+E01006540,Liverpool,0.2464386696495734,True,hidden_exposure_assessable_high_support
+E01006563,Liverpool,0.2414888641237409,True,hidden_exposure_assessable_high_support
+E01006647,Liverpool,0.198863994210101,False,hidden_exposure_assessable_high_support
+E01006693,Liverpool,0.1832834094784611,False,hidden_exposure_assessable_high_support
+E01006572,Liverpool,0.1803570796102352,False,hidden_exposure_assessable_high_support
+E01006574,Liverpool,0.1801829797581373,False,hidden_exposure_assessable_high_support
+E01006641,Liverpool,0.1570323485016185,False,hidden_exposure_assessable_high_support
+E01006642,Liverpool,0.2196624213934441,False,hidden_exposure_assessable_high_support
+E01006643,Liverpool,0.1644519794584522,False,hidden_exposure_assessable_high_support
+E01006567,Liverpool,0.1633767677846074,False,hidden_exposure_assessable_high_support
+E01006568,Liverpool,0.1559875448992668,False,hidden_exposure_assessable_high_support
+E01006570,Liverpool,0.1714488389995061,False,hidden_exposure_assessable_high_support
+E01006571,Liverpool,0.1803126182447523,False,hidden_exposure_assessable_high_support
+E01006711,Liverpool,0.2248325111664159,True,hidden_exposure_assessable_high_support
+E01006717,Liverpool,0.1921747148173992,False,hidden_exposure_assessable_high_support
+E01006718,Liverpool,0.2147074063085483,False,hidden_exposure_assessable_high_support
+E01006719,Liverpool,0.2090922228018694,False,hidden_exposure_assessable_high_support
+E01032508,Liverpool,0.1809638152938897,False,hidden_exposure_assessable_high_support
+E01032509,Liverpool,0.2115734639205134,False,hidden_exposure_assessable_high_support
+E01006690,Liverpool,0.2946658782668765,True,hidden_exposure_assessable_high_support
+E01006692,Liverpool,0.2914876220440311,True,hidden_exposure_assessable_high_support
+E01006695,Liverpool,0.2564704219090882,True,hidden_exposure_assessable_high_support
+E01006759,Liverpool,0.2734477338048743,True,hidden_exposure_assessable_high_support
+E01006760,Liverpool,0.2501405101417105,True,hidden_exposure_assessable_high_support
+E01006565,Liverpool,0.1906369782950609,False,hidden_exposure_assessable_high_support
+E01006569,Liverpool,0.1991107301177764,False,hidden_exposure_assessable_high_support
+E01006573,Liverpool,0.1757957813181871,False,hidden_exposure_assessable_high_support
+E01006712,Liverpool,0.1950142256895024,False,hidden_exposure_assessable_high_support
+E01006713,Liverpool,0.218085117314538,False,hidden_exposure_assessable_high_support
+E01006691,Liverpool,0.3491292508468978,True,hidden_exposure_assessable_high_support
+E01006694,Liverpool,0.2953597853994332,True,hidden_exposure_assessable_high_support
+E01006696,Liverpool,0.2175161423918805,False,hidden_exposure_assessable_high_support
+E01006697,Liverpool,0.3292940678972646,True,hidden_exposure_assessable_high_support
+E01006746,Liverpool,0.1915551823391696,False,hidden_exposure_assessable_high_support
+E01006512,Liverpool,0.5303272061046348,True,hidden_exposure_assessable_high_support
+E01006747,Liverpool,0.4140769488822371,True,hidden_exposure_assessable_high_support
+E01006748,Liverpool,0.5241984284865902,True,hidden_exposure_assessable_high_support
+E01006751,Liverpool,0.2805980271582279,True,hidden_exposure_bounded_incomplete_support
+E01033763,Liverpool,0.169607044563885,False,hidden_exposure_assessable_high_support
+E01006566,Liverpool,0.1746004255495833,False,hidden_exposure_assessable_high_support
+E01006585,Liverpool,0.1558653701587103,False,hidden_exposure_assessable_high_support
+E01006586,Liverpool,0.1804359616362239,False,hidden_exposure_assessable_high_support
+E01006587,Liverpool,0.1769154413690227,False,hidden_exposure_assessable_high_support
+E01006716,Liverpool,0.2012050025978537,False,hidden_exposure_assessable_high_support
+E01006575,Liverpool,0.1859801252891655,False,hidden_exposure_assessable_high_support
+E01006576,Liverpool,0.1365879000736288,False,hidden_exposure_assessable_high_support
+E01006577,Liverpool,0.1732304196724797,False,hidden_exposure_assessable_high_support
+E01006579,Liverpool,0.1855572713361904,False,hidden_exposure_assessable_high_support
+E01006584,Liverpool,0.1538104962790411,False,hidden_exposure_assessable_high_support
+E01006725,Liverpool,0.214862256486807,False,hidden_exposure_assessable_high_support
+E01006726,Liverpool,0.3238939187362261,True,hidden_exposure_assessable_high_support
+E01006727,Liverpool,0.2114427195139931,False,hidden_exposure_assessable_high_support
+E01006728,Liverpool,0.2414093394737394,True,hidden_exposure_assessable_high_support
+E01034401,Liverpool,0.2967194075437006,True,hidden_exposure_assessable_high_support
+E01006578,Liverpool,0.161025902973976,False,hidden_exposure_assessable_high_support
+E01006580,Liverpool,0.2097014279157234,False,hidden_exposure_assessable_high_support
+E01006581,Liverpool,0.1974052541966173,False,hidden_exposure_assessable_high_support
+E01006773,Liverpool,0.1762359800673624,False,hidden_exposure_assessable_high_support
+E01006774,Liverpool,0.1584410305862651,False,hidden_exposure_assessable_high_support
+E01006514,Liverpool,0.311698390775776,True,hidden_exposure_assessable_high_support
+E01006673,Liverpool,0.2847972466094924,True,hidden_exposure_assessable_high_support
+E01033757,Liverpool,0.2527937838864321,True,hidden_exposure_bounded_incomplete_support
+E01033768,Liverpool,0.2023813039531354,False,hidden_exposure_assessable_high_support
+E01034403,Liverpool,0.1572152559819592,False,hidden_exposure_assessable_high_support
+E01006550,Liverpool,0.5757552307569427,True,hidden_exposure_assessable_high_support
+E01006557,Liverpool,0.5649555712542119,True,hidden_exposure_assessable_high_support
+E01006721,Liverpool,0.2038002995562464,False,hidden_exposure_assessable_high_support
+E01006722,Liverpool,0.4519739133017359,True,hidden_exposure_assessable_high_support
+E01006723,Liverpool,0.345113735843372,True,hidden_exposure_assessable_high_support
+E01006724,Liverpool,0.5201602529253913,True,hidden_exposure_assessable_high_support
+E01006552,Liverpool,0.423562623785139,True,hidden_exposure_assessable_high_support
+E01006556,Liverpool,0.4197221606665215,True,hidden_exposure_assessable_high_support
+E01006674,Liverpool,0.3032614457599194,True,hidden_exposure_assessable_high_support
+E01006679,Liverpool,0.2530748158834454,True,hidden_exposure_assessable_high_support
+E01006709,Liverpool,0.1794422294782735,False,hidden_exposure_assessable_high_support
+E01006769,Liverpool,0.1555454504401782,False,hidden_exposure_assessable_high_support
+E01006770,Liverpool,0.1783327557848198,False,hidden_exposure_assessable_high_support
+E01006771,Liverpool,0.1482758647506143,False,hidden_exposure_assessable_high_support
+E01006772,Liverpool,0.1749443923689408,False,hidden_exposure_assessable_high_support
+E01006775,Liverpool,0.1551189863631533,False,hidden_exposure_assessable_high_support
+E01006582,Liverpool,0.2179943498840551,False,hidden_exposure_assessable_high_support
+E01006589,Liverpool,0.1959354390135134,False,hidden_exposure_assessable_high_support
+E01006591,Liverpool,0.2079728979064092,False,hidden_exposure_assessable_high_support
+E01006592,Liverpool,0.2257765110104496,True,hidden_exposure_assessable_high_support
+E01006597,Liverpool,0.2091982391180243,False,hidden_exposure_assessable_high_support
+E01006553,Liverpool,0.3676616630604594,True,hidden_exposure_assessable_high_support
+E01006588,Liverpool,0.162867921967899,False,hidden_exposure_assessable_high_support
+E01006590,Liverpool,0.1754488358542304,False,hidden_exposure_assessable_high_support
+E01006593,Liverpool,0.1748539203005125,False,hidden_exposure_assessable_high_support
+E01034404,Liverpool,0.2552156969943961,True,hidden_exposure_assessable_high_support
+E01006520,Liverpool,0.1546427631331467,False,hidden_exposure_assessable_high_support
+E01006549,Liverpool,0.3312310127679682,True,hidden_exposure_assessable_high_support
+E01006675,Liverpool,0.2550993535090571,True,hidden_exposure_assessable_high_support
+E01006677,Liverpool,0.2609867514922096,True,hidden_exposure_assessable_high_support
+E01006518,Liverpool,0.1904288725791708,False,hidden_exposure_assessable_high_support
+E01006630,Liverpool,0.1763862882554388,False,hidden_exposure_assessable_high_support
+E01006632,Liverpool,0.2048868003515386,False,hidden_exposure_assessable_high_support
+E01006676,Liverpool,0.317399760605504,True,hidden_exposure_assessable_high_support
+E01006678,Liverpool,0.2025081148416541,False,hidden_exposure_assessable_high_support
+E01006706,Liverpool,0.1766531313034835,False,hidden_exposure_assessable_high_support
+E01006707,Liverpool,0.1881439221526228,False,hidden_exposure_assessable_high_support
+E01006708,Liverpool,0.174875522830119,False,hidden_exposure_assessable_high_support
+E01006710,Liverpool,0.1851616338892167,False,hidden_exposure_assessable_high_support
+E01006792,Liverpool,0.21239643839978,False,hidden_exposure_assessable_high_support
+E01006794,Liverpool,0.1999157192642325,False,hidden_exposure_assessable_high_support
+E01006800,Liverpool,0.1658394613373578,False,hidden_exposure_assessable_high_support
+E01006801,Liverpool,0.1410320336139917,False,hidden_exposure_assessable_high_support
+E01006532,Liverpool,0.2211942700751566,True,hidden_exposure_assessable_high_support
+E01006539,Liverpool,0.2250804313850791,True,hidden_exposure_assessable_high_support
+E01006583,Liverpool,0.2837180685576055,True,hidden_exposure_assessable_high_support
+E01006594,Liverpool,0.1833333962090114,False,hidden_exposure_assessable_high_support
+E01006796,Liverpool,0.2839500638993792,True,hidden_exposure_assessable_high_support
+E01006522,Liverpool,0.165988608076317,False,hidden_exposure_assessable_high_support
+E01006524,Liverpool,0.4436019255602687,True,hidden_exposure_assessable_high_support
+E01006526,Liverpool,0.1421688060646806,False,hidden_exposure_assessable_high_support
+E01006529,Liverpool,0.1981478740012998,False,hidden_exposure_assessable_high_support
+E01006551,Liverpool,0.120967783875169,False,hidden_exposure_assessable_high_support
+E01006554,Liverpool,0.4383858896097866,True,hidden_exposure_assessable_high_support
+E01006525,Liverpool,0.1653988858301356,False,hidden_exposure_assessable_high_support
+E01006595,Liverpool,0.1530875295475569,False,hidden_exposure_assessable_high_support
+E01006596,Liverpool,0.1876177244380481,False,hidden_exposure_assessable_high_support
+E01006689,Liverpool,0.1589795859759526,False,hidden_exposure_assessable_high_support
+E01006633,Liverpool,0.1667475424200558,False,hidden_exposure_assessable_high_support
+E01032505,Liverpool,0.2164599403973875,False,hidden_exposure_assessable_high_support
+E01032506,Liverpool,0.1865993518355311,False,hidden_exposure_assessable_high_support
+E01032507,Liverpool,0.1729271093477088,False,hidden_exposure_assessable_high_support
+E01033748,Liverpool,0.0815110629977143,False,hidden_exposure_assessable_high_support
+E01033767,Liverpool,0.172894820750178,False,hidden_exposure_assessable_high_support
+E01006793,Liverpool,0.1591781258595868,False,hidden_exposure_assessable_high_support
+E01006795,Liverpool,0.1684588272316042,False,hidden_exposure_assessable_high_support
+E01006797,Liverpool,0.1707933003221871,False,hidden_exposure_assessable_high_support
+E01006798,Liverpool,0.1499818533706639,False,hidden_exposure_assessable_high_support
+E01006799,Liverpool,0.1168712300513176,False,hidden_exposure_assessable_high_support
+E01006521,Liverpool,0.1360335574968285,False,hidden_exposure_assessable_high_support
+E01006523,Liverpool,0.1685220592606911,False,hidden_exposure_assessable_high_support
+E01006528,Liverpool,0.2305648138647977,True,hidden_exposure_assessable_high_support
+E01006628,Liverpool,0.2631716022350597,True,hidden_exposure_assessable_high_support
+E01006629,Liverpool,0.1422878675639864,False,hidden_exposure_assessable_high_support
+E01006527,Liverpool,0.1440824778797976,False,hidden_exposure_assessable_high_support
+E01006680,Liverpool,0.1704155310072178,False,hidden_exposure_assessable_high_support
+E01006682,Liverpool,0.1856744330444673,False,hidden_exposure_assessable_high_support
+E01006683,Liverpool,0.1715731233309922,False,hidden_exposure_assessable_high_support
+E01006686,Liverpool,0.1933287605595612,False,hidden_exposure_assessable_high_support
+E01006534,Liverpool,0.1484925636553299,False,hidden_exposure_assessable_high_support
+E01006535,Liverpool,0.1373412708558892,False,hidden_exposure_assessable_high_support
+E01006536,Liverpool,0.1626330727847429,False,hidden_exposure_assessable_high_support
+E01006681,Liverpool,0.1515574855724797,False,hidden_exposure_assessable_high_support
+E01006530,Liverpool,0.1607563531175656,False,hidden_exposure_assessable_high_support
+E01006531,Liverpool,0.152504701192649,False,hidden_exposure_assessable_high_support
+E01006533,Liverpool,0.1377025751611168,False,hidden_exposure_assessable_high_support
+E01006537,Liverpool,0.120204953266789,False,hidden_exposure_assessable_high_support
+E01006538,Liverpool,0.1830149125930815,False,hidden_exposure_assessable_high_support
+E01006519,Liverpool,0.2224854532981751,True,hidden_exposure_assessable_high_support
+E01006684,Liverpool,0.1606594050530937,False,hidden_exposure_assessable_high_support
+E01006685,Liverpool,0.1768838455861546,False,hidden_exposure_assessable_high_support
+E01006687,Liverpool,0.17957083520842,False,hidden_exposure_assessable_high_support
+E01006688,Liverpool,0.1661840117087692,False,hidden_exposure_assessable_high_support
+E01006740,Liverpool,0.1498637560815782,False,hidden_exposure_assessable_high_support
+E01006742,Liverpool,0.1717205559702222,False,hidden_exposure_assessable_high_support
+E01006744,Liverpool,0.1726892653684114,False,hidden_exposure_assessable_high_support
+E01006745,Liverpool,0.1836256475642052,False,hidden_exposure_assessable_high_support
+E01006738,Liverpool,0.1955635923665572,False,hidden_exposure_assessable_high_support
+E01006739,Liverpool,0.1482046493929463,False,hidden_exposure_assessable_high_support
+E01006741,Liverpool,0.1529158363034534,False,hidden_exposure_assessable_high_support
+E01006743,Liverpool,0.1395852167698759,False,hidden_exposure_assessable_high_support
+E01006753,Liverpool,0.1790645671132439,False,hidden_exposure_assessable_high_support
+E01006754,Liverpool,0.1668178708875751,False,hidden_exposure_assessable_high_support
+E01006755,Liverpool,0.1849512585913964,False,hidden_exposure_assessable_high_support
+E01006756,Liverpool,0.1984719429971895,False,hidden_exposure_assessable_high_support
+E01006757,Liverpool,0.1978401038468612,False,hidden_exposure_assessable_high_support
+E01006758,Liverpool,0.1872744023461253,False,hidden_exposure_assessable_high_support
+E01033758,Liverpool,0.3344007324171341,True,hidden_exposure_assessable_high_support
+E01033760,Liverpool,0.2105141967897488,False,hidden_exposure_assessable_high_support
+E01033761,Liverpool,0.1125759424528385,False,hidden_exposure_bounded_incomplete_support
+E01033762,Liverpool,0.278374866494896,True,hidden_exposure_bounded_incomplete_support
+E01034405,Liverpool,0.5043861951047132,True,hidden_exposure_bounded_incomplete_support
+E01034406,Liverpool,0.732712453341581,True,hidden_exposure_assessable_high_support
+E01033750,Liverpool,0.1099687582921104,False,hidden_exposure_bounded_incomplete_support
+E01033756,Liverpool,0.1003289527350122,False,hidden_exposure_assessable_high_support
+E01033765,Liverpool,0.125386123838596,False,hidden_exposure_assessable_high_support
+E01034407,Liverpool,0.0656494548690865,False,hidden_exposure_assessable_high_support
+E01034408,Liverpool,0.1181192726067998,False,hidden_exposure_assessable_high_support
+E01033751,Liverpool,0.1345271565778268,False,hidden_exposure_assessable_high_support
+E01034409,Liverpool,0.0879329934341557,False,hidden_exposure_assessable_high_support
+E01034410,Liverpool,0.1206841539127642,False,hidden_exposure_assessable_high_support
+E01034411,Liverpool,0.1088807012838244,False,hidden_exposure_assessable_high_support
+E01009417,Birmingham,0.1651282039540106,False,hidden_exposure_assessable_high_support
+E01009418,Birmingham,0.2052186591519568,False,hidden_exposure_bounded_incomplete_support
+E01009419,Birmingham,0.1659770012979423,False,hidden_exposure_assessable_high_support
+E01009433,Birmingham,0.1433803540799789,False,hidden_exposure_assessable_high_support
+E01009415,Birmingham,0.1907183227315898,False,hidden_exposure_assessable_high_support
+E01009422,Birmingham,0.1771354921754687,False,hidden_exposure_assessable_high_support
+E01009423,Birmingham,0.1665260117392721,False,hidden_exposure_assessable_high_support
+E01009425,Birmingham,0.1777555637084131,False,hidden_exposure_assessable_high_support
+E01009416,Birmingham,0.1685659507149917,False,hidden_exposure_assessable_high_support
+E01009420,Birmingham,0.1590930936686032,False,hidden_exposure_assessable_high_support
+E01009426,Birmingham,0.1829278881552958,False,hidden_exposure_assessable_high_support
+E01009429,Birmingham,0.1969543804274142,False,hidden_exposure_assessable_high_support
+E01009431,Birmingham,0.1645595494013796,False,hidden_exposure_assessable_high_support
+E01009421,Birmingham,0.200587580698705,False,hidden_exposure_assessable_high_support
+E01009424,Birmingham,0.1608324670771146,False,hidden_exposure_assessable_high_support
+E01009427,Birmingham,0.2420103983581954,False,hidden_exposure_assessable_high_support
+E01009428,Birmingham,0.1961579627518772,False,hidden_exposure_assessable_high_support
+E01009430,Birmingham,0.2603574113958977,False,hidden_exposure_assessable_high_support
+E01009468,Birmingham,0.1909989055045001,False,hidden_exposure_assessable_high_support
+E01009445,Birmingham,0.1617735858276103,False,hidden_exposure_assessable_high_support
+E01009446,Birmingham,0.1185807239828474,False,hidden_exposure_assessable_high_support
+E01009447,Birmingham,0.1648236620786731,False,hidden_exposure_assessable_high_support
+E01009448,Birmingham,0.1468916666817725,False,hidden_exposure_assessable_high_support
+E01009452,Birmingham,0.1507860514471449,False,hidden_exposure_assessable_high_support
+E01009432,Birmingham,0.1682992086068582,False,hidden_exposure_assessable_high_support
+E01009435,Birmingham,0.1320174420270269,False,hidden_exposure_assessable_high_support
+E01009437,Birmingham,0.1338425104341074,False,hidden_exposure_assessable_high_support
+E01009444,Birmingham,0.1578510265226152,False,hidden_exposure_assessable_high_support
+E01009454,Birmingham,0.1273691724966921,False,hidden_exposure_assessable_high_support
+E01009221,Birmingham,0.1894360117373869,False,hidden_exposure_assessable_high_support
+E01009464,Birmingham,0.1772295574743816,False,hidden_exposure_assessable_high_support
+E01009465,Birmingham,0.194929265418851,False,hidden_exposure_assessable_high_support
+E01009467,Birmingham,0.1531131106698198,False,hidden_exposure_assessable_high_support
+E01009220,Birmingham,0.1726738456158473,False,hidden_exposure_assessable_high_support
+E01009222,Birmingham,0.1847861966938118,False,hidden_exposure_assessable_high_support
+E01009224,Birmingham,0.1898562843720746,False,hidden_exposure_assessable_high_support
+E01009233,Birmingham,0.1941780305714692,False,hidden_exposure_assessable_high_support
+E01009449,Birmingham,0.1445923845930483,False,hidden_exposure_assessable_high_support
+E01009451,Birmingham,0.1637721217765598,False,hidden_exposure_assessable_high_support
+E01009453,Birmingham,0.1989474922182492,False,hidden_exposure_assessable_high_support
+E01009466,Birmingham,0.1983441122468913,False,hidden_exposure_assessable_high_support
+E01009471,Birmingham,0.1832477070741896,False,hidden_exposure_assessable_high_support
+E01009135,Birmingham,0.1371696059236004,False,hidden_exposure_assessable_high_support
+E01009469,Birmingham,0.1795825899569432,False,hidden_exposure_assessable_high_support
+E01009470,Birmingham,0.1986575390301198,False,hidden_exposure_assessable_high_support
+E01009472,Birmingham,0.1632900506558076,False,hidden_exposure_assessable_high_support
+E01009473,Birmingham,0.182651738478212,False,hidden_exposure_assessable_high_support
+E01009474,Birmingham,0.1818993754986315,False,hidden_exposure_assessable_high_support
+E01009127,Birmingham,0.2229567639244642,False,hidden_exposure_assessable_high_support
+E01009128,Birmingham,0.1862177237177594,False,hidden_exposure_assessable_high_support
+E01009130,Birmingham,0.191081574963195,False,hidden_exposure_assessable_high_support
+E01009131,Birmingham,0.206514650992738,False,hidden_exposure_assessable_high_support
+E01009133,Birmingham,0.188013035647291,False,hidden_exposure_assessable_high_support
+E01009134,Birmingham,0.1958035053477352,False,hidden_exposure_assessable_high_support
+E01009137,Birmingham,0.2449562237637963,False,hidden_exposure_assessable_high_support
+E01009434,Birmingham,0.1270447691311593,False,hidden_exposure_assessable_high_support
+E01009436,Birmingham,0.1509590470906232,False,hidden_exposure_assessable_high_support
+E01009438,Birmingham,0.1316471242149129,False,hidden_exposure_assessable_high_support
+E01009440,Birmingham,0.151446377254177,False,hidden_exposure_assessable_high_support
+E01009450,Birmingham,0.1612939223733278,False,hidden_exposure_assessable_high_support
+E01009223,Birmingham,0.1563193080579561,False,hidden_exposure_assessable_high_support
+E01009225,Birmingham,0.1826004080721129,False,hidden_exposure_bounded_incomplete_support
+E01009227,Birmingham,0.1695060702646758,False,hidden_exposure_assessable_high_support
+E01009228,Birmingham,0.1749904621732581,False,hidden_exposure_assessable_high_support
+E01009122,Birmingham,0.1788173566923944,False,hidden_exposure_assessable_high_support
+E01009129,Birmingham,0.2429293656475343,False,hidden_exposure_assessable_high_support
+E01009132,Birmingham,0.228669193642385,False,hidden_exposure_assessable_high_support
+E01009136,Birmingham,0.1411658542094937,False,hidden_exposure_assessable_high_support
+E01034913,Birmingham,0.1884776599425068,False,hidden_exposure_assessable_high_support
+E01034914,Birmingham,0.1664059516099509,False,hidden_exposure_assessable_high_support
+E01009457,Birmingham,0.1962886108878606,False,hidden_exposure_assessable_high_support
+E01009459,Birmingham,0.1625902652661055,False,hidden_exposure_assessable_high_support
+E01009461,Birmingham,0.1614230568511007,False,hidden_exposure_assessable_high_support
+E01009463,Birmingham,0.1789265312129768,False,hidden_exposure_assessable_high_support
+E01009235,Birmingham,0.1843864787872881,False,hidden_exposure_assessable_high_support
+E01009243,Birmingham,0.1548476940486838,False,hidden_exposure_assessable_high_support
+E01009245,Birmingham,0.2046292873900527,False,hidden_exposure_assessable_high_support
+E01009246,Birmingham,0.1768370244962412,False,hidden_exposure_assessable_high_support
+E01009247,Birmingham,0.2031624459189732,False,hidden_exposure_assessable_high_support
+E01009226,Birmingham,0.1937649334585733,False,hidden_exposure_assessable_high_support
+E01009229,Birmingham,0.1823441403903518,False,hidden_exposure_assessable_high_support
+E01009230,Birmingham,0.1617856389619338,False,hidden_exposure_assessable_high_support
+E01009231,Birmingham,0.1840523735198113,False,hidden_exposure_assessable_high_support
+E01009001,Birmingham,0.174094467187703,False,hidden_exposure_assessable_high_support
+E01009003,Birmingham,0.188696433958542,False,hidden_exposure_assessable_high_support
+E01009456,Birmingham,0.1627578877416295,False,hidden_exposure_assessable_high_support
+E01009458,Birmingham,0.1333086959697222,False,hidden_exposure_assessable_high_support
+E01009460,Birmingham,0.145236813745413,False,hidden_exposure_assessable_high_support
+E01009462,Birmingham,0.1538670005634212,False,hidden_exposure_assessable_high_support
+E01009234,Birmingham,0.1560153127377819,False,hidden_exposure_assessable_high_support
+E01009236,Birmingham,0.15302223945491,False,hidden_exposure_assessable_high_support
+E01009244,Birmingham,0.131689196750808,False,hidden_exposure_assessable_high_support
+E01009248,Birmingham,0.156786008808515,False,hidden_exposure_assessable_high_support
+E01009403,Birmingham,0.2061004077803287,False,hidden_exposure_assessable_high_support
+E01009404,Birmingham,0.1824592571513839,False,hidden_exposure_assessable_high_support
+E01009405,Birmingham,0.2026907888108177,False,hidden_exposure_assessable_high_support
+E01009406,Birmingham,0.1744905527776575,False,hidden_exposure_assessable_high_support
+E01009407,Birmingham,0.2002772646036536,False,hidden_exposure_assessable_high_support
+E01009439,Birmingham,0.1890680872074035,False,hidden_exposure_assessable_high_support
+E01009441,Birmingham,0.1381338370452562,False,hidden_exposure_assessable_high_support
+E01009442,Birmingham,0.1522491988993802,False,hidden_exposure_assessable_high_support
+E01009443,Birmingham,0.1247238751517788,False,hidden_exposure_assessable_high_support
+E01009123,Birmingham,0.1821593434152421,False,hidden_exposure_assessable_high_support
+E01009124,Birmingham,0.1658390477452874,False,hidden_exposure_assessable_high_support
+E01009125,Birmingham,0.2267806089561311,False,hidden_exposure_assessable_high_support
+E01009232,Birmingham,0.1872146911004429,False,hidden_exposure_assessable_high_support
+E01009002,Birmingham,0.2240012996079958,False,hidden_exposure_assessable_high_support
+E01009006,Birmingham,0.1654378336844461,False,hidden_exposure_assessable_high_support
+E01009007,Birmingham,0.2158615619903832,False,hidden_exposure_assessable_high_support
+E01034915,Birmingham,0.1331384021193104,False,hidden_exposure_assessable_high_support
+E01034916,Birmingham,0.2601213719002517,False,hidden_exposure_assessable_high_support
+E01009237,Birmingham,0.1827548359551909,False,hidden_exposure_assessable_high_support
+E01009238,Birmingham,0.2270733385034647,False,hidden_exposure_assessable_high_support
+E01009240,Birmingham,0.1871565104184597,False,hidden_exposure_assessable_high_support
+E01009241,Birmingham,0.2503322367934894,False,hidden_exposure_assessable_high_support
+E01009242,Birmingham,0.2534442421637059,False,hidden_exposure_assessable_high_support
+E01009005,Birmingham,0.1486060739159546,False,hidden_exposure_assessable_high_support
+E01009009,Birmingham,0.1708118307881378,False,hidden_exposure_assessable_high_support
+E01009098,Birmingham,0.1511610331005923,False,hidden_exposure_assessable_high_support
+E01009100,Birmingham,0.1665585480668865,False,hidden_exposure_assessable_high_support
+E01009105,Birmingham,0.1706497156744583,False,hidden_exposure_assessable_high_support
+E01009126,Birmingham,0.2495271369779236,False,hidden_exposure_assessable_high_support
+E01009408,Birmingham,0.251138503036186,False,hidden_exposure_assessable_high_support
+E01009409,Birmingham,0.2072837012940022,False,hidden_exposure_assessable_high_support
+E01009410,Birmingham,0.2132533371930056,False,hidden_exposure_assessable_high_support
+E01009096,Birmingham,0.1548688517820928,False,hidden_exposure_assessable_high_support
+E01009097,Birmingham,0.147878844965008,False,hidden_exposure_assessable_high_support
+E01009099,Birmingham,0.1447862689050657,False,hidden_exposure_assessable_high_support
+E01009101,Birmingham,0.1521721313621763,False,hidden_exposure_assessable_high_support
+E01009103,Birmingham,0.1434452977431827,False,hidden_exposure_assessable_high_support
+E01009106,Birmingham,0.1411031693027813,False,hidden_exposure_assessable_high_support
+E01008915,Birmingham,0.3738200975448455,True,hidden_exposure_assessable_high_support
+E01009411,Birmingham,0.1367632013655985,False,hidden_exposure_assessable_high_support
+E01009412,Birmingham,0.2857470315730221,True,hidden_exposure_assessable_high_support
+E01009413,Birmingham,0.2791886410709906,True,hidden_exposure_assessable_high_support
+E01009414,Birmingham,0.2480728488642896,False,hidden_exposure_assessable_high_support
+E01008998,Birmingham,0.3866859956528865,True,hidden_exposure_assessable_high_support
+E01008999,Birmingham,0.340727215616999,True,hidden_exposure_assessable_high_support
+E01009000,Birmingham,0.2108447876577702,False,hidden_exposure_assessable_high_support
+E01009013,Birmingham,0.1936021267817577,False,hidden_exposure_assessable_high_support
+E01009400,Birmingham,0.3262464513338047,True,hidden_exposure_assessable_high_support
+E01009401,Birmingham,0.265054502164978,False,hidden_exposure_assessable_high_support
+E01033630,Birmingham,0.1129358184788042,False,hidden_exposure_assessable_high_support
+E01033646,Birmingham,0.1826130116320567,False,hidden_exposure_assessable_high_support
+E01009049,Birmingham,0.2767225536256093,True,hidden_exposure_assessable_high_support
+E01009056,Birmingham,0.2788874333687723,True,hidden_exposure_assessable_high_support
+E01009263,Birmingham,0.2334964265147311,False,hidden_exposure_assessable_high_support
+E01009265,Birmingham,0.3082320679569335,True,hidden_exposure_assessable_high_support
+E01009051,Birmingham,0.3508002597552829,True,hidden_exposure_assessable_high_support
+E01009053,Birmingham,0.3593739021699675,True,hidden_exposure_assessable_high_support
+E01009054,Birmingham,0.3773021626322132,True,hidden_exposure_assessable_high_support
+E01009058,Birmingham,0.4768923271770709,True,hidden_exposure_assessable_high_support
+E01009061,Birmingham,0.3641208978724789,True,hidden_exposure_assessable_high_support
+E01009239,Birmingham,0.2679540939276802,False,hidden_exposure_assessable_high_support
+E01009266,Birmingham,0.3141833631838538,True,hidden_exposure_assessable_high_support
+E01009269,Birmingham,0.2969038787400962,True,hidden_exposure_assessable_high_support
+E01009270,Birmingham,0.2787446208474269,True,hidden_exposure_assessable_high_support
+E01009271,Birmingham,0.305988187278906,True,hidden_exposure_assessable_high_support
+E01009273,Birmingham,0.329664931906042,True,hidden_exposure_assessable_high_support
+E01009050,Birmingham,0.2561851459850541,False,hidden_exposure_assessable_high_support
+E01009057,Birmingham,0.2853965978443605,True,hidden_exposure_assessable_high_support
+E01009059,Birmingham,0.3109519995124468,True,hidden_exposure_assessable_high_support
+E01009060,Birmingham,0.3458771665612776,True,hidden_exposure_assessable_high_support
+E01034917,Birmingham,0.330208017887505,True,hidden_exposure_assessable_high_support
+E01034918,Birmingham,0.2924742704426969,True,hidden_exposure_assessable_high_support
+E01009268,Birmingham,0.2698231041558957,False,hidden_exposure_assessable_high_support
+E01009272,Birmingham,0.2288231932397087,False,hidden_exposure_assessable_high_support
+E01009274,Birmingham,0.2381795555268015,False,hidden_exposure_assessable_high_support
+E01009349,Birmingham,0.2752431783281228,True,hidden_exposure_assessable_high_support
+E01009351,Birmingham,0.3046807412493299,True,hidden_exposure_assessable_high_support
+E01009354,Birmingham,0.2399326333100122,False,hidden_exposure_assessable_high_support
+E01008899,Birmingham,0.2528516499842355,False,hidden_exposure_assessable_high_support
+E01008901,Birmingham,0.2241759707762136,False,hidden_exposure_assessable_high_support
+E01008916,Birmingham,0.3472295743110132,True,hidden_exposure_assessable_high_support
+E01034919,Birmingham,0.3177121428225105,True,hidden_exposure_assessable_high_support
+E01034920,Birmingham,0.4697928003883323,True,hidden_exposure_assessable_high_support
+E01009275,Birmingham,0.3488532338651766,True,hidden_exposure_assessable_high_support
+E01009350,Birmingham,0.3309680409991744,True,hidden_exposure_assessable_high_support
+E01009352,Birmingham,0.4230898995445252,True,hidden_exposure_assessable_high_support
+E01009353,Birmingham,0.3730095686140348,True,hidden_exposure_assessable_high_support
+E01009355,Birmingham,0.3136340086033524,True,hidden_exposure_assessable_high_support
+E01034921,Birmingham,0.289957293443904,True,hidden_exposure_assessable_high_support
+E01034922,Birmingham,0.3068024127851488,True,hidden_exposure_assessable_high_support
+E01008905,Birmingham,0.3528369119082741,True,hidden_exposure_assessable_high_support
+E01008907,Birmingham,0.316728670486662,True,hidden_exposure_assessable_high_support
+E01009047,Birmingham,0.3337616899812713,True,hidden_exposure_assessable_high_support
+E01009048,Birmingham,0.3040000197570096,True,hidden_exposure_assessable_high_support
+E01009062,Birmingham,0.3487546963712352,True,hidden_exposure_assessable_high_support
+E01008909,Birmingham,0.2916341270271161,True,hidden_exposure_assessable_high_support
+E01034923,Birmingham,0.2698932857518887,False,hidden_exposure_assessable_high_support
+E01034924,Birmingham,0.3372666850783084,True,hidden_exposure_assessable_high_support
+E01034925,Birmingham,0.205839436984228,False,hidden_exposure_bounded_incomplete_support
+E01034926,Birmingham,0.2209609137127573,False,hidden_exposure_assessable_high_support
+E01009084,Birmingham,0.3214114834488662,True,hidden_exposure_assessable_high_support
+E01009085,Birmingham,0.389165828531228,True,hidden_exposure_assessable_high_support
+E01009087,Birmingham,0.2551977386391197,False,hidden_exposure_assessable_high_support
+E01009089,Birmingham,0.3314941183656546,True,hidden_exposure_assessable_high_support
+E01009090,Birmingham,0.3933348995989343,True,hidden_exposure_assessable_high_support
+E01009201,Birmingham,0.2040651482538189,False,hidden_exposure_assessable_high_support
+E01009202,Birmingham,0.2093841563644329,False,hidden_exposure_assessable_high_support
+E01034927,Birmingham,0.2099883645291254,False,hidden_exposure_assessable_high_support
+E01034928,Birmingham,0.1876058495530975,False,hidden_exposure_assessable_high_support
+E01009082,Birmingham,0.2356473843363826,False,hidden_exposure_assessable_high_support
+E01009086,Birmingham,0.2911426299443525,True,hidden_exposure_assessable_high_support
+E01009480,Birmingham,0.3610962832988656,True,hidden_exposure_assessable_high_support
+E01009481,Birmingham,0.4342181162746893,True,hidden_exposure_assessable_high_support
+E01009486,Birmingham,0.4269381928882014,True,hidden_exposure_assessable_high_support
+E01009487,Birmingham,0.3549765510887588,True,hidden_exposure_assessable_high_support
+E01009088,Birmingham,0.2193451320825823,False,hidden_exposure_assessable_high_support
+E01009091,Birmingham,0.192634482119984,False,hidden_exposure_assessable_high_support
+E01009305,Birmingham,0.1841153049251749,False,hidden_exposure_assessable_high_support
+E01009307,Birmingham,0.1870062859440668,False,hidden_exposure_assessable_high_support
+E01009309,Birmingham,0.1627832979281171,False,hidden_exposure_assessable_high_support
+E01009304,Birmingham,0.168243749605226,False,hidden_exposure_assessable_high_support
+E01009306,Birmingham,0.1391580199686407,False,hidden_exposure_assessable_high_support
+E01009308,Birmingham,0.1621994090493565,False,hidden_exposure_assessable_high_support
+E01009310,Birmingham,0.1738144330517835,False,hidden_exposure_assessable_high_support
+E01009348,Birmingham,0.1816925615283208,False,hidden_exposure_assessable_high_support
+E01009358,Birmingham,0.2574438400557976,False,hidden_exposure_assessable_high_support
+E01009359,Birmingham,0.2719535088538438,False,hidden_exposure_assessable_high_support
+E01009360,Birmingham,0.1893760298016059,False,hidden_exposure_assessable_high_support
+E01009361,Birmingham,0.3023544861790868,True,hidden_exposure_assessable_high_support
+E01009478,Birmingham,0.3301269767007774,True,hidden_exposure_assessable_high_support
+E01009479,Birmingham,0.3701745894129402,True,hidden_exposure_assessable_high_support
+E01009482,Birmingham,0.3568289119738512,True,hidden_exposure_assessable_high_support
+E01009484,Birmingham,0.3038005659776948,True,hidden_exposure_assessable_high_support
+E01009485,Birmingham,0.4371382641603679,True,hidden_exposure_assessable_high_support
+E01008906,Birmingham,0.3871214527112463,True,hidden_exposure_assessable_high_support
+E01008911,Birmingham,0.2635985226016552,False,hidden_exposure_assessable_high_support
+E01009347,Birmingham,0.2461718355809068,False,hidden_exposure_assessable_high_support
+E01033559,Birmingham,0.0818562614003293,False,hidden_exposure_assessable_high_support
+E01033638,Birmingham,0.2447085694667818,False,hidden_exposure_assessable_high_support
+E01008910,Birmingham,0.2279096903569343,False,hidden_exposure_assessable_high_support
+E01008913,Birmingham,0.1514671296259846,False,hidden_exposure_assessable_high_support
+E01033617,Birmingham,0.1532472168816412,False,hidden_exposure_assessable_high_support
+E01034929,Birmingham,0.1782902661841245,False,hidden_exposure_bounded_incomplete_support
+E01034930,Birmingham,0.1353781135256002,False,hidden_exposure_bounded_incomplete_support
+E01009483,Birmingham,0.3608821508596186,True,hidden_exposure_assessable_high_support
+E01009488,Birmingham,0.3496709026928009,True,hidden_exposure_assessable_high_support
+E01009489,Birmingham,0.3699385421075763,True,hidden_exposure_assessable_high_support
+E01009491,Birmingham,0.3963838360319608,True,hidden_exposure_assessable_high_support
+E01034931,Birmingham,0.3923270500044316,True,hidden_exposure_assessable_high_support
+E01034932,Birmingham,0.303743173826972,True,hidden_exposure_bounded_incomplete_support
+E01009192,Birmingham,0.5219227586188989,True,hidden_exposure_assessable_high_support
+E01009199,Birmingham,0.2019550152750404,False,hidden_exposure_assessable_high_support
+E01009204,Birmingham,0.2146220167007266,False,hidden_exposure_assessable_high_support
+E01034933,Birmingham,0.3833380810867154,True,hidden_exposure_assessable_high_support
+E01034934,Birmingham,0.3405658521776175,True,hidden_exposure_assessable_high_support
+E01009151,Birmingham,0.358419220807016,True,hidden_exposure_assessable_high_support
+E01009152,Birmingham,0.4023349656322798,True,hidden_exposure_assessable_high_support
+E01009153,Birmingham,0.1567614105757384,False,hidden_exposure_assessable_high_support
+E01009345,Birmingham,0.2684359909853,False,hidden_exposure_assessable_high_support
+E01009346,Birmingham,0.269348416704476,False,hidden_exposure_assessable_high_support
+E01009092,Birmingham,0.2015010831290765,False,hidden_exposure_assessable_high_support
+E01009093,Birmingham,0.2146121424713756,False,hidden_exposure_assessable_high_support
+E01009094,Birmingham,0.2084147947101161,False,hidden_exposure_assessable_high_support
+E01009298,Birmingham,0.1933785027592485,False,hidden_exposure_assessable_high_support
+E01009311,Birmingham,0.2323030734890872,False,hidden_exposure_assessable_high_support
+E01009511,Birmingham,0.233425346033055,False,hidden_exposure_assessable_high_support
+E01009475,Birmingham,0.3104620387345883,True,hidden_exposure_assessable_high_support
+E01009476,Birmingham,0.2856561850369033,True,hidden_exposure_assessable_high_support
+E01009477,Birmingham,0.3598644964216592,True,hidden_exposure_assessable_high_support
+E01009490,Birmingham,0.3602610523711364,True,hidden_exposure_assessable_high_support
+E01009492,Birmingham,0.4120455305791366,True,hidden_exposure_assessable_high_support
+E01009095,Birmingham,0.2868984908905864,True,hidden_exposure_assessable_high_support
+E01009507,Birmingham,0.2489627298470978,False,hidden_exposure_assessable_high_support
+E01009508,Birmingham,0.2212908909838792,False,hidden_exposure_assessable_high_support
+E01009509,Birmingham,0.3096969245661121,True,hidden_exposure_assessable_high_support
+E01009510,Birmingham,0.212442653123857,False,hidden_exposure_bounded_incomplete_support
+E01009297,Birmingham,0.1516618752611596,False,hidden_exposure_assessable_high_support
+E01009299,Birmingham,0.206718723870621,False,hidden_exposure_assessable_high_support
+E01009300,Birmingham,0.226855187937609,False,hidden_exposure_assessable_high_support
+E01009301,Birmingham,0.1911450510914922,False,hidden_exposure_assessable_high_support
+E01009303,Birmingham,0.167943058506646,False,hidden_exposure_assessable_high_support
+E01009195,Birmingham,0.4036341662881397,True,hidden_exposure_assessable_high_support
+E01009197,Birmingham,0.3808615689450392,True,hidden_exposure_assessable_high_support
+E01033649,Birmingham,0.3852465482865075,True,hidden_exposure_assessable_high_support
+E01034935,Birmingham,0.4058144927019113,True,hidden_exposure_assessable_high_support
+E01009138,Birmingham,0.2831049386360528,True,hidden_exposure_assessable_high_support
+E01009139,Birmingham,0.2443079480730071,False,hidden_exposure_assessable_high_support
+E01009140,Birmingham,0.1982026537936101,False,hidden_exposure_assessable_high_support
+E01009145,Birmingham,0.2042380181150802,False,hidden_exposure_assessable_high_support
+E01009147,Birmingham,0.2730733154968061,False,hidden_exposure_assessable_high_support
+E01009512,Birmingham,0.1714798969128443,False,hidden_exposure_assessable_high_support
+E01009514,Birmingham,0.2165037958194451,False,hidden_exposure_assessable_high_support
+E01009516,Birmingham,0.1994357075494066,False,hidden_exposure_assessable_high_support
+E01009517,Birmingham,0.1803072180876403,False,hidden_exposure_assessable_high_support
+E01009325,Birmingham,0.3240938584428826,True,hidden_exposure_assessable_high_support
+E01009342,Birmingham,0.461755343564329,True,hidden_exposure_assessable_high_support
+E01009343,Birmingham,0.4403565137065243,True,hidden_exposure_assessable_high_support
+E01033642,Birmingham,0.3635549038700992,True,hidden_exposure_assessable_high_support
+E01008986,Birmingham,0.2199566427775553,False,hidden_exposure_assessable_high_support
+E01008987,Birmingham,0.3713795338463273,True,hidden_exposure_bounded_incomplete_support
+E01008988,Birmingham,0.2280864415875331,False,hidden_exposure_assessable_high_support
+E01008989,Birmingham,0.2062954731770501,False,hidden_exposure_assessable_high_support
+E01008990,Birmingham,0.3089484379321762,True,hidden_exposure_assessable_high_support
+E01008991,Birmingham,0.28989736440281,True,hidden_exposure_assessable_high_support
+E01008882,Birmingham,0.2671772136299691,False,hidden_exposure_assessable_high_support
+E01008896,Birmingham,0.2905796076537698,True,hidden_exposure_assessable_high_support
+E01008898,Birmingham,0.2733942644820436,True,hidden_exposure_assessable_high_support
+E01009326,Birmingham,0.3344171207498583,True,hidden_exposure_assessable_high_support
+E01009341,Birmingham,0.2339669518940061,False,hidden_exposure_assessable_high_support
+E01009513,Birmingham,0.2849648337432935,True,hidden_exposure_assessable_high_support
+E01008881,Birmingham,0.2609183955026144,False,hidden_exposure_assessable_high_support
+E01008897,Birmingham,0.2953190495565561,True,hidden_exposure_assessable_high_support
+E01009515,Birmingham,0.2382344907146307,False,hidden_exposure_assessable_high_support
+E01009518,Birmingham,0.2147145921023277,False,hidden_exposure_assessable_high_support
+E01009521,Birmingham,0.2329741383475449,False,hidden_exposure_assessable_high_support
+E01009302,Birmingham,0.1575538196902993,False,hidden_exposure_assessable_high_support
+E01009314,Birmingham,0.185933158702931,False,hidden_exposure_assessable_high_support
+E01009321,Birmingham,0.1975554569698572,False,hidden_exposure_assessable_high_support
+E01009322,Birmingham,0.1740696879453584,False,hidden_exposure_assessable_high_support
+E01009323,Birmingham,0.2067028248413492,False,hidden_exposure_assessable_high_support
+E01009329,Birmingham,0.3614392809236193,True,hidden_exposure_assessable_high_support
+E01009334,Birmingham,0.5189643330093106,True,hidden_exposure_assessable_high_support
+E01009337,Birmingham,0.4148195453739003,True,hidden_exposure_assessable_high_support
+E01009338,Birmingham,0.4549277939841024,True,hidden_exposure_assessable_high_support
+E01009380,Birmingham,0.3726525239863616,True,hidden_exposure_assessable_high_support
+E01009362,Birmingham,0.2045966623890987,False,hidden_exposure_assessable_high_support
+E01009363,Birmingham,0.2546259466304298,False,hidden_exposure_assessable_high_support
+E01009364,Birmingham,0.1919396110983787,False,hidden_exposure_assessable_high_support
+E01009365,Birmingham,0.2870933524213141,True,hidden_exposure_assessable_high_support
+E01009379,Birmingham,0.2684727696122317,False,hidden_exposure_bounded_incomplete_support
+E01009312,Birmingham,0.1941145132214187,False,hidden_exposure_assessable_high_support
+E01009324,Birmingham,0.1613218865603547,False,hidden_exposure_assessable_high_support
+E01009519,Birmingham,0.1816117088946502,False,hidden_exposure_assessable_high_support
+E01009520,Birmingham,0.1962680836421968,False,hidden_exposure_assessable_high_support
+E01009066,Birmingham,0.1824419890501702,False,hidden_exposure_assessable_high_support
+E01009070,Birmingham,0.1526870692203279,False,hidden_exposure_assessable_high_support
+E01009252,Birmingham,0.216347576882588,False,hidden_exposure_assessable_high_support
+E01009260,Birmingham,0.2172654158959745,False,hidden_exposure_assessable_high_support
+E01009261,Birmingham,0.2217726697407469,False,hidden_exposure_assessable_high_support
+E01008984,Birmingham,0.2319262805640688,False,hidden_exposure_assessable_high_support
+E01008994,Birmingham,0.312421421692526,True,hidden_exposure_assessable_high_support
+E01008996,Birmingham,0.2433858105934083,False,hidden_exposure_assessable_high_support
+E01008997,Birmingham,0.3048032681528988,True,hidden_exposure_bounded_incomplete_support
+E01009065,Birmingham,0.1917889331053029,False,hidden_exposure_assessable_high_support
+E01009067,Birmingham,0.1694559284564503,False,hidden_exposure_assessable_high_support
+E01009068,Birmingham,0.2060263402864226,False,hidden_exposure_assessable_high_support
+E01009069,Birmingham,0.1830664845401539,False,hidden_exposure_assessable_high_support
+E01009072,Birmingham,0.1681996759583977,False,hidden_exposure_assessable_high_support
+E01008885,Birmingham,0.2004453747483634,False,hidden_exposure_assessable_high_support
+E01008886,Birmingham,0.1529825322147652,False,hidden_exposure_assessable_high_support
+E01008888,Birmingham,0.1702040565994619,False,hidden_exposure_assessable_high_support
+E01009313,Birmingham,0.2059009053973042,False,hidden_exposure_assessable_high_support
+E01009368,Birmingham,0.2879409296522957,True,hidden_exposure_assessable_high_support
+E01009371,Birmingham,0.3484344766180189,True,hidden_exposure_assessable_high_support
+E01009397,Birmingham,0.3595259404740127,True,hidden_exposure_assessable_high_support
+E01033650,Birmingham,0.3791989781215211,True,hidden_exposure_assessable_high_support
+E01008883,Birmingham,0.3271307457207808,True,hidden_exposure_assessable_high_support
+E01008884,Birmingham,0.3336981886515568,True,hidden_exposure_assessable_high_support
+E01008887,Birmingham,0.1878734460196508,False,hidden_exposure_assessable_high_support
+E01008889,Birmingham,0.2768826271148264,True,hidden_exposure_assessable_high_support
+E01008982,Birmingham,0.1571456826970082,False,hidden_exposure_assessable_high_support
+E01008992,Birmingham,0.3758726274001723,True,hidden_exposure_assessable_high_support
+E01009283,Birmingham,0.2704634247285326,False,hidden_exposure_assessable_high_support
+E01034936,Birmingham,0.9812614965022463,True,hidden_exposure_assessable_high_support
+E01034937,Birmingham,1.0481469849707952,True,hidden_exposure_assessable_high_support
+E01009249,Birmingham,0.1797023985092025,False,hidden_exposure_assessable_high_support
+E01009250,Birmingham,0.182969789275655,False,hidden_exposure_assessable_high_support
+E01009251,Birmingham,0.1688029464493883,False,hidden_exposure_assessable_high_support
+E01009253,Birmingham,0.1807155026717636,False,hidden_exposure_assessable_high_support
+E01009255,Birmingham,0.1809110549053905,False,hidden_exposure_assessable_high_support
+E01009257,Birmingham,0.1898396493062109,False,hidden_exposure_assessable_high_support
+E01009315,Birmingham,0.127730835078423,False,hidden_exposure_assessable_high_support
+E01009316,Birmingham,0.1491627738776183,False,hidden_exposure_assessable_high_support
+E01009317,Birmingham,0.1644253013741204,False,hidden_exposure_assessable_high_support
+E01009318,Birmingham,0.181989618846567,False,hidden_exposure_assessable_high_support
+E01009319,Birmingham,0.1542530310370236,False,hidden_exposure_assessable_high_support
+E01009320,Birmingham,0.1701732252181556,False,hidden_exposure_assessable_high_support
+E01009372,Birmingham,0.4629050005905923,True,hidden_exposure_assessable_high_support
+E01009373,Birmingham,0.4069356792904036,True,hidden_exposure_assessable_high_support
+E01009396,Birmingham,0.4183555679638401,True,hidden_exposure_assessable_high_support
+E01033643,Birmingham,0.3970930483474594,True,hidden_exposure_assessable_high_support
+E01009367,Birmingham,0.2511855911124395,False,hidden_exposure_assessable_high_support
+E01009375,Birmingham,0.3567086145522699,True,hidden_exposure_assessable_high_support
+E01009377,Birmingham,0.2320231348556208,False,hidden_exposure_assessable_high_support
+E01009383,Birmingham,0.3270496055039653,True,hidden_exposure_assessable_high_support
+E01009399,Birmingham,0.3956336094986361,True,hidden_exposure_assessable_high_support
+E01009366,Birmingham,0.2426683600537039,False,hidden_exposure_assessable_high_support
+E01009374,Birmingham,0.1517031130272899,False,hidden_exposure_assessable_high_support
+E01009376,Birmingham,0.2598112517710587,False,hidden_exposure_assessable_high_support
+E01033648,Birmingham,0.343606959733786,True,hidden_exposure_assessable_high_support
+E01009073,Birmingham,0.2234514660191491,False,hidden_exposure_assessable_high_support
+E01009074,Birmingham,0.1847774949497925,False,hidden_exposure_assessable_high_support
+E01009254,Birmingham,0.1762638886296272,False,hidden_exposure_assessable_high_support
+E01009256,Birmingham,0.2075701872033363,False,hidden_exposure_assessable_high_support
+E01009258,Birmingham,0.1723532817301382,False,hidden_exposure_assessable_high_support
+E01009071,Birmingham,0.1782852409626653,False,hidden_exposure_assessable_high_support
+E01009075,Birmingham,0.227030227208114,False,hidden_exposure_assessable_high_support
+E01009078,Birmingham,0.4934818938319159,True,hidden_exposure_assessable_high_support
+E01033562,Birmingham,0.3022449948250929,True,hidden_exposure_assessable_high_support
+E01009183,Birmingham,0.3436336188895711,True,hidden_exposure_assessable_high_support
+E01009186,Birmingham,0.1834973173747269,False,hidden_exposure_assessable_high_support
+E01034938,Birmingham,0.4054496887311358,True,hidden_exposure_assessable_high_support
+E01034939,Birmingham,0.4282550213473832,True,hidden_exposure_assessable_high_support
+E01008890,Birmingham,0.2142309179721438,False,hidden_exposure_assessable_high_support
+E01008891,Birmingham,0.1851306724364505,False,hidden_exposure_assessable_high_support
+E01008892,Birmingham,0.3119568382504899,True,hidden_exposure_assessable_high_support
+E01008893,Birmingham,0.2014639058913151,False,hidden_exposure_assessable_high_support
+E01008894,Birmingham,0.2048364144519277,False,hidden_exposure_assessable_high_support
+E01008895,Birmingham,0.1895845850972214,False,hidden_exposure_assessable_high_support
+E01009015,Birmingham,0.1840293491865106,False,hidden_exposure_assessable_high_support
+E01009014,Birmingham,0.2241798350712263,False,hidden_exposure_assessable_high_support
+E01009018,Birmingham,0.2045838655989172,False,hidden_exposure_assessable_high_support
+E01009026,Birmingham,0.2562699205401038,False,hidden_exposure_assessable_high_support
+E01009028,Birmingham,0.3118685189320216,True,hidden_exposure_assessable_high_support
+E01009029,Birmingham,0.3310618435941524,True,hidden_exposure_assessable_high_support
+E01009182,Birmingham,0.2799206596389392,True,hidden_exposure_assessable_high_support
+E01009184,Birmingham,0.2647461431533052,False,hidden_exposure_assessable_high_support
+E01009187,Birmingham,0.2520115502864012,False,hidden_exposure_assessable_high_support
+E01009188,Birmingham,0.2574275515452619,False,hidden_exposure_assessable_high_support
+E01009384,Birmingham,0.1847442420918668,False,hidden_exposure_assessable_high_support
+E01009385,Birmingham,0.2469756636502546,False,hidden_exposure_assessable_high_support
+E01009185,Birmingham,0.2617112874518253,False,hidden_exposure_assessable_high_support
+E01009389,Birmingham,0.5174024158254432,True,hidden_exposure_assessable_high_support
+E01009390,Birmingham,0.2810696925693277,True,hidden_exposure_assessable_high_support
+E01009394,Birmingham,0.3110546717060579,True,hidden_exposure_assessable_high_support
+E01008918,Birmingham,0.1668382210924796,False,hidden_exposure_assessable_high_support
+E01008920,Birmingham,0.1571996463593046,False,hidden_exposure_assessable_high_support
+E01008921,Birmingham,0.1785803883213669,False,hidden_exposure_assessable_high_support
+E01008931,Birmingham,0.1544834208591671,False,hidden_exposure_assessable_high_support
+E01009259,Birmingham,0.1799669769936545,False,hidden_exposure_assessable_high_support
+E01008919,Birmingham,0.1735555087700963,False,hidden_exposure_assessable_high_support
+E01009064,Birmingham,0.1832772189093006,False,hidden_exposure_assessable_high_support
+E01009077,Birmingham,0.1991948294462137,False,hidden_exposure_assessable_high_support
+E01009291,Birmingham,0.1829162422264706,False,hidden_exposure_assessable_high_support
+E01009500,Birmingham,0.1669978779121074,False,hidden_exposure_assessable_high_support
+E01009284,Birmingham,0.5120784879454263,True,hidden_exposure_assessable_high_support
+E01009286,Birmingham,1.288236359657327,True,hidden_exposure_assessable_high_support
+E01009289,Birmingham,0.9006912160452915,True,hidden_exposure_assessable_high_support
+E01009290,Birmingham,1.2072665381705423,True,hidden_exposure_assessable_high_support
+E01034940,Birmingham,1.0126622921782862,True,hidden_exposure_assessable_high_support
+E01034941,Birmingham,1.132746593440008,True,hidden_exposure_assessable_high_support
+E01009017,Birmingham,0.3361692370552779,True,hidden_exposure_assessable_high_support
+E01009043,Birmingham,0.2898689071407416,True,hidden_exposure_assessable_high_support
+E01009044,Birmingham,0.4411265871967917,True,hidden_exposure_assessable_high_support
+E01009045,Birmingham,0.2364811628131375,False,hidden_exposure_assessable_high_support
+E01009046,Birmingham,0.3046612339509378,True,hidden_exposure_assessable_high_support
+E01009395,Birmingham,0.4217846495462386,True,hidden_exposure_assessable_high_support
+E01009016,Birmingham,0.1858593946768506,False,hidden_exposure_assessable_high_support
+E01009022,Birmingham,0.306607634657008,True,hidden_exposure_assessable_high_support
+E01009023,Birmingham,0.2498710311987255,False,hidden_exposure_assessable_high_support
+E01009030,Birmingham,0.2058569332134183,False,hidden_exposure_assessable_high_support
+E01009281,Birmingham,0.1567115316741243,False,hidden_exposure_assessable_high_support
+E01009292,Birmingham,0.2206546701809662,False,hidden_exposure_assessable_high_support
+E01009294,Birmingham,0.2089717247476116,False,hidden_exposure_assessable_high_support
+E01009295,Birmingham,0.3291719317995875,True,hidden_exposure_assessable_high_support
+E01009280,Birmingham,0.1440687931072408,False,hidden_exposure_assessable_high_support
+E01009282,Birmingham,0.237911009557195,False,hidden_exposure_assessable_high_support
+E01009288,Birmingham,0.332181543092858,True,hidden_exposure_assessable_high_support
+E01009293,Birmingham,0.3874815440037701,True,hidden_exposure_assessable_high_support
+E01009296,Birmingham,0.3300107501905773,True,hidden_exposure_assessable_high_support
+E01008924,Birmingham,0.1618347976289012,False,hidden_exposure_assessable_high_support
+E01009501,Birmingham,0.1984686611913575,False,hidden_exposure_assessable_high_support
+E01009502,Birmingham,0.1665109556156322,False,hidden_exposure_assessable_high_support
+E01009503,Birmingham,0.1913624314181791,False,hidden_exposure_assessable_high_support
+E01009505,Birmingham,0.1614497675343619,False,hidden_exposure_assessable_high_support
+E01008917,Birmingham,0.1482230690701705,False,hidden_exposure_assessable_high_support
+E01008923,Birmingham,0.1920363228979998,False,hidden_exposure_assessable_high_support
+E01008925,Birmingham,0.1461618849877404,False,hidden_exposure_assessable_high_support
+E01008927,Birmingham,0.1661194870766971,False,hidden_exposure_assessable_high_support
+E01008928,Birmingham,0.1554068880261628,False,hidden_exposure_assessable_high_support
+E01009019,Birmingham,0.2320447603508132,False,hidden_exposure_assessable_high_support
+E01009020,Birmingham,0.2364457331513797,False,hidden_exposure_assessable_high_support
+E01009021,Birmingham,0.2050832419692461,False,hidden_exposure_assessable_high_support
+E01009024,Birmingham,0.2316758207653458,False,hidden_exposure_assessable_high_support
+E01009025,Birmingham,0.2072329431960759,False,hidden_exposure_assessable_high_support
+E01009033,Birmingham,0.2375149595207871,False,hidden_exposure_assessable_high_support
+E01009175,Birmingham,0.2137168622684693,False,hidden_exposure_assessable_high_support
+E01009177,Birmingham,0.2426746467772663,False,hidden_exposure_assessable_high_support
+E01009178,Birmingham,0.1741379994185751,False,hidden_exposure_assessable_high_support
+E01009179,Birmingham,0.210813848606069,False,hidden_exposure_assessable_high_support
+E01009189,Birmingham,0.2219042636830549,False,hidden_exposure_assessable_high_support
+E01008933,Birmingham,0.3238266239866273,True,hidden_exposure_assessable_high_support
+E01008934,Birmingham,0.2564222537232054,False,hidden_exposure_assessable_high_support
+E01009031,Birmingham,0.1998261684451004,False,hidden_exposure_assessable_high_support
+E01009037,Birmingham,0.1925899384483108,False,hidden_exposure_assessable_high_support
+E01009176,Birmingham,0.2595394494928422,False,hidden_exposure_assessable_high_support
+E01008929,Birmingham,0.1450788864091971,False,hidden_exposure_assessable_high_support
+E01008930,Birmingham,0.1357360596084014,False,hidden_exposure_assessable_high_support
+E01009495,Birmingham,0.188990717659579,False,hidden_exposure_assessable_high_support
+E01033629,Birmingham,0.1578014822245129,False,hidden_exposure_assessable_high_support
+E01008953,Birmingham,0.1773457576455791,False,hidden_exposure_assessable_high_support
+E01008963,Birmingham,0.1884054401151235,False,hidden_exposure_assessable_high_support
+E01008964,Birmingham,0.1787274906480437,False,hidden_exposure_assessable_high_support
+E01008965,Birmingham,0.1821265222785097,False,hidden_exposure_assessable_high_support
+E01008966,Birmingham,0.2101495802541253,False,hidden_exposure_assessable_high_support
+E01009032,Birmingham,0.2598612863538807,False,hidden_exposure_assessable_high_support
+E01009034,Birmingham,0.240904662563849,False,hidden_exposure_assessable_high_support
+E01009035,Birmingham,0.2403435840866061,False,hidden_exposure_assessable_high_support
+E01009036,Birmingham,0.2200389338653754,False,hidden_exposure_assessable_high_support
+E01009494,Birmingham,0.1507352131735849,False,hidden_exposure_assessable_high_support
+E01009496,Birmingham,0.1627682207666371,False,hidden_exposure_assessable_high_support
+E01009497,Birmingham,0.1500015560602862,False,hidden_exposure_assessable_high_support
+E01009504,Birmingham,0.1838673093900788,False,hidden_exposure_assessable_high_support
+E01009506,Birmingham,0.1677870955890045,False,hidden_exposure_assessable_high_support
+E01008967,Birmingham,0.1683678316498294,False,hidden_exposure_assessable_high_support
+E01008968,Birmingham,0.1634155120403752,False,hidden_exposure_assessable_high_support
+E01008970,Birmingham,0.1743756954451955,False,hidden_exposure_assessable_high_support
+E01008981,Birmingham,0.192838825477857,False,hidden_exposure_assessable_high_support
+E01008932,Birmingham,0.2084869541164416,False,hidden_exposure_assessable_high_support
+E01008935,Birmingham,0.2224151499308562,False,hidden_exposure_assessable_high_support
+E01008936,Birmingham,0.2233096541462345,False,hidden_exposure_assessable_high_support
+E01008938,Birmingham,0.2558981696905391,False,hidden_exposure_assessable_high_support
+E01008939,Birmingham,0.1912251273820333,False,hidden_exposure_assessable_high_support
+E01008951,Birmingham,0.1708705662529441,False,hidden_exposure_assessable_high_support
+E01008952,Birmingham,0.1502491635250952,False,hidden_exposure_assessable_high_support
+E01008955,Birmingham,0.1661028356211454,False,hidden_exposure_assessable_high_support
+E01008956,Birmingham,0.1709900269622008,False,hidden_exposure_assessable_high_support
+E01008957,Birmingham,0.1513603348690457,False,hidden_exposure_assessable_high_support
+E01008950,Birmingham,0.1317623313544574,False,hidden_exposure_assessable_high_support
+E01008954,Birmingham,0.1590260235419685,False,hidden_exposure_assessable_high_support
+E01008958,Birmingham,0.1404938335028854,False,hidden_exposure_assessable_high_support
+E01009493,Birmingham,0.1659897097694301,False,hidden_exposure_assessable_high_support
+E01008937,Birmingham,0.1749569545388524,False,hidden_exposure_assessable_high_support
+E01008940,Birmingham,0.2139510746718074,False,hidden_exposure_assessable_high_support
+E01008941,Birmingham,0.2398740862942033,False,hidden_exposure_assessable_high_support
+E01008944,Birmingham,0.1865977342624066,False,hidden_exposure_assessable_high_support
+E01008959,Birmingham,0.1720563030349678,False,hidden_exposure_assessable_high_support
+E01008960,Birmingham,0.1957257272913705,False,hidden_exposure_assessable_high_support
+E01008961,Birmingham,0.1464138434167582,False,hidden_exposure_assessable_high_support
+E01008962,Birmingham,0.184011754740077,False,hidden_exposure_assessable_high_support
+E01008942,Birmingham,0.1786178727789742,False,hidden_exposure_assessable_high_support
+E01008943,Birmingham,0.1773098173261844,False,hidden_exposure_assessable_high_support
+E01008969,Birmingham,0.2180462720737785,False,hidden_exposure_assessable_high_support
+E01008971,Birmingham,0.179970678932878,False,hidden_exposure_assessable_high_support
+E01008972,Birmingham,0.1842757373206836,False,hidden_exposure_assessable_high_support
+E01008973,Birmingham,0.1700090940088865,False,hidden_exposure_assessable_high_support
+E01008974,Birmingham,0.1448360004406788,False,hidden_exposure_assessable_high_support
+E01008975,Birmingham,0.1428318554571395,False,hidden_exposure_assessable_high_support
+E01009172,Birmingham,0.132595116256706,False,hidden_exposure_assessable_high_support
+E01009173,Birmingham,0.175893098966233,False,hidden_exposure_assessable_high_support
+E01009174,Birmingham,0.1408211088398836,False,hidden_exposure_assessable_high_support
+E01009498,Birmingham,0.2039554395940841,False,hidden_exposure_assessable_high_support
+E01009499,Birmingham,0.1804421949485353,False,hidden_exposure_assessable_high_support
+E01009205,Birmingham,0.1823668130697216,False,hidden_exposure_assessable_high_support
+E01009206,Birmingham,0.1644404067772426,False,hidden_exposure_assessable_high_support
+E01009211,Birmingham,0.1251810848600948,False,hidden_exposure_assessable_high_support
+E01009218,Birmingham,0.1461927146594916,False,hidden_exposure_assessable_high_support
+E01009219,Birmingham,0.1772373257031637,False,hidden_exposure_assessable_high_support
+E01008976,Birmingham,0.1951215867108821,False,hidden_exposure_assessable_high_support
+E01008978,Birmingham,0.2075714874189684,False,hidden_exposure_assessable_high_support
+E01008979,Birmingham,0.2001444871040581,False,hidden_exposure_assessable_high_support
+E01008980,Birmingham,0.2136307266082325,False,hidden_exposure_assessable_high_support
+E01008945,Birmingham,0.1849568660426705,False,hidden_exposure_assessable_high_support
+E01008946,Birmingham,0.1691956579510854,False,hidden_exposure_assessable_high_support
+E01008947,Birmingham,0.1554099917395634,False,hidden_exposure_assessable_high_support
+E01008948,Birmingham,0.1798685485626043,False,hidden_exposure_assessable_high_support
+E01008949,Birmingham,0.1401320572515855,False,hidden_exposure_assessable_high_support
+E01008977,Birmingham,0.1644850814491297,False,hidden_exposure_assessable_high_support
+E01009109,Birmingham,0.1674295325094331,False,hidden_exposure_assessable_high_support
+E01009119,Birmingham,0.137591386021945,False,hidden_exposure_assessable_high_support
+E01009120,Birmingham,0.1136320514547121,False,hidden_exposure_assessable_high_support
+E01009162,Birmingham,0.1564740363024543,False,hidden_exposure_assessable_high_support
+E01009207,Birmingham,0.1520680598025368,False,hidden_exposure_assessable_high_support
+E01009208,Birmingham,0.1394192779864076,False,hidden_exposure_assessable_high_support
+E01009209,Birmingham,0.1587401072536825,False,hidden_exposure_assessable_high_support
+E01009213,Birmingham,0.1728268092429415,False,hidden_exposure_assessable_high_support
+E01009155,Birmingham,0.1579771932251897,False,hidden_exposure_assessable_high_support
+E01009157,Birmingham,0.1595750293987977,False,hidden_exposure_assessable_high_support
+E01009160,Birmingham,0.1781037327721449,False,hidden_exposure_assessable_high_support
+E01009161,Birmingham,0.1539786467638872,False,hidden_exposure_assessable_high_support
+E01034942,Birmingham,0.1386587957104731,False,hidden_exposure_assessable_high_support
+E01034943,Birmingham,0.1876718454717553,False,hidden_exposure_assessable_high_support
+E01009117,Birmingham,0.1776814336503674,False,hidden_exposure_assessable_high_support
+E01009210,Birmingham,0.1759413839655547,False,hidden_exposure_assessable_high_support
+E01009212,Birmingham,0.1992039188752489,False,hidden_exposure_assessable_high_support
+E01009214,Birmingham,0.1556749228574043,False,hidden_exposure_assessable_high_support
+E01009215,Birmingham,0.1786684888040214,False,hidden_exposure_assessable_high_support
+E01009108,Birmingham,0.1364510665271256,False,hidden_exposure_assessable_high_support
+E01009111,Birmingham,0.153923317783624,False,hidden_exposure_assessable_high_support
+E01009112,Birmingham,0.1269227252866039,False,hidden_exposure_assessable_high_support
+E01009116,Birmingham,0.1706249298783814,False,hidden_exposure_assessable_high_support
+E01009118,Birmingham,0.1322544733299037,False,hidden_exposure_assessable_high_support
+E01009107,Birmingham,0.1829843646692375,False,hidden_exposure_assessable_high_support
+E01009110,Birmingham,0.1514257753200709,False,hidden_exposure_assessable_high_support
+E01009113,Birmingham,0.1652841332652471,False,hidden_exposure_assessable_high_support
+E01009114,Birmingham,0.1526880778818666,False,hidden_exposure_assessable_high_support
+E01009115,Birmingham,0.1505714459744065,False,hidden_exposure_assessable_high_support
+E01009158,Birmingham,0.1378933093869407,False,hidden_exposure_assessable_high_support
+E01009165,Birmingham,0.152087359842313,False,hidden_exposure_assessable_high_support
+E01009169,Birmingham,0.1589015291803978,False,hidden_exposure_assessable_high_support
+E01034944,Birmingham,0.0940962173273562,False,hidden_exposure_assessable_high_support
+E01034945,Birmingham,0.1410253378494042,False,hidden_exposure_assessable_high_support
+E01009159,Birmingham,0.1057055321574763,False,hidden_exposure_assessable_high_support
+E01009164,Birmingham,0.159487814023888,False,hidden_exposure_assessable_high_support
+E01009167,Birmingham,0.1760677050856301,False,hidden_exposure_assessable_high_support
+E01009171,Birmingham,0.1735856177740598,False,hidden_exposure_assessable_high_support
+E01009166,Birmingham,0.1615413184325412,False,hidden_exposure_assessable_high_support
+E01009168,Birmingham,0.1545876054472067,False,hidden_exposure_assessable_high_support
+E01009170,Birmingham,0.1427680182500049,False,hidden_exposure_assessable_high_support
+E01009216,Birmingham,0.1572796654037847,False,hidden_exposure_assessable_high_support
+E01009217,Birmingham,0.1538546580433186,False,hidden_exposure_assessable_high_support
+E01009039,Birmingham,0.2001677340769601,False,hidden_exposure_assessable_high_support
+E01009040,Birmingham,0.2226169453481557,False,hidden_exposure_assessable_high_support
+E01009041,Birmingham,0.1860672398816562,False,hidden_exposure_assessable_high_support
+E01009042,Birmingham,0.1839937696588955,False,hidden_exposure_assessable_high_support
+E01032589,Birmingham,0.1700820407174903,False,hidden_exposure_assessable_high_support
+E01009262,Birmingham,0.2213820807409901,False,hidden_exposure_assessable_high_support
+E01009267,Birmingham,0.1960965398305957,False,hidden_exposure_assessable_high_support
+E01009276,Birmingham,0.2339719103410244,False,hidden_exposure_assessable_high_support
+E01009278,Birmingham,0.2124146187142918,False,hidden_exposure_assessable_high_support
+E01009279,Birmingham,0.2537455097947445,False,hidden_exposure_assessable_high_support
+E01032591,Birmingham,0.235940600533636,False,hidden_exposure_assessable_high_support
+E01008995,Birmingham,0.1634674232498965,False,hidden_exposure_assessable_high_support
+E01033557,Birmingham,0.074322948770995,False,hidden_exposure_assessable_high_support
+E01033624,Birmingham,0.1067632194225102,False,hidden_exposure_assessable_high_support
+E01033626,Birmingham,0.1218967476436776,False,hidden_exposure_bounded_incomplete_support
+E01033640,Birmingham,0.1407537907040516,False,hidden_exposure_assessable_high_support
+E01033567,Birmingham,0.1047573539298356,False,hidden_exposure_assessable_high_support
+E01033615,Birmingham,0.1115417444455522,False,hidden_exposure_assessable_high_support
+E01033616,Birmingham,0.1053635381446892,False,hidden_exposure_assessable_high_support
+E01034946,Birmingham,0.111670334492339,False,hidden_exposure_assessable_high_support
+E01034947,Birmingham,0.1233028433591787,False,hidden_exposure_assessable_high_support
+E01009143,Birmingham,0.1652579569548867,False,hidden_exposure_assessable_high_support
+E01009146,Birmingham,0.1478582191086856,False,hidden_exposure_bounded_incomplete_support
+E01033564,Birmingham,0.0762865115432379,False,hidden_exposure_assessable_high_support
+E01034948,Birmingham,0.1123107069312621,False,hidden_exposure_assessable_high_support
+E01034949,Birmingham,0.1311823989060012,False,hidden_exposure_assessable_high_support
+E01009141,Birmingham,0.2190496500635843,False,hidden_exposure_assessable_high_support
+E01033565,Birmingham,0.0745505715145435,False,hidden_exposure_assessable_high_support
+E01033618,Birmingham,0.0666148830882319,False,hidden_exposure_assessable_high_support
+E01033627,Birmingham,0.1959601352028039,False,hidden_exposure_assessable_high_support
+E01034950,Birmingham,0.0900221323807811,False,hidden_exposure_assessable_high_support
+E01034951,Birmingham,0.1198842284337234,False,hidden_exposure_assessable_high_support
+E01033620,Birmingham,0.1282086036190536,False,hidden_exposure_assessable_high_support
+E01033622,Birmingham,0.1121357620919531,False,hidden_exposure_assessable_high_support
+E01033623,Birmingham,0.0942962676416221,False,hidden_exposure_assessable_high_support
+E01033625,Birmingham,0.1103435791334411,False,hidden_exposure_assessable_high_support
+E01009200,Birmingham,0.2237710064813475,False,hidden_exposure_assessable_high_support
+E01009327,Birmingham,0.4263211574612296,True,hidden_exposure_assessable_high_support
+E01009328,Birmingham,0.5638945253071314,True,hidden_exposure_assessable_high_support
+E01009331,Birmingham,0.4178873728393302,True,hidden_exposure_assessable_high_support
+E01009332,Birmingham,0.2616934374109176,False,hidden_exposure_assessable_high_support
+E01009333,Birmingham,0.3910268631028849,True,hidden_exposure_assessable_high_support
+E01009335,Birmingham,0.4137812548811292,True,hidden_exposure_assessable_high_support
+E01009344,Birmingham,0.4118229822017232,True,hidden_exposure_assessable_high_support
+E01009008,Birmingham,0.1919411259109016,False,hidden_exposure_assessable_high_support
+E01009011,Birmingham,0.1527932251051323,False,hidden_exposure_assessable_high_support
+E01009012,Birmingham,0.1872578981341232,False,hidden_exposure_assessable_high_support
+E01009079,Birmingham,0.2532826317263502,False,hidden_exposure_assessable_high_support
+E01009080,Birmingham,0.2048182200280454,False,hidden_exposure_assessable_high_support
+E01009081,Birmingham,0.2105762625542557,False,hidden_exposure_assessable_high_support
+E01009083,Birmingham,0.2476782642471122,False,hidden_exposure_assessable_high_support
+E01009102,Birmingham,0.20445006945694,False,hidden_exposure_assessable_high_support
+E01009104,Birmingham,0.2232460509805894,False,hidden_exposure_assessable_high_support
+E01009339,Birmingham,0.3482912785727326,True,hidden_exposure_assessable_high_support
+E01009382,Birmingham,0.5011532311033446,True,hidden_exposure_assessable_high_support
+E01009392,Birmingham,0.5289826236971013,True,hidden_exposure_assessable_high_support
+E01034952,Birmingham,0.327416199458009,True,hidden_exposure_assessable_high_support
+E01034953,Birmingham,0.457715625233126,True,hidden_exposure_assessable_high_support
+E01009391,Birmingham,0.3669658341856522,True,hidden_exposure_assessable_high_support
+E01009393,Birmingham,0.3801957900505539,True,hidden_exposure_assessable_high_support
+E01034954,Birmingham,0.2862264302519803,True,hidden_exposure_assessable_high_support
+E01034955,Birmingham,0.3372567890054633,True,hidden_exposure_assessable_high_support
+E01010118,Solihull,0.1543150100130569,False,hidden_exposure_assessable_high_support
+E01010120,Solihull,0.1219805757632647,False,hidden_exposure_assessable_high_support
+E01010121,Solihull,0.1895175182095786,True,hidden_exposure_assessable_high_support
+E01010122,Solihull,0.1546475162206847,False,hidden_exposure_assessable_high_support
+E01010235,Solihull,0.1855262846077686,True,hidden_exposure_assessable_high_support
+E01010236,Solihull,0.149063200328198,False,hidden_exposure_assessable_high_support
+E01010239,Solihull,0.1598941928238862,False,hidden_exposure_assessable_high_support
+E01010240,Solihull,0.1581490067613459,False,hidden_exposure_assessable_high_support
+E01010117,Solihull,0.1568794773211013,False,hidden_exposure_assessable_high_support
+E01010119,Solihull,0.1706171159233715,False,hidden_exposure_assessable_high_support
+E01010123,Solihull,0.1508345003258658,False,hidden_exposure_assessable_high_support
+E01010124,Solihull,0.1778732450078811,False,hidden_exposure_assessable_high_support
+E01010146,Solihull,0.199746770135008,True,hidden_exposure_assessable_high_support
+E01010234,Solihull,0.1458952091425778,False,hidden_exposure_assessable_high_support
+E01010237,Solihull,0.1439253196137382,False,hidden_exposure_assessable_high_support
+E01010238,Solihull,0.1590501252515805,False,hidden_exposure_bounded_incomplete_support
+E01010145,Solihull,0.1646147378119935,False,hidden_exposure_assessable_high_support
+E01010147,Solihull,0.1847919629480304,True,hidden_exposure_assessable_high_support
+E01010148,Solihull,0.1506927773037673,False,hidden_exposure_assessable_high_support
+E01010149,Solihull,0.1466023527716879,False,hidden_exposure_assessable_high_support
+E01010125,Solihull,0.1338833010505167,False,hidden_exposure_assessable_high_support
+E01010129,Solihull,0.1781008819054071,False,hidden_exposure_assessable_high_support
+E01010139,Solihull,0.1515382254557182,False,hidden_exposure_assessable_high_support
+E01010141,Solihull,0.2126999851758228,True,hidden_exposure_bounded_incomplete_support
+E01010140,Solihull,0.1551114406658458,False,hidden_exposure_assessable_high_support
+E01010142,Solihull,0.1805964913709189,True,hidden_exposure_assessable_high_support
+E01010143,Solihull,0.1562584566763203,False,hidden_exposure_assessable_high_support
+E01010144,Solihull,0.1373316684673799,False,hidden_exposure_assessable_high_support
+E01010111,Solihull,0.1595448252195,False,hidden_exposure_assessable_high_support
+E01010126,Solihull,0.1683698817667185,False,hidden_exposure_assessable_high_support
+E01010127,Solihull,0.1592442157040201,False,hidden_exposure_assessable_high_support
+E01010128,Solihull,0.1237322745763719,False,hidden_exposure_assessable_high_support
+E01010130,Solihull,0.1453758515078594,False,hidden_exposure_assessable_high_support
+E01010131,Solihull,0.170220954635702,False,hidden_exposure_assessable_high_support
+E01010109,Solihull,0.1721834908346563,False,hidden_exposure_assessable_high_support
+E01010110,Solihull,0.172689160543331,False,hidden_exposure_assessable_high_support
+E01010112,Solihull,0.1384417996556399,False,hidden_exposure_assessable_high_support
+E01010113,Solihull,0.1528308416777272,False,hidden_exposure_assessable_high_support
+E01010114,Solihull,0.1508218708889446,False,hidden_exposure_assessable_high_support
+E01010157,Solihull,0.1831797378510232,True,hidden_exposure_assessable_high_support
+E01010159,Solihull,0.2174217779031145,True,hidden_exposure_assessable_high_support
+E01010162,Solihull,0.1827272777463437,True,hidden_exposure_assessable_high_support
+E01010163,Solihull,0.1723239776090606,False,hidden_exposure_assessable_high_support
+E01010132,Solihull,0.1639590806830142,False,hidden_exposure_assessable_high_support
+E01010133,Solihull,0.1856867109543081,True,hidden_exposure_assessable_high_support
+E01010134,Solihull,0.160240498857775,False,hidden_exposure_assessable_high_support
+E01010135,Solihull,0.1486505207494301,False,hidden_exposure_assessable_high_support
+E01010138,Solihull,0.167764586463119,False,hidden_exposure_assessable_high_support
+E01010136,Solihull,0.176246206147946,False,hidden_exposure_assessable_high_support
+E01010137,Solihull,0.1363932090241392,False,hidden_exposure_assessable_high_support
+E01010158,Solihull,0.1414815746205799,False,hidden_exposure_assessable_high_support
+E01010160,Solihull,0.1579398274142031,False,hidden_exposure_assessable_high_support
+E01010161,Solihull,0.191494308412228,True,hidden_exposure_assessable_high_support
+E01010174,Solihull,0.1785941409472253,True,hidden_exposure_assessable_high_support
+E01010175,Solihull,0.1965368924263505,True,hidden_exposure_assessable_high_support
+E01010177,Solihull,0.1638830556202234,False,hidden_exposure_assessable_high_support
+E01010178,Solihull,0.1531547034416502,False,hidden_exposure_assessable_high_support
+E01010172,Solihull,0.1910178503600649,True,hidden_exposure_assessable_high_support
+E01010173,Solihull,0.1960312709531413,True,hidden_exposure_assessable_high_support
+E01010176,Solihull,0.210897914540095,True,hidden_exposure_assessable_high_support
+E01010179,Solihull,0.1328380604841599,False,hidden_exposure_assessable_high_support
+E01010115,Solihull,0.1578362040497158,False,hidden_exposure_assessable_high_support
+E01010116,Solihull,0.1786813477905077,True,hidden_exposure_assessable_high_support
+E01010227,Solihull,0.204425958064653,True,hidden_exposure_assessable_high_support
+E01010228,Solihull,0.1538422548166223,False,hidden_exposure_assessable_high_support
+E01010232,Solihull,0.1251171719108019,False,hidden_exposure_assessable_high_support
+E01010195,Solihull,0.247285662276313,True,hidden_exposure_assessable_high_support
+E01010226,Solihull,0.1416720812529127,False,hidden_exposure_assessable_high_support
+E01010229,Solihull,0.2341598403598818,True,hidden_exposure_assessable_high_support
+E01010230,Solihull,0.1804276669691502,True,hidden_exposure_assessable_high_support
+E01010231,Solihull,0.244523327697927,True,hidden_exposure_assessable_high_support
+E01010233,Solihull,0.1654873291967108,False,hidden_exposure_assessable_high_support
+E01010108,Solihull,0.2088584553383684,True,hidden_exposure_assessable_high_support
+E01010164,Solihull,0.1861080525753583,True,hidden_exposure_bounded_incomplete_support
+E01010165,Solihull,0.1452318073210774,False,hidden_exposure_assessable_high_support
+E01010167,Solihull,0.1615388630289601,False,hidden_exposure_bounded_incomplete_support
+E01010199,Solihull,0.1720536771200782,False,hidden_exposure_assessable_high_support
+E01010200,Solihull,0.1560054034660538,False,hidden_exposure_assessable_high_support
+E01010201,Solihull,0.14794857924516,False,hidden_exposure_assessable_high_support
+E01010204,Solihull,0.1278920674339181,False,hidden_exposure_assessable_high_support
+E01010205,Solihull,0.1718353507596422,False,hidden_exposure_assessable_high_support
+E01010206,Solihull,0.1670127722866951,False,hidden_exposure_assessable_high_support
+E01010192,Solihull,0.1722441795131215,False,hidden_exposure_assessable_high_support
+E01010196,Solihull,0.3210266265450154,True,hidden_exposure_assessable_high_support
+E01010197,Solihull,0.3103615430080533,True,hidden_exposure_assessable_high_support
+E01010198,Solihull,0.1784039806506733,False,hidden_exposure_assessable_high_support
+E01010218,Solihull,0.1366032595224574,False,hidden_exposure_assessable_high_support
+E01010219,Solihull,0.1461647694725035,False,hidden_exposure_assessable_high_support
+E01010221,Solihull,0.1135291707665097,False,hidden_exposure_assessable_high_support
+E01010222,Solihull,0.1395353732060841,False,hidden_exposure_assessable_high_support
+E01010191,Solihull,0.1509803839480506,False,hidden_exposure_assessable_high_support
+E01010202,Solihull,0.1890977255664116,True,hidden_exposure_assessable_high_support
+E01010203,Solihull,0.159210946984916,False,hidden_exposure_assessable_high_support
+E01010209,Solihull,0.168679233054635,False,hidden_exposure_assessable_high_support
+E01010213,Solihull,0.1044830657985353,False,hidden_exposure_assessable_high_support
+E01010208,Solihull,0.1658326298241273,False,hidden_exposure_assessable_high_support
+E01010210,Solihull,0.1541124616552715,False,hidden_exposure_assessable_high_support
+E01010211,Solihull,0.1156268837266014,False,hidden_exposure_assessable_high_support
+E01010217,Solihull,0.1577381794136066,False,hidden_exposure_assessable_high_support
+E01010190,Solihull,0.1888330995962072,True,hidden_exposure_assessable_high_support
+E01010193,Solihull,0.1752879022607609,False,hidden_exposure_assessable_high_support
+E01010194,Solihull,0.1157379761281226,False,hidden_exposure_assessable_high_support
+E01010207,Solihull,0.128069770163835,False,hidden_exposure_assessable_high_support
+E01010166,Solihull,0.1781044926331444,False,hidden_exposure_assessable_high_support
+E01010168,Solihull,0.1781814267877729,False,hidden_exposure_assessable_high_support
+E01010169,Solihull,0.1609244261484924,False,hidden_exposure_assessable_high_support
+E01010170,Solihull,0.1568930126350315,False,hidden_exposure_assessable_high_support
+E01010171,Solihull,0.1735958475865334,False,hidden_exposure_assessable_high_support
+E01010151,Solihull,0.1812354891035276,True,hidden_exposure_assessable_high_support
+E01010152,Solihull,0.1825245830642428,True,hidden_exposure_assessable_high_support
+E01010153,Solihull,0.1510765115951477,False,hidden_exposure_assessable_high_support
+E01010154,Solihull,0.2034044422628477,True,hidden_exposure_assessable_high_support
+E01010155,Solihull,0.1482797035637402,False,hidden_exposure_assessable_high_support
+E01010156,Solihull,0.1707539885374912,False,hidden_exposure_assessable_high_support
+E01010212,Solihull,0.1533901566233673,False,hidden_exposure_assessable_high_support
+E01010214,Solihull,0.1241779073458545,False,hidden_exposure_assessable_high_support
+E01010215,Solihull,0.1234569001444012,False,hidden_exposure_assessable_high_support
+E01010216,Solihull,0.1409149482033309,False,hidden_exposure_assessable_high_support
+E01010150,Solihull,0.1577233209618565,False,hidden_exposure_assessable_high_support
+E01010184,Solihull,0.156051386546291,False,hidden_exposure_assessable_high_support
+E01010185,Solihull,0.2033547844681127,True,hidden_exposure_assessable_high_support
+E01010186,Solihull,0.1537772065944854,False,hidden_exposure_assessable_high_support
+E01010187,Solihull,0.2255884311786278,True,hidden_exposure_assessable_high_support
+E01010188,Solihull,0.2214170308946442,True,hidden_exposure_assessable_high_support
+E01010180,Solihull,0.1327689006065193,False,hidden_exposure_assessable_high_support
+E01010181,Solihull,0.1489469757123362,False,hidden_exposure_assessable_high_support
+E01010183,Solihull,0.1087507586391934,False,hidden_exposure_assessable_high_support
+E01010189,Solihull,0.1625049453354432,False,hidden_exposure_assessable_high_support
+E01032885,Solihull,0.0926291849477813,False,hidden_exposure_assessable_high_support
+E01032886,Solihull,0.1248426593632257,False,hidden_exposure_assessable_high_support
+E01010220,Solihull,0.165606646752711,False,hidden_exposure_assessable_high_support
+E01010223,Solihull,0.1526353163406235,False,hidden_exposure_assessable_high_support
+E01010225,Solihull,0.163398885837063,False,hidden_exposure_assessable_high_support
+E01032590,Solihull,0.1387282177209414,False,hidden_exposure_assessable_high_support
+E01004647,Westminster,0.2601425686980042,True,hidden_exposure_bounded_incomplete_support
+E01004649,Westminster,0.2760700676435347,True,hidden_exposure_bounded_incomplete_support
+E01004724,Westminster,0.1789908730148813,False,hidden_exposure_bounded_incomplete_support
+E01004730,Westminster,0.2059802066038488,False,hidden_exposure_bounded_incomplete_support
+E01004646,Westminster,0.4493631823969978,True,hidden_exposure_assessable_high_support
+E01004648,Westminster,0.3058766440842899,True,hidden_exposure_bounded_incomplete_support
+E01004650,Westminster,0.3093393881177775,True,hidden_exposure_bounded_incomplete_support
+E01004710,Westminster,0.2273585697711705,True,hidden_exposure_assessable_high_support
+E01004711,Westminster,0.2200355535353582,True,hidden_exposure_assessable_high_support
+E01004725,Westminster,0.1512671053353628,False,hidden_exposure_assessable_high_support
+E01004729,Westminster,0.1683096133912133,False,hidden_exposure_bounded_incomplete_support
+E01004718,Westminster,0.1173679460359633,False,hidden_exposure_assessable_high_support
+E01004719,Westminster,0.1481256883525447,False,hidden_exposure_assessable_high_support
+E01004720,Westminster,0.1483947939886334,False,hidden_exposure_assessable_high_support
+E01004721,Westminster,0.1311132521615419,False,hidden_exposure_bounded_incomplete_support
+E01004722,Westminster,0.1238411686218706,False,hidden_exposure_assessable_high_support
+E01004674,Westminster,0.1622448885121027,False,hidden_exposure_assessable_high_support
+E01004675,Westminster,0.1139417851633613,False,hidden_exposure_assessable_high_support
+E01004677,Westminster,0.1227977344018281,False,hidden_exposure_assessable_high_support
+E01004678,Westminster,0.1357105737553875,False,hidden_exposure_assessable_high_support
+E01004679,Westminster,0.1246602750404627,False,hidden_exposure_assessable_high_support
+E01004723,Westminster,0.1315744568601616,False,hidden_exposure_assessable_high_support
+E01004676,Westminster,0.1393050428626469,False,hidden_exposure_assessable_high_support
+E01004706,Westminster,0.1435634280135712,False,hidden_exposure_assessable_high_support
+E01004707,Westminster,0.1984622562391698,False,hidden_exposure_assessable_high_support
+E01004708,Westminster,0.1443182126729178,False,hidden_exposure_assessable_high_support
+E01004756,Westminster,0.1301860522577167,False,hidden_exposure_assessable_high_support
+E01004701,Westminster,0.2059000010845169,False,hidden_exposure_assessable_high_support
+E01004703,Westminster,0.3696926005055331,True,hidden_exposure_assessable_high_support
+E01004705,Westminster,0.2642740305321019,True,hidden_exposure_assessable_high_support
+E01004709,Westminster,0.2319987767032386,True,hidden_exposure_assessable_high_support
+E01035715,Westminster,0.1832958381103018,False,hidden_exposure_assessable_high_support
+E01004659,Westminster,0.1321659048106751,False,hidden_exposure_bounded_incomplete_support
+E01004660,Westminster,0.1994460913956934,False,hidden_exposure_bounded_incomplete_support
+E01004712,Westminster,0.1381688046566694,False,hidden_exposure_bounded_incomplete_support
+E01004727,Westminster,0.1850607831107245,False,hidden_exposure_bounded_incomplete_support
+E01004702,Westminster,0.1290074163418901,False,hidden_exposure_assessable_high_support
+E01033598,Westminster,0.1473633451369076,False,hidden_exposure_bounded_incomplete_support
+E01033601,Westminster,0.144990485538861,False,hidden_exposure_assessable_high_support
+E01033602,Westminster,0.1336982982625833,False,hidden_exposure_assessable_high_support
+E01033603,Westminster,0.1321892721730292,False,hidden_exposure_assessable_high_support
+E01033604,Westminster,0.1080995505630743,False,hidden_exposure_assessable_high_support
+E01033605,Westminster,0.1404381012328782,False,hidden_exposure_bounded_incomplete_support
+E01004754,Westminster,0.1191150799212035,False,hidden_exposure_bounded_incomplete_support
+E01004755,Westminster,0.0973395912516075,False,hidden_exposure_assessable_high_support
+E01004757,Westminster,0.1307773450620988,False,hidden_exposure_assessable_high_support
+E01032512,Westminster,0.1180911806369802,False,hidden_exposure_assessable_high_support
+E01032513,Westminster,0.1065369222873036,False,hidden_exposure_bounded_incomplete_support
+E01004713,Westminster,0.2374402460227435,True,hidden_exposure_assessable_high_support
+E01004714,Westminster,0.1674410697323416,False,hidden_exposure_bounded_incomplete_support
+E01004716,Westminster,0.3438352530096938,True,hidden_exposure_bounded_incomplete_support
+E01004717,Westminster,0.1421693065107737,False,hidden_exposure_bounded_incomplete_support
+E01004762,Westminster,0.328302024459705,True,hidden_exposure_bounded_incomplete_support
+E01004657,Westminster,0.2240751564701923,True,hidden_exposure_bounded_incomplete_support
+E01004661,Westminster,0.2174152488047951,False,hidden_exposure_bounded_incomplete_support
+E01004662,Westminster,0.1604704093663147,False,hidden_exposure_assessable_high_support
+E01004663,Westminster,0.2241270320193307,True,hidden_exposure_bounded_incomplete_support
+E01004763,Westminster,0.130271381368657,False,hidden_exposure_bounded_incomplete_support
+E01004765,Westminster,0.1458552931413081,False,hidden_exposure_assessable_high_support
+E01035716,Westminster,0.135292325172892,False,hidden_exposure_bounded_incomplete_support
+E01004653,Westminster,0.2441366523232583,True,hidden_exposure_assessable_high_support
+E01004654,Westminster,0.2042884554596872,False,hidden_exposure_assessable_high_support
+E01004656,Westminster,0.1605234244603354,False,hidden_exposure_assessable_high_support
+E01004760,Westminster,0.2334441157886719,True,hidden_exposure_bounded_incomplete_support
+E01035717,Westminster,0.1854140629006733,False,hidden_exposure_assessable_high_support
+E01004680,Westminster,0.3108105102422332,True,hidden_exposure_bounded_incomplete_support
+E01004683,Westminster,0.347798299106296,True,hidden_exposure_bounded_incomplete_support
+E01004684,Westminster,0.2870952731451401,True,hidden_exposure_bounded_incomplete_support
+E01033593,Westminster,0.1125311070218089,False,hidden_exposure_bounded_incomplete_support
+E01033594,Westminster,0.1317516813120522,False,hidden_exposure_assessable_high_support
+E01004681,Westminster,0.1731672327649388,False,hidden_exposure_assessable_high_support
+E01004682,Westminster,0.1933695769288851,False,hidden_exposure_bounded_incomplete_support
+E01004697,Westminster,0.1767783379478659,False,hidden_exposure_bounded_incomplete_support
+E01004700,Westminster,0.209917562741805,False,hidden_exposure_bounded_incomplete_support
+E01004652,Westminster,0.1701479090899663,False,hidden_exposure_bounded_incomplete_support
+E01004693,Westminster,0.3129132586943231,True,hidden_exposure_bounded_incomplete_support
+E01004696,Westminster,0.1609219912934085,False,hidden_exposure_assessable_high_support
+E01004698,Westminster,0.2111505975455855,False,hidden_exposure_bounded_incomplete_support
+E01004699,Westminster,0.1700443053532367,False,hidden_exposure_bounded_incomplete_support
+E01004734,Westminster,0.1234072194706573,False,hidden_exposure_assessable_high_support
+E01004735,Westminster,0.1405914143487752,False,hidden_exposure_assessable_high_support
+E01004736,Westminster,0.1797622064333123,False,hidden_exposure_bounded_incomplete_support
+E01004761,Westminster,0.290559318099453,True,hidden_exposure_bounded_incomplete_support
+E01004687,Westminster,0.3232224169445344,True,hidden_exposure_bounded_incomplete_support
+E01004690,Westminster,0.3116389469559651,True,hidden_exposure_assessable_high_support
+E01004691,Westminster,0.328501161797124,True,hidden_exposure_bounded_incomplete_support
+E01004731,Westminster,0.1767541573256599,False,hidden_exposure_bounded_incomplete_support
+E01004732,Westminster,0.1476944221764429,False,hidden_exposure_assessable_high_support
+E01004733,Westminster,0.1416274903750276,False,hidden_exposure_bounded_incomplete_support
+E01004744,Westminster,0.1711106136562773,False,hidden_exposure_bounded_incomplete_support
+E01004748,Westminster,0.2536345679762865,True,hidden_exposure_bounded_incomplete_support
+E01004743,Westminster,0.1435608705495727,False,hidden_exposure_assessable_high_support
+E01004746,Westminster,0.1469593650171569,False,hidden_exposure_assessable_high_support
+E01004747,Westminster,0.1132829604030453,False,hidden_exposure_assessable_high_support
+E01035720,Westminster,0.1546986912185295,False,hidden_exposure_assessable_high_support
+E01004742,Westminster,0.1621069133091943,False,hidden_exposure_assessable_high_support
+E01004749,Westminster,0.1817522234249411,False,hidden_exposure_assessable_high_support
+E01004751,Westminster,0.1741844913894,False,hidden_exposure_assessable_high_support
+E01004752,Westminster,0.1561126730288504,False,hidden_exposure_assessable_high_support
+E01004753,Westminster,0.1539255703954105,False,hidden_exposure_assessable_high_support
+E01004750,Westminster,0.1302820368388852,False,hidden_exposure_bounded_incomplete_support
+E01033597,Westminster,0.0951639831887523,False,hidden_exposure_assessable_high_support
+E01035721,Westminster,0.1627417972582304,False,hidden_exposure_bounded_incomplete_support
+E01004737,Westminster,0.1328901901514539,False,hidden_exposure_assessable_high_support

@@ -1,0 +1,27 @@
+\begin{table}[!htbp]
+\centering\footnotesize\setlength{\tabcolsep}{4pt}
+\caption{Single-state classification sensitivity to price composition.}
+\label{tab:supp-price-space-composition}
+\begin{tabular}{lrrrr}
+\toprule
+Price condition & Rank $\rho$ & Hidden $n$ & High $J$ & Hidden $J$ \\
+\midrule
+S0: Apr-Sep 2021 & 0.975 & 184 & 0.881 & 0.812 \\
+S1: Oct 2021-Mar 2022 & 0.984 & 183 & 0.901 & 0.843 \\
+S2: Apr-Sep 2022 & 0.995 & 181 & 0.922 & 0.881 \\
+S3: unmitigated late 2022 & 0.997 & 180 & 0.943 & 0.926 \\
+S4: buffered late 2022 & 0.997 & 182 & 0.938 & 0.926 \\
+S6a: Jan-Mar 2026 & 0.982 & 183 & 0.897 & 0.853 \\
+S6b: Apr-Jun 2026 & 0.987 & 182 & 0.909 & 0.867 \\
+S6c: Jul-Sep 2026 & 0.994 & 182 & 0.926 & 0.896 \\
+Gas x3; electricity x1 & 0.984 & 181 & 0.922 & 0.891 \\
+Gas x1; electricity x3 & 0.764 & 217 & 0.627 & 0.506 \\
+Both unit prices x3 & 0.975 & 184 & 0.881 & 0.812 \\
+S0 + GBP100 per meter & 0.966 & 182 & 0.869 & 0.811 \\
+S6c + 50\% gas & 0.993 & 181 & 0.934 & 0.931 \\
+S6c + 50\% electricity & 0.977 & 184 & 0.889 & 0.821 \\
+S6c + 50\% both & 0.995 & 181 & 0.926 & 0.891 \\
+\bottomrule
+\end{tabular}
+\medskip\begin{minipage}{0.98\linewidth}\footnotesize\textit{Notes:} Spearman correlation and Jaccard overlap compare each single-state mean-property-P90 diagnostic with the equal-weight S1--S3 reference FPaR across 1,754 assessable LSOAs. The within-LAD high quarter contains 441 areas in each test; official 2024 fuel-poverty boundaries stay fixed. These are distinct single-state P90 classifications, not reweighted FPaR ensembles. The reference hidden class remains 182. Source Data additionally report agreement with S0, property ranks, all-LSOA responses and responses of the fixed reference groups.\end{minipage}
+\end{table}

@@ -1,0 +1,67 @@
+{
+  "snapshot": "2026-09-13",
+  "public_verification": {
+    "PASS": 39,
+    "FAIL": 0
+  },
+  "table1_original_QA": {
+    "PASS": 13,
+    "FAIL": 0
+  },
+  "aggregate_recomputation": [
+    {
+      "check_id": "reference_group_counts",
+      "status": "PASS",
+      "observed": "{'below_both': 1131, 'visible': 259, 'mirror': 182, 'hidden': 182}"
+    },
+    {
+      "check_id": "reference_groups_match_price_space_run",
+      "status": "PASS",
+      "observed": "1754"
+    },
+    {
+      "check_id": "categorical_shares_complete",
+      "status": "PASS",
+      "observed": "shares sum to one within each dimension"
+    },
+    {
+      "check_id": "assessable_frame_complete",
+      "status": "PASS",
+      "observed": "1754"
+    },
+    {
+      "check_id": "core_counts_consistent",
+      "status": "PASS",
+      "observed": "hidden-run and city-run core counts agree"
+    },
+    {
+      "check_id": "profile_variables_finite",
+      "status": "PASS",
+      "observed": "all finite"
+    },
+    {
+      "check_id": "all fifteen membership states recomputed",
+      "status": "PASS",
+      "observed": 105
+    },
+    {
+      "check_id": "all membership bootstrap profiles recomputed",
+      "status": "PASS",
+      "observed": 160
+    },
+    {
+      "check_id": "all residual-income association models refitted",
+      "status": "PASS",
+      "observed": 16
+    }
+  ],
+  "figures": {
+    "main": 6,
+    "supplementary": 11,
+    "all_main_PNGs_pixel_identical_to_manuscript": true,
+    "pixel_identical_total": 16,
+    "S7_note": "All source data match exactly; the regenerated map has minor display-extent differences. The public geometries and classifications are unchanged."
+  },
+  "price_space_tables_and_values": "S37, S38 and price_space_values.tex reproduce byte-for-byte",
+  "scope": "Public aggregate reproduction, not a rerun of the property-level pipeline."
+}

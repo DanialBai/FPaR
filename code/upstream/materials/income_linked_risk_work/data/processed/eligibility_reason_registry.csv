@@ -1,0 +1,11 @@
+reason_code,status,description,review_status
+core_complete,core_risk_estimable,Complete accepted core scenario path and income row,reviewed
+oil_complete,oil_risk_estimable,Complete accepted oil scenario path and income row,reviewed
+partial_fact_present,partial_diagnostic_available_not_in_risk,Accepted partial supported-service diagnostic exists but is excluded from risk,reviewed
+unsupported_or_unpriced,unsupported_or_unpriced_not_estimable,No complete admissible future-price path exists,reviewed
+baseline_ineligible,baseline_or_income_ineligible,Accepted structural baseline is not eligible,reviewed
+income_missing,baseline_or_income_ineligible,No unique accepted LSOA income row resolves,reviewed
+income_invalid,baseline_or_income_ineligible,Accepted income parameters are non-finite or outside contract,reviewed
+core_fact_incomplete,baseline_or_income_ineligible,Upstream core eligibility lacks a complete required fact combination,reviewed
+oil_fact_incomplete,baseline_or_income_ineligible,Upstream oil eligibility lacks the required S0-oil and S5 facts,reviewed
+

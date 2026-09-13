@@ -1,0 +1,7 @@
+ladcd,ladnm,lsoa_count,high_support_lsoa_count,bounded_support_lsoa_count,not_assessable_lsoa_count,broad_hidden_exposure_lsoa_count,strict_hidden_exposure_lsoa_count,official_households_located_in_broad_lsoas,official_households_located_in_strict_lsoas,coverage_properties_located_in_broad_lsoas,core_properties_located_in_broad_lsoas
+E06000023,"Bristol, City of",268,254,12,2,38,8,26063,5149,18421,17503
+E08000003,Manchester,295,284,9,2,33,4,22875,2461,18953,17753
+E08000012,Liverpool,302,294,7,1,24,8,17152,4857,15556,13859
+E08000025,Birmingham,659,644,12,3,39,3,22982,1643,17249,16762
+E08000029,Solihull,134,130,4,0,26,13,17122,8024,9854,9653
+E09000033,Westminster,123,57,47,19,22,7,15920,4848,16181,12432

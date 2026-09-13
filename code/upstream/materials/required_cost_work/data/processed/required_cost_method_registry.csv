@@ -1,0 +1,6 @@
+method_class,report_type,date_start_inclusive,date_end_exclusive,formula_family,linear_rating_min,linear_intercept,linear_slope,log_intercept,log_denominator,energy_cost_deflator,source_url,review_status,notes
+rdsap_2012_inferred,2,,2025-06-15,sap_2012,52,100,13.95,117,121,0.42,https://bregroup.com/documents/d/bre-group/sap-2012_9-92,reviewed,Pre-RdSAP-10 lodgement rule with SAP-2012 rating equation and RdSAP deflator.
+rdsap_10_inferred,2,2025-06-15,,sap_10,44,100,16.21,108.8,120.5,0.42,https://bregroup.com/documents/d/bre-group/rdsap-10-specification-2026-06-07,reviewed,RdSAP-10 lodgement rule with SAP-10 rating equation and RdSAP deflator.
+sap_2012_inferred,3,,2022-06-15,sap_2012,52,100,13.95,117,121,0.42,https://bregroup.com/documents/d/bre-group/sap-2012_9-92,reviewed,Pre-SAP-10.2 lodgement rule.
+sap_10_inferred,3,2022-06-15,,sap_10,44,100,16.21,108.8,120.5,0.36,https://bregroup.com/documents/d/bre-group/sap-10-2-14-03-2025,reviewed,SAP-10.2 central lodgement rule.
+
