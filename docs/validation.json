@@ -63,5 +63,15 @@
     "S7_note": "All source data match exactly; the regenerated map has minor display-extent differences. The public geometries and classifications are unchanged."
   },
   "price_space_tables_and_values": "S37, S38 and price_space_values.tex reproduce byte-for-byte",
-  "scope": "Public aggregate reproduction, not a rerun of the property-level pipeline."
+  "scope": "Public aggregate reproduction, not a rerun of the property-level pipeline.",
+  "clean_git_clone": {
+    "status": "PASS",
+    "command": "python reproduce.py --recompute",
+    "file_checks": 39,
+    "table1_checks": 13,
+    "figures": 17,
+    "membership_states": 15,
+    "bootstrap_profile_rows": 160,
+    "association_models": 16
+  }
 }

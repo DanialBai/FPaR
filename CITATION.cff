@@ -1,4 +1,4 @@
-﻿cff-version: 1.2.0
+cff-version: 1.2.0
 message: "Cite this bundle and the associated Paper 1 manuscript, including the exact Git commit used."
 type: software
 title: "FPaR: minimal data and code bundle for household fuel price risk"

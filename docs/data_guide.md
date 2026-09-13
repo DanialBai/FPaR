@@ -1,4 +1,4 @@
-﻿# Data guide
+# Data guide
 
 ## Units, geography and missing values
 

@@ -1,4 +1,4 @@
-﻿# FPaR: Household Fuel Price-at-Risk
+# FPaR: Household Fuel Price-at-Risk
 
 Data and code for **Price shocks spread high energy burden far beyond urban fuel-poverty hotspots**, by Yunfei Bai, Aaron Tesfa Tsion, Raúl Rosales, Barbara Shollock and Wei He.
 

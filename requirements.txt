@@ -1,4 +1,4 @@
-﻿# Public reproduction environment: Python 3.9.21
+# Public reproduction environment: Python 3.9.21
 numpy==2.0.1
 pandas==2.2.3
 scipy==1.13.1

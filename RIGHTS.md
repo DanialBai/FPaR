@@ -1,4 +1,4 @@
-﻿# Rights and reuse
+# Rights and reuse
 
 No additional reuse licence has yet been specified for the author-created code, documentation and derived aggregate data in this release. Public availability alone does not assign an MIT or Creative Commons licence.
 
