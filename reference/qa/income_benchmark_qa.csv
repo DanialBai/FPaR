@@ -1,0 +1,15 @@
+check,expected,actual,status
+unique_complete_hidden_income_join,182,182,PASS
+threshold_30100,96,96,PASS
+threshold_34450,72,72,PASS
+threshold_34500,72,72,PASS
+threshold_34550,72,72,PASS
+threshold_38400,51,51,PASS
+threshold_42800,36,36,PASS
+parent_msoa_comparison,67,67,PASS
+city_count_Birmingham,5/39,5/39,PASS
+"city_count_Bristol, City of",23/38,23/38,PASS
+city_count_Liverpool,6/24,6/24,PASS
+city_count_Manchester,1/33,1/33,PASS
+city_count_Solihull,20/26,20/26,PASS
+city_count_Westminster,17/22,17/22,PASS

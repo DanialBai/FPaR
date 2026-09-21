@@ -30,6 +30,16 @@ LAD_ORDER = [
     "Birmingham", "Solihull", "Westminster",
 ]
 DISPLAY_NAMES = {"Bristol, City of": "Bristol"}
+CASE_STRESSES = {
+    "gas_3x": {
+        "marker": "s", "label": "Gas-only ×3", "marker_size": 5.8,
+        "electricity_multiplier": 1.0, "gas_multiplier": 3.0,
+    },
+    "electricity_3x": {
+        "marker": "*", "label": "Electricity-only ×3", "marker_size": 8.0,
+        "electricity_multiplier": 3.0, "gas_multiplier": 1.0,
+    },
+}
 
 
 def sha256_file(path: Path) -> str:
@@ -197,7 +207,8 @@ def contour_label_positions(
 
 
 def make_main_figure(
-    data: dict[str, pd.DataFrame], figure_dir: Path, source_dir: Path
+    data: dict[str, pd.DataFrame], figure_dir: Path, source_dir: Path,
+    *, write_source_data: bool = True,
 ) -> list[Path]:
     surface = data["surface"].loc[
         data["surface"]["scope_dimension"].eq("lad")
@@ -210,15 +221,16 @@ def make_main_figure(
             "locked LAD contribution"
         )
     ].copy()
-    source_dir.mkdir(parents=True, exist_ok=True)
-    surface.to_csv(
-        source_dir / "fig_03a_f_parametric_surface.csv", index=False
-    )
-    coordinates.to_csv(
-        source_dir / "fig_03a_f_historical_coordinates.csv", index=False
-    )
+    if write_source_data:
+        source_dir.mkdir(parents=True, exist_ok=True)
+        surface.to_csv(
+            source_dir / "fig_03a_f_parametric_surface.csv", index=False
+        )
+        coordinates.to_csv(
+            source_dir / "fig_03a_f_historical_coordinates.csv", index=False
+        )
 
-    fig, axes = plt.subplots(2, 3, figsize=(7.20, 5.20))
+    fig, axes = plt.subplots(2, 3, figsize=(7.20, 5.40))
     levels = np.linspace(0, 1.00, 21)
     panel_ids = list("abcdef")
     mappable = None
@@ -320,6 +332,27 @@ def make_main_figure(
         ax.set_ylim(1.0, 4.5)
         ax.set_xticks([1, 2, 3])
         ax.set_yticks([1, 2, 3, 4, 4.5])
+        for state, case in CASE_STRESSES.items():
+            x, y = case["electricity_multiplier"], case["gas_multiplier"]
+            # Preserve exact boundary coordinates while drawing complete symbols.
+            marker, = ax.plot(
+                [x], [y], linestyle="none", marker=case["marker"],
+                markersize=case["marker_size"], markerfacecolor=DARK,
+                markeredgecolor="white", markeredgewidth=0.75,
+                zorder=12, clip_on=False,
+            )
+            marker.set_gid(f"stress-case-{state}-{panel_ids[position]}")
+            if position == 0:
+                ax.annotate(
+                    case["label"], (x, y),
+                    xytext=(7, 7) if state == "gas_3x" else (-7, 7),
+                    textcoords="offset points",
+                    ha="left" if state == "gas_3x" else "right",
+                    va="bottom", fontsize=6.0, fontweight="bold",
+                    color=DARK, zorder=13,
+                    bbox={"facecolor": "white", "edgecolor": "none",
+                          "alpha": 0.85, "pad": 0.6},
+                )
         if position >= 3:
             ax.set_xlabel("Electricity unit-price multiplier")
         if position % 3 == 0:
@@ -328,7 +361,7 @@ def make_main_figure(
         panel_label(ax, panel_ids[position])
 
     fig.subplots_adjust(
-        left=0.08, right=0.89, top=0.95, bottom=0.13,
+        left=0.08, right=0.89, top=0.95, bottom=0.17,
         wspace=0.24, hspace=0.30,
     )
     color_ax = fig.add_axes([0.91, 0.19, 0.018, 0.69])
@@ -344,8 +377,19 @@ def make_main_figure(
         Line2D([0], [0], color=BLUE, marker="^", markerfacecolor="white",
                linestyle=(0, (2, 2)), markersize=4, label="S6a-S6c: 2026 Q1-Q3"),
     ]
+    case_legend = [
+        Line2D([0], [0], color=DARK, marker=case["marker"],
+               markerfacecolor=DARK, markeredgecolor="white",
+               markeredgewidth=0.75, markersize=case["marker_size"],
+               linestyle="none", label=case["label"])
+        for case in CASE_STRESSES.values()
+    ]
     fig.legend(
-        handles=legend, loc="lower center", bbox_to_anchor=(0.49, 0.025),
+        handles=case_legend, loc="lower center", bbox_to_anchor=(0.49, 0.060),
+        ncol=2, frameon=False, handlelength=1.4, columnspacing=2.2,
+    )
+    fig.legend(
+        handles=legend, loc="lower center", bbox_to_anchor=(0.49, 0.016),
         ncol=3, frameon=False, handlelength=2.0, columnspacing=1.8,
     )
     return export_figure(
@@ -650,6 +694,10 @@ def main() -> None:
     parser.add_argument(
         "--writing-root", type=Path, default=DEFAULT_WRITING_ROOT
     )
+    parser.add_argument(
+        "--main-only", action="store_true",
+        help="Refresh the main figure and manifest, retaining existing SI and Source Data files.",
+    )
     args = parser.parse_args()
     writing_root = args.writing_root.resolve()
     figure_dir = writing_root / "paper1/figures"
@@ -659,9 +707,19 @@ def main() -> None:
     pointer, run_dir = resolve_run()
     data = load_data(run_dir)
     configure_style()
-    outputs = make_main_figure(data, figure_dir, main_source)
-    outputs.extend(make_si_figure(data, figure_dir, si_source))
-    table_outputs = write_tables(data, table_dir)
+    outputs = make_main_figure(
+        data, figure_dir, main_source, write_source_data=not args.main_only
+    )
+    if args.main_only:
+        outputs.extend(
+            figure_dir / f"fig_s08_parametric_robustness{suffix}"
+            for suffix in (".svg", ".pdf", ".png", ".tiff")
+        )
+        table_outputs = [table_dir / "parametric_critical_multipliers.tex",
+                         table_dir / "fpar_weight_sensitivity.tex"]
+    else:
+        outputs.extend(make_si_figure(data, figure_dir, si_source))
+        table_outputs = write_tables(data, table_dir)
     source_paths = [
         main_source / "fig_03a_f_parametric_surface.csv",
         main_source / "fig_03a_f_historical_coordinates.csv",
@@ -765,6 +823,10 @@ def main() -> None:
             pointer["run_manifest_sha256"],
         "figure_contract":
             "fuel-price composition changes the speed at which urban systems cross high burden; price-state coordinates anchor rather than validate the response space",
+        "generator": "scripts/generate_paper1_parametric_price_response_figures.py",
+        "generator_sha256": sha256_file(Path(__file__)),
+        "display": "main Figure 1; Supplementary Figure S8",
+        "highlighted_stress_cases": CASE_STRESSES,
         "outputs": {
             path.name: {
                 "sha256": sha256_file(path), "bytes": path.stat().st_size
@@ -798,7 +860,7 @@ def main() -> None:
     manifest_path.write_text(
         json.dumps(manifest, indent=2), encoding="utf-8"
     )
-    print(f"Generated {len(outputs)} parametric figure exports")
+    print(f"Generated {4 if args.main_only else len(outputs)} parametric figure exports")
     print(f"Figure QA: {int(qa['pass'].sum())} PASS / 0 FAIL")
 
 

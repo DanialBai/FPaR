@@ -2,8 +2,8 @@ cff-version: 1.2.0
 message: "Cite this bundle and the associated Paper 1 manuscript, including the exact Git commit used."
 type: software
 title: "FPaR: minimal data and code bundle for household fuel price risk"
-version: "2026-09-13"
-date-released: "2026-09-13"
+version: "2026-09-21"
+date-released: "2026-09-21"
 url: "https://github.com/DanialBai/FPaR"
 repository-code: "https://github.com/DanialBai/FPaR"
 authors:
@@ -17,7 +17,7 @@ authors:
     given-names: Barbara
   - family-names: He
     given-names: Wei
-abstract: "Minimal public reproduction bundle for the six-area diagnostic analysis in Price shocks spread high energy burden far beyond urban fuel-poverty hotspots."
+abstract: "Minimal public reproduction bundle for the six-area diagnostic analysis in Hidden urban exposure to energy-price shocks: spreading burdens and shifting hotspots."
 keywords:
   - fuel poverty
   - energy burden

@@ -21,13 +21,13 @@
   },
   {
     "figure": "5",
-    "asset_stem": "fig_05_hidden_membership_transition",
-    "input_group": "membership"
+    "asset_stem": "fig_05_associative_structure",
+    "input_group": "city"
   },
   {
     "figure": "6",
-    "asset_stem": "fig_05_associative_structure",
-    "input_group": "city"
+    "asset_stem": "fig_05_hidden_membership_transition",
+    "input_group": "membership"
   },
   {
     "figure": "S1",

@@ -1,0 +1,18 @@
+{
+  "title": "Hidden urban exposure to energy-price shocks: spreading burdens and shifting hotspots",
+  "adopted_version": "supervisor v5.2",
+  "manuscript_date": "2026-09-17",
+  "manuscript_git_commit": "b642edd7f15ec7e563a39822de88ab7b5b914298",
+  "bundle_snapshot": "2026-09-21",
+  "source_data_csv_counts": {
+    "main": 21,
+    "supplementary": 68
+  },
+  "display_counts": {
+    "main_figures": 6,
+    "main_tables": 1,
+    "supplementary_figures": 11,
+    "supplementary_tables": 41
+  },
+  "scope": "Aggregate public reproduction; property-level inputs are not redistributed."
+}

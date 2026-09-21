@@ -1,6 +1,6 @@
 # FPaR: Household Fuel Price-at-Risk
 
-Data and code for **Price shocks spread high energy burden far beyond urban fuel-poverty hotspots**, by Yunfei Bai, Aaron Tesfa Tsion, Raúl Rosales, Barbara Shollock and Wei He.
+Data and code for **Hidden urban exposure to energy-price shocks: spreading burdens and shifting hotspots**, by Yunfei Bai, Aaron Tesfa Tsion, Raúl Rosales, Barbara Shollock and Wei He.
 
 It covers Bristol, Manchester, Liverpool, Birmingham, Solihull and Westminster: 962,869 core gas/electricity properties, 1,781 LSOAs and 1,754 assessable LSOAs. It includes the corrected July–September 2026 (S6c) tariffs and the fifteen-state hidden-membership analysis.
 
@@ -14,7 +14,7 @@ python reproduce.py --verify-only
 python reproduce.py --recompute
 ```
 
-The fast verification checks file hashes, data schemas, geography and published numerical identities. The full command regenerates **main Figures 1–6, Supplementary Figures S1–S11 and numerical LaTeX tables**, including Table 1, then recomputes all fifteen membership transitions, the 1,000-draw group bootstrap profiles and the sixteen residual-income association models. Generated files and reports go to `outputs/reproduced/`.
+The fast verification checks file hashes, data schemas, geography and published numerical identities, including the income-benchmark counts and sensitivities. The full command regenerates **main Figures 1–6, Supplementary Figures S1–S11 and numerical LaTeX tables**, including Table 1 and the income benchmark in Table S41, then recomputes all fifteen membership transitions, the 1,000-draw group bootstrap profiles and the sixteen residual-income association models. Generated files and reports go to `outputs/reproduced/`.
 
 For figures and tables without the additional bootstrap/model refits, run `python reproduce.py`. For tables and refits without rendering, run `python reproduce.py --tables-only --recompute`. No sibling repository, credentials, data download or running service is used by these commands.
 
@@ -35,6 +35,10 @@ For figures and tables without the additional bootstrap/model refits, run `pytho
 The public run starts from **aggregate, analysis-ready data**. It reproduces the display and aggregate-analysis layer. The property-level EPC linkage, required-cost reconstruction and income-linked property risk pipeline require the original provider inputs, which are not redistributed in this bundle. Their code and acquisition routes are provided in [docs/upstream_pipeline.md](docs/upstream_pipeline.md) and [docs/third_party_data.md](docs/third_party_data.md).
 
 There are no addresses, postcodes, UPRNs, certificate identifiers or property-level records in the released data. LSOA/MSOA codes identify public statistical areas. Source Data values are already aggregated; they cannot reconstruct the underlying property records.
+
+## Maintaining a release
+
+After reviewed changes to release files, run `python scripts/refresh_metadata.py` and then `python reproduce.py --recompute`. Refresh the validation record from that run, refresh checksums again, and finish with `python reproduce.py --verify-only`. This includes README changes. The manuscript version and synchronization scope are recorded in [metadata/manuscript_snapshot.json](metadata/manuscript_snapshot.json) and [docs/release_20260921.md](docs/release_20260921.md).
 
 ## Citation and rights
 

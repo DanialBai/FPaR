@@ -7,6 +7,7 @@ the writing repository. Run with CES_env Python.
 """
 from __future__ import annotations
 
+import argparse
 import hashlib
 import json
 import shutil
@@ -16,9 +17,12 @@ import matplotlib as mpl
 mpl.use("Agg")
 import matplotlib.pyplot as plt
 from matplotlib.lines import Line2D
+from matplotlib.offsetbox import AnnotationBbox, DrawingArea, HPacker, TextArea
 from matplotlib.patches import Patch
 import numpy as np
 import pandas as pd
+
+from generate_paper1_parametric_price_response_figures import CASE_STRESSES
 
 ROOT = Path(__file__).resolve().parents[1]
 WRITING = ROOT.parent / "Household Fuel Price Risk Paper"
@@ -160,7 +164,23 @@ def panel_scatter(fig, geom: pd.DataFrame, state: str, box, letter: str, show_yl
     ax.text(.095, 7.0, f"Entering {n['entering']}", color="#009E73", fontsize=6.2, ha="left", va="top", fontweight="bold")
     ax.text(7.2, 7.0, f"Retained {n['retained']}", color="#B47700", fontsize=6.2, ha="right", va="top", fontweight="bold")
     ax.text(7.2, .097, f"Exiting {n['exiting']}", color="#B47700", fontsize=6.2, ha="right", va="bottom", fontweight="bold")
-    ax.set_title(f"{STATE_LABEL[state]}", pad=4, fontweight="bold", loc="center", fontsize=7.2)
+    case = CASE_STRESSES[state]
+    symbol = DrawingArea(10, 9, 0, 0)
+    marker = Line2D([5], [4.5], marker=case["marker"], linestyle="none",
+                    markersize=case["marker_size"], markerfacecolor="#222222",
+                    markeredgecolor="white", markeredgewidth=.75)
+    marker.set_gid(f"stress-case-heading-{state}")
+    symbol.add_artist(marker)
+    heading = HPacker(
+        children=[symbol, TextArea(STATE_LABEL[state],
+                  textprops={"fontsize": 7.2, "fontweight": "bold"})],
+        align="center", pad=0, sep=2,
+    )
+    ax.add_artist(AnnotationBbox(
+        heading, (.5, 1), xycoords=ax.transAxes, xybox=(0, 4),
+        boxcoords="offset points", box_alignment=(.5, 0),
+        frameon=False, pad=0, annotation_clip=False,
+    ))
     fig.text(box[0] - (.045 if show_ylabel else .03), box[1] + box[3] + .012, letter, fontsize=10, fontweight="bold", va="top")
 
 
@@ -233,6 +253,9 @@ def render(run: Path, out_dir: Path) -> list[Path]:
         if suffix == "tiff":
             kwargs["pil_kwargs"] = {"compression": "tiff_lzw"}
         fig.savefig(target, **kwargs)
+        if suffix == "svg":
+            svg_text = "\n".join(line.rstrip() for line in target.read_text(encoding="utf-8").splitlines()) + "\n"
+            target.write_text(svg_text, encoding="utf-8")
         files.append(target)
     plt.close(fig)
     svg = (out_dir / f"{STEM}.svg").read_text(encoding="utf-8")
@@ -376,7 +399,8 @@ def publish() -> None:
     shutil.copy2(run / "qa/production_qa.csv", FIGURES / "hidden_membership_transition_qa.csv")
     shutil.copy2(run / "qa/independent_validation.csv", FIGURES / "hidden_membership_transition_independent_validation.csv")
     manifest = {"analysis": record, "source_run": str(run.relative_to(ROOT)), "generator": "scripts/generate_paper1_hidden_membership_transition.py",
-                "generator_sha256": sha(Path(__file__)), "display": "main Figure 5 (fig_05_hidden_membership_transition); Supplementary Tables in section 8",
+                "generator_sha256": sha(Path(__file__)), "display": "main Figure 6 (fig_05_hidden_membership_transition); Supplementary Tables in section 8",
+                "case_symbols": CASE_STRESSES,
                 "outputs": {str(p.relative_to(WRITING)).replace("\\", "/"): {"sha256": sha(p), "bytes": p.stat().st_size} for p in outputs},
                 "figure_qa": {"all_nonempty": all(p.stat().st_size > 0 for p in outputs), "all_under_50MB": all(p.stat().st_size < 50 * 1024 ** 2 for p in outputs)},
                 "values": values,
@@ -384,8 +408,40 @@ def publish() -> None:
     assert all(manifest["figure_qa"].values())
     (FIGURES / "hidden_membership_transition_manifest.json").write_text(json.dumps(manifest, indent=2) + "\n", encoding="utf-8")
     print(json.dumps(values, indent=2))
-    print("Published Figure 5, Source Data, Supplementary tables and manuscript values.", flush=True)
+    print("Published Figure 6, Source Data, Supplementary tables and manuscript values.", flush=True)
+
+
+def publish_figure_only() -> None:
+    """Refresh artwork and its provenance without writing analytical outputs."""
+    run, record = verified_run()
+    manifest_path = FIGURES / "hidden_membership_transition_manifest.json"
+    manifest = json.loads(manifest_path.read_text(encoding="utf-8"))
+    exports = render(run, FIGURES)
+    manifest.update({
+        "analysis": record,
+        "generator_sha256": sha(Path(__file__)),
+        "display": "main Figure 6 (fig_05_hidden_membership_transition); Supplementary Tables in section 8",
+        "case_symbols": CASE_STRESSES,
+    })
+    for rel in manifest["outputs"]:
+        p = WRITING / rel
+        manifest["outputs"][rel] = {"sha256": sha(p), "bytes": p.stat().st_size}
+    manifest["figure_qa"] = {
+        "all_nonempty": all(p.stat().st_size > 0 for p in exports),
+        "all_under_50MB": all(p.stat().st_size < 50 * 1024 ** 2 for p in exports),
+    }
+    if not all(manifest["figure_qa"].values()):
+        raise RuntimeError("Figure export checks failed")
+    manifest_path.write_text(json.dumps(manifest, indent=2) + "\n", encoding="utf-8")
+    print("Published Figure 6 artwork and manifest; existing Source Data, tables and values retained.")
 
 
 if __name__ == "__main__":
-    publish()
+    parser = argparse.ArgumentParser(description=__doc__)
+    parser.add_argument("--figure-only", action="store_true",
+                        help="Refresh artwork and manifest, retaining existing data, tables and values.")
+    args = parser.parse_args()
+    if args.figure_only:
+        publish_figure_only()
+    else:
+        publish()

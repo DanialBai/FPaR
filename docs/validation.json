@@ -1,12 +1,68 @@
 {
-  "snapshot": "2026-09-13",
+  "snapshot": "2026-09-21",
+  "manuscript": {
+    "title": "Hidden urban exposure to energy-price shocks: spreading burdens and shifting hotspots",
+    "adopted_version": "supervisor v5.2",
+    "manuscript_date": "2026-09-17",
+    "manuscript_git_commit": "b642edd7f15ec7e563a39822de88ab7b5b914298",
+    "bundle_snapshot": "2026-09-21",
+    "source_data_csv_counts": {
+      "main": 21,
+      "supplementary": 68
+    },
+    "display_counts": {
+      "main_figures": 6,
+      "main_tables": 1,
+      "supplementary_figures": 11,
+      "supplementary_tables": 41
+    },
+    "scope": "Aggregate public reproduction; property-level inputs are not redistributed."
+  },
   "public_verification": {
-    "PASS": 39,
+    "PASS": 46,
     "FAIL": 0
   },
   "table1_original_QA": {
     "PASS": 13,
     "FAIL": 0
+  },
+  "income_benchmark": {
+    "status": "PASS",
+    "checks": 14,
+    "above_benchmark": 72,
+    "reference_hidden": 182,
+    "parent_msoa_above_benchmark": 67,
+    "verified_outputs": [
+      "paper1/supplementary/source_data/income_benchmark_lsoa.csv",
+      "paper1/supplementary/source_data/income_benchmark_by_city.csv",
+      "paper1/supplementary/source_data/income_benchmark_sensitivity.csv",
+      "paper1/supplementary/sections/tables/income_benchmark.tex",
+      "paper1/supplementary/income_benchmark_qa.csv"
+    ]
+  },
+  "manuscript_tables": {
+    "PASS": 35,
+    "FAIL": 0,
+    "computed_content_verified": 34,
+    "authored_source_tables": [
+      "income_context_sources.tex"
+    ],
+    "updated_note_tables": [
+      "canonical_block_decomposition.tex",
+      "canonical_classification_sensitivity.tex",
+      "canonical_mechanism_profiles.tex",
+      "city_risk_conditioned.tex",
+      "dynamic_hidden_visibility.tex",
+      "dynamic_quintile_response.tex",
+      "fpar_weight_sensitivity.tex",
+      "hidden_membership_transition_profiles.tex",
+      "parametric_critical_multipliers.tex",
+      "price_context_coverage.tex",
+      "price_space_composition.tex",
+      "price_space_scenarios.tex",
+      "residual_income_fuel_poverty_comparison.tex",
+      "risk_coverage_frontier_groups.tex"
+    ]
   },
   "aggregate_recomputation": [
     {
@@ -60,18 +116,131 @@
     "supplementary": 11,
     "all_main_PNGs_pixel_identical_to_manuscript": true,
     "pixel_identical_total": 16,
-    "S7_note": "All source data match exactly; the regenerated map has minor display-extent differences. The public geometries and classifications are unchanged."
+    "S7_note": "All source data match exactly; the regenerated map retains the previously documented minor display-extent difference. The public geometries and classifications are unchanged.",
+    "comparison": [
+      {
+        "figure": "1",
+        "asset_stem": "fig_03_parametric_price_response",
+        "pixel_identical": true
+      },
+      {
+        "figure": "2",
+        "asset_stem": "fig_02_dynamic_stress_response",
+        "pixel_identical": true
+      },
+      {
+        "figure": "3",
+        "asset_stem": "fig_03_hidden_exposure_divergence",
+        "pixel_identical": true
+      },
+      {
+        "figure": "4",
+        "asset_stem": "fig_04_spatial_misalignment",
+        "pixel_identical": true
+      },
+      {
+        "figure": "5",
+        "asset_stem": "fig_05_associative_structure",
+        "pixel_identical": true
+      },
+      {
+        "figure": "6",
+        "asset_stem": "fig_05_hidden_membership_transition",
+        "pixel_identical": true
+      },
+      {
+        "figure": "S1",
+        "asset_stem": "fig_s01_eligibility_support_method",
+        "pixel_identical": true
+      },
+      {
+        "figure": "S2",
+        "asset_stem": "fig_s02_scenario_response",
+        "pixel_identical": true
+      },
+      {
+        "figure": "S3",
+        "asset_stem": "fig_s03_classification_sensitivity",
+        "pixel_identical": true
+      },
+      {
+        "figure": "S4",
+        "asset_stem": "fig_s04_exposure_landscape",
+        "pixel_identical": true
+      },
+      {
+        "figure": "S5",
+        "asset_stem": "fig_s05_marginal_price_channels",
+        "pixel_identical": true
+      },
+      {
+        "figure": "S6",
+        "asset_stem": "fig_s06_price_context_and_scenarios",
+        "pixel_identical": true
+      },
+      {
+        "figure": "S7",
+        "asset_stem": "fig_s07_hidden_visibility_entry_stage",
+        "pixel_identical": false
+      },
+      {
+        "figure": "S8",
+        "asset_stem": "fig_s08_parametric_robustness",
+        "pixel_identical": true
+      },
+      {
+        "figure": "S9",
+        "asset_stem": "fig_s09_residual_income_fuel_poverty_comparison",
+        "pixel_identical": true
+      },
+      {
+        "figure": "S10",
+        "asset_stem": "fig_s10_continuous_spatial_misalignment",
+        "pixel_identical": true
+      },
+      {
+        "figure": "S11",
+        "asset_stem": "fig_s11_price_space_composition",
+        "pixel_identical": true
+      }
+    ],
+    "case_markers": {
+      "fig_03_parametric_price_response": 12,
+      "fig_05_hidden_membership_transition": 2
+    },
+    "PDF_count": 17,
+    "all_PDF_fonts_embedded": true,
+    "all_PDF_text_extractable": true,
+    "Figure_1_and_6_visual_review": "PASS; square/star markers, axes, labels and shared legends reviewed."
   },
-  "price_space_tables_and_values": "S37, S38 and price_space_values.tex reproduce byte-for-byte",
-  "scope": "Public aggregate reproduction, not a rerun of the property-level pipeline.",
-  "clean_git_clone": {
+  "source_data": {
+    "main": 21,
+    "supplementary": 68
+  },
+  "preservation": {
+    "previous_125_data_files_unchanged": true,
+    "canonical_runs_unchanged": true,
+    "manuscript_text_and_artwork_unchanged": true
+  },
+  "isolated_snapshot": {
     "status": "PASS",
+    "outside_author_repository_reads": 0,
+    "network_connections": 0,
+    "scope": "Public release files only; installed libraries and system fonts allowed",
     "command": "python reproduce.py --recompute",
-    "file_checks": 39,
+    "exit_code": 0,
+    "verification_checks": 46,
     "table1_checks": 13,
+    "income_benchmark_checks": 14,
+    "verified_reference_tables": 35,
     "figures": 17,
     "membership_states": 15,
     "bootstrap_profile_rows": 160,
     "association_models": 16
-  }
+  },
+  "table_note_guard": {
+    "note_update": "PASS",
+    "numerical_mutation_rejected": "PASS"
+  },
+  "scope": "Public aggregate reproduction; property-level pipeline not rerun. Isolated snapshot is assembled from the release ledger, not a claim of a committed Git clone."
 }

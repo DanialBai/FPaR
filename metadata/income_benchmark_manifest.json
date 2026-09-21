@@ -1,0 +1,38 @@
+{
+  "schema_version": 1,
+  "purpose": "Reconstruct supervisor v4.7 SI Table S41 and income-breadth context from existing publication data",
+  "scope": "Descriptive counts only; no income fitting, risk recalculation, classification changes or intervention estimates",
+  "supervisor_provenance": "20260915/v4.7/supplementary/main.pdf, section 10.13 and Table S41, pp. 54-55; underlying table/source files absent from supplied package",
+  "reproduce": "python scripts/generate_paper1_income_benchmark.py",
+  "benchmark": {
+    "source_url": "https://www.ons.gov.uk/peoplepopulationandcommunity/personalandhouseholdfinances/incomeandwealth/bulletins/smallareamodelbasedincomeestimates/financialyearending2023",
+    "source_table": "Table 1, net annual income after housing costs, equivalised",
+    "source_release_date": "2025-12-10",
+    "verified_date": "2026-09-16",
+    "year": "FYE 2023",
+    "geography": "MSOAs in England and Wales",
+    "median_gbp": 34500,
+    "percentile_25_gbp": 30100,
+    "percentile_75_gbp": 38400,
+    "percentile_90_gbp": 42800,
+    "interpretation": "Median of area mean incomes; not a household poverty threshold or national LSOA income rank"
+  },
+  "denominator": "182 fixed reference hidden-exposure LSOAs, each weighted equally",
+  "numerator_rule": "Fitted LSOA mean income strictly greater than benchmark",
+  "above_benchmark": 72,
+  "share_percent": "39.6",
+  "checks_passed": 14,
+  "generator_sha256": "cee6550568ecc2e1e06e55306307d3e865feb46a9b78e70b239053d44d834b0e",
+  "input_sha256": {
+    "paper1/supplementary/source_data/canonical_lsoa_diagnostics.csv": "ecd17e08fdf60b642df5dfd6b3d0f219f5e8a41520a50475ee461acd5cceeeff",
+    "paper1/supplementary/source_data/figure5_lsoa_city_mechanisms.csv": "73a79599eab56f8a83a66d0251f965279febd9cdd2396ed92767ad7321d24817",
+    "paper1/supplementary/source_data/table_income_msoa_mean_calibration.csv": "3e833f508b78209dc509ee9da9dce9f1c293249281e0b794b20268af2a3f6c99"
+  },
+  "output_sha256": {
+    "paper1/supplementary/source_data/income_benchmark_lsoa.csv": "f58498f945724975cbdfa568bb1f70900baf2da308f102c3724aa4b23c06a6a6",
+    "paper1/supplementary/source_data/income_benchmark_by_city.csv": "7018813c11c560ba920fe754e0c6b528529ebd3f9415fc3b5d68837b0710030d",
+    "paper1/supplementary/source_data/income_benchmark_sensitivity.csv": "5c4f969233274882bca6ac050e46289a3a6efa065590533f106fb47c22c6c868",
+    "paper1/supplementary/sections/tables/income_benchmark.tex": "71e9b88949dca4cf777d83111fde3602678dabed6a07a2f9e997b105db814811",
+    "paper1/supplementary/income_benchmark_qa.csv": "f185119fca216bd705b4c640c301a4cfedaf28786107db28b819957dc357be88"
+  }
+}

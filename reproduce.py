@@ -101,6 +101,8 @@ def verify(registry):
     import geopandas as gpd
     geo=gpd.read_file(local(registry["geography"]["study_lsoa"]),layer="study_lsoa")
     check("complete valid map geometry",len(geo)==1781 and set(geo.LSOA21CD)==set(diag.lsoa21cd) and geo.geometry.is_valid.all())
+    from income_benchmark import verify_income_benchmark
+    verify_income_benchmark(registry, local, check)
     return checks
 
 def materialize(registry,name,destination,analytical=False):
@@ -243,6 +245,12 @@ def reproduce(registry,out,figures=True,recompute=False):
     (out/"table1_reproduction.txt").write_text(log.getvalue(),encoding="utf-8")
     print("Table 1: 13 original QA checks passed.",flush=True)
 
+    from income_benchmark import reproduce_income_benchmark
+    income_report = reproduce_income_benchmark(registry, ROOT, out)
+    from publication_tables import synchronize_table_notes
+    table_report = synchronize_table_notes(ROOT / "reference/tables", out)
+    print(f"Manuscript table agreement: {len(table_report)} PASS / 0 FAIL", flush=True)
+
     audit=[]
     if recompute:
         print("Recomputing membership, bootstrap profiles and residual-income associations...",flush=True)
@@ -288,7 +296,8 @@ def reproduce(registry,out,figures=True,recompute=False):
         print(f"{len(index)} figures reproduced.",flush=True)
     outputs={p.relative_to(out).as_posix():digest(p) for p in out.rglob("*") if p.is_file() and "work" not in p.relative_to(out).parts and p.name!="reproduction_report.json"}
     report=dict(scope="public aggregates to figures and numerical tables; property-level pipeline not rerun",
-                figures_rendered=figures,additional_recomputation=audit,outputs=outputs)
+                figures_rendered=figures, income_benchmark=income_report,
+                manuscript_tables=table_report, additional_recomputation=audit, outputs=outputs)
     (out/"reproduction_report.json").write_text(json.dumps(report,indent=2)+"\n",encoding="utf-8")
     return report
 

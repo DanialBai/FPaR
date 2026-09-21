@@ -24,5 +24,11 @@ GBP columns denote pounds per year unless the field specifies a unit rate; elect
 
 The retained original [data dictionaries](data_dictionaries/) explain the model-layer fields. Additional publication fields are defined by the original generators and the table notes in [reference/tables](../reference/tables/). Published Source Data are copied byte-for-byte; the source paths and hashes are in [metadata/file_provenance.json](../metadata/file_provenance.json).
 
-There are 65 supplementary Source Data files and 21 selected main-panel, Table 1 and Figure S4 Source Data files. Uncited historical panel exports and the removed architecture artwork are excluded.
+There are 68 supplementary Source Data files and 21 selected main-panel, Table 1 and Figure S4 Source Data files. Uncited historical panel exports and the removed architecture artwork are excluded.
 
+
+## Income context in Table S41
+
+The three `income_benchmark_*.csv` files compare the fixed 182 reference hidden-exposure LSOAs with GBP 34,500, the ONS FYE 2023 median of MSOA mean equivalised after-housing-cost incomes in England and Wales. The comparison is strictly greater than the benchmark. Fitted LSOA means give 72/182 (39.6%); parent-MSOA means give 67/182 (36.8%). LSOAs receive equal weight. This is area-level income context, not household prevalence, a poverty threshold or a national ranking of LSOAs.
+
+`income_benchmark_lsoa.csv` contains the joined area identities, fitted and parent incomes, benchmark and flags. `income_benchmark_by_city.csv` provides the six city counts and pooled total. `income_benchmark_sensitivity.csv` covers alternative benchmarks, the parent-MSOA definition and six leave-one-city-out comparisons. The exact source, definitions, input/output hashes and original 14-check QA are recorded in [metadata/income_benchmark_manifest.json](../metadata/income_benchmark_manifest.json) and [reference/qa/income_benchmark_qa.csv](../reference/qa/income_benchmark_qa.csv).

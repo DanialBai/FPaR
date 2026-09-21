@@ -99,5 +99,15 @@
   "geography": {
     "study_lsoa": "data/geography/study_lsoa.gpkg",
     "england_outline": "data/geography/england_outline.gpkg"
+  },
+  "income_benchmark": {
+    "canonical_lsoa_diagnostics": "data/source_data/supplementary/canonical_lsoa_diagnostics.csv",
+    "figure5_lsoa_city_mechanisms": "data/source_data/supplementary/figure5_lsoa_city_mechanisms.csv",
+    "table_income_msoa_mean_calibration": "data/source_data/supplementary/table_income_msoa_mean_calibration.csv"
+  },
+  "income_benchmark_reference": {
+    "income_benchmark_lsoa": "data/source_data/supplementary/income_benchmark_lsoa.csv",
+    "income_benchmark_by_city": "data/source_data/supplementary/income_benchmark_by_city.csv",
+    "income_benchmark_sensitivity": "data/source_data/supplementary/income_benchmark_sensitivity.csv"
   }
 }

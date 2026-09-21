@@ -18,6 +18,7 @@ The default public command starts from validated aggregate inputs. The full prop
 | S6c and fifteen-state revision | `scripts/build_paper1_price_space_revision.py` | Corrected price-spine v2 and original property analysis inputs. |
 | City mechanisms | `scripts/generate_paper1_city_mechanisms.py` | Fixed-group LSOA frames and common/actual-price accounting. |
 | Membership transition | `scripts/build_paper1_hidden_membership_transition.py` | Public fifteen-state and LSOA profiles. The public command can rerun this aggregate calculation. |
+| Income benchmark (Table S41) | `scripts/generate_paper1_income_benchmark.py` | Published LSOA diagnostics, city income profiles and MSOA calibration summaries; the public runner recomputes the table and three Source Data files. |
 | Residual-income comparison | `scripts/generate_paper1_residual_income_fuel_poverty_comparison.py` | Fitted incomes and property costs to build LSOA probabilities; public LSOA data suffice for the released association refits. |
 
 Paths in this table are relative to `code/upstream/`. The income fitter is retained under its original development directory name because that is where the accepted production code and its imports lived. Unrelated exploratory outputs are excluded.
@@ -34,3 +35,9 @@ The original model functions and numerical parameters are unchanged. `code/publi
 
 The public verification is separate from the original model QA. Historical original QA counts in the source-data ledger describe the sealed author runs, not a property-level rerun performed by this bundle.
 
+
+## Adopted manuscript table notes
+
+The public runner retains the original numerical table functions. After each table is calculated, `synchronize_table_notes` compares every non-note line with the current manuscript reference and fails if computed content differs. Only then does it apply the adopted table notes, including the Figure 5c cross-reference. The income-source catalogue is an authored reference table and is copied explicitly. The reproduction report distinguishes this copy from verified computed tables.
+
+The Table S41 generator is copied unchanged from the writing project. `code/income_benchmark.py` provides local aggregate inputs, verifies membership/income/threshold/city/sensitivity identities and checks the regenerated outputs against the published reference. It does not fit incomes or change the risk classifications.

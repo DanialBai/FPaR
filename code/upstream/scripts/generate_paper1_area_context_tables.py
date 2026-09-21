@@ -583,7 +583,7 @@ def build(analysis_root: Path, writing_root: Path) -> None:
             "Table 1 panel a describes the core gas/electricity sample; tenure is an EPC proxy, not legal tenure.",
             "Official fuel poverty is the household-weighted aggregate of modelled 2024 LSOA estimates and is a comparator, not a validation target.",
             "Hidden and mirror groups are LSOA-level construct disagreements; they do not identify programme eligibility or policy exclusion.",
-            "Frontier counts are diagnostic representation of modelled risk, not programme coverage or household protection.",
+            "Coverage is the share of modelled high-burden probability mass represented by the selected neighbourhoods.",
         ],
     }
     (figure_dir / "area_context_table_manifest.json").write_text(json.dumps(manifest, indent=2), encoding="utf-8")

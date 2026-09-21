@@ -26,3 +26,5 @@ The map subset derives from [ONS December 2021 LSOA BGC V5 boundaries](https://s
 Income fitting uses the exact-fit crosswalk above and the relevant 2011 Census KS105EW household-count subset from [Nomis](https://www.nomisweb.co.uk/). The original income fitter records the download and conversion logic.
 
 The [price-source catalogue](../code/upstream/materials/fuel_price_work/data/processed/six_area_price_source_catalog.csv) and [price configuration](../code/upstream/scripts/six_area_price_spine/config.py) retain the individual workbook endpoints, periods, VAT conventions and geography-source definitions. S6c uses the July-onwards Annex 9 benchmark of 2,500/9,500 kWh.
+
+The Table S41 benchmark is transcribed from Table 1 of the [ONS FYE 2023 small-area income bulletin](https://www.ons.gov.uk/peoplepopulationandcommunity/personalandhouseholdfinances/incomeandwealth/bulletins/smallareamodelbasedincomeestimates/financialyearending2023), released 10 December 2025 and verified for the manuscript on 16 September 2026. Its definition and the GBP 34,500 median are preserved in the income benchmark manifest. No network download is needed by the public reproduction.

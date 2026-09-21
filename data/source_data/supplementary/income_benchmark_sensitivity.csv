@@ -1,0 +1,14 @@
+comparison,income_measure,benchmark_gbp,excluded_city,denominator_lsoa_count,numerator_lsoa_count,share_percent,weighting
+fitted_lsoa_mean_above_30100,fitted_LSOA_mean_equivalised_AHC_FYE2023,30100,,182,96,52.7,equal_LSOA
+fitted_lsoa_mean_above_34450,fitted_LSOA_mean_equivalised_AHC_FYE2023,34450,,182,72,39.6,equal_LSOA
+fitted_lsoa_mean_above_34500,fitted_LSOA_mean_equivalised_AHC_FYE2023,34500,,182,72,39.6,equal_LSOA
+fitted_lsoa_mean_above_34550,fitted_LSOA_mean_equivalised_AHC_FYE2023,34550,,182,72,39.6,equal_LSOA
+fitted_lsoa_mean_above_38400,fitted_LSOA_mean_equivalised_AHC_FYE2023,38400,,182,51,28.0,equal_LSOA
+fitted_lsoa_mean_above_42800,fitted_LSOA_mean_equivalised_AHC_FYE2023,42800,,182,36,19.8,equal_LSOA
+parent_msoa_mean_above_34500,parent_MSOA_mean_equivalised_AHC_FYE2023,34500,,182,67,36.8,equal_LSOA
+leave_one_city_out,fitted_LSOA_mean_equivalised_AHC_FYE2023,34500,Birmingham,143,67,46.9,equal_LSOA
+leave_one_city_out,fitted_LSOA_mean_equivalised_AHC_FYE2023,34500,"Bristol, City of",144,49,34.0,equal_LSOA
+leave_one_city_out,fitted_LSOA_mean_equivalised_AHC_FYE2023,34500,Liverpool,158,66,41.8,equal_LSOA
+leave_one_city_out,fitted_LSOA_mean_equivalised_AHC_FYE2023,34500,Manchester,149,71,47.7,equal_LSOA
+leave_one_city_out,fitted_LSOA_mean_equivalised_AHC_FYE2023,34500,Solihull,156,52,33.3,equal_LSOA
+leave_one_city_out,fitted_LSOA_mean_equivalised_AHC_FYE2023,34500,Westminster,160,55,34.4,equal_LSOA
