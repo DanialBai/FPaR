@@ -10,7 +10,7 @@ import pandas as pd
 ROOT = Path(__file__).resolve().parents[1]
 TOP_LEVEL = [".gitattributes", ".gitignore", "CITATION.cff", "README.md", "RIGHTS.md",
              "reproduce.py", "requirements.txt", "requirements-upstream.txt"]
-RELEASE_FOLDERS = ["code", "data", "docs", "metadata", "reference", "scripts"]
+RELEASE_FOLDERS = ["code", "data", "docs", "england", "metadata", "reference", "scripts"]
 
 
 def digest(path):

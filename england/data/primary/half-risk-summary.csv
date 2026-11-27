@@ -1,0 +1,19 @@
+state,with_core,neighbourhoods_for_half_local_mass,scope
+S0,33713,10444,England
+S1,33713,11044,England
+S2,33713,13176,England
+S3,33713,15634,England
+electricity_3x,33713,9973,England
+gas_3x,33713,13636,England
+S0,1781,447,original six
+S1,1781,480,original six
+S2,1781,625,original six
+S3,1781,816,original six
+electricity_3x,1781,478,original six
+gas_3x,1781,678,original six
+S0,31932,9997,other authorities
+S1,31932,10564,other authorities
+S2,31932,12551,other authorities
+S3,31932,14818,other authorities
+electricity_3x,31932,9495,other authorities
+gas_3x,31932,12958,other authorities

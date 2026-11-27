@@ -10,3 +10,5 @@ Public statistical boundaries are derived from the ONS December 2021 LSOA BGC V5
 
 Provider access routes and dataset citations are listed in [docs/third_party_data.md](docs/third_party_data.md).
 
+The England release also includes authority outlines derived from the same ONS boundaries and aggregate tables derived from U.S. Census Bureau and INSEE statistics. The boundary attribution above applies to the outlines. The England documentation identifies the source datasets and vintages. [England data sources](england/README.md#data-sources)
+

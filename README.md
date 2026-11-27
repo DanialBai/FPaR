@@ -1,10 +1,16 @@
 # FPaR: Household Fuel Price-at-Risk
 
+## England
+
+**Energy price shocks spread household burdens and shift hidden hotspots** covers 296 English local authorities, 33,755 neighbourhoods and 17 price states. The England release includes the analysis code and aggregate data for Figures 1–7, Table 1 and the supplementary analyses. To regenerate the figures and Table 1, use the England environment and run `python england/reproduce.py` from this directory. [England data, code and instructions](england/)
+
+## Six-authority study
+
 Data and code for **Hidden urban exposure to energy-price shocks: spreading burdens and shifting hotspots**, by Yunfei Bai, Aaron Tesfa Tsion, Raúl Rosales, Barbara Shollock and Wei He.
 
 It covers Bristol, Manchester, Liverpool, Birmingham, Solihull and Westminster: 962,869 core gas/electricity properties, 1,781 LSOAs and 1,754 assessable LSOAs. It includes the corrected July–September 2026 (S6c) tariffs and the fifteen-state hidden-membership analysis.
 
-## Run the public reproduction
+### Run the six-authority reproduction
 
 Use Python 3.9.21 and the pinned dependencies in an isolated environment. The tested package versions are also recorded in [metadata/environment.json](metadata/environment.json).
 
@@ -18,7 +24,7 @@ The fast verification checks file hashes, data schemas, geography and published 
 
 For figures and tables without the additional bootstrap/model refits, run `python reproduce.py`. For tables and refits without rendering, run `python reproduce.py --tables-only --recompute`. No sibling repository, credentials, data download or running service is used by these commands.
 
-## Contents
+### Contents
 
 | Path | Contents |
 |---|---|
@@ -30,13 +36,13 @@ For figures and tables without the additional bootstrap/model refits, run `pytho
 | `metadata/` | Figure mapping, input registry, data inventory, source provenance, canonical run identities, software versions and SHA-256 checksums. |
 | `docs/` | Data definitions, original-source access routes, model notes and reproduction scope. |
 
-## Reproduction scope
+### Reproduction scope
 
 The public run starts from **aggregate, analysis-ready data**. It reproduces the display and aggregate-analysis layer. The property-level EPC linkage, required-cost reconstruction and income-linked property risk pipeline require the original provider inputs, which are not redistributed in this bundle. Their code and acquisition routes are provided in [docs/upstream_pipeline.md](docs/upstream_pipeline.md) and [docs/third_party_data.md](docs/third_party_data.md).
 
 There are no addresses, postcodes, UPRNs, certificate identifiers or property-level records in the released data. LSOA/MSOA codes identify public statistical areas. Source Data values are already aggregated; they cannot reconstruct the underlying property records.
 
-## Maintaining a release
+### Maintaining this release
 
 After reviewed changes to release files, run `python scripts/refresh_metadata.py` and then `python reproduce.py --recompute`. Refresh the validation record from that run, refresh checksums again, and finish with `python reproduce.py --verify-only`. This includes README changes. The manuscript version and synchronization scope are recorded in [metadata/manuscript_snapshot.json](metadata/manuscript_snapshot.json) and [docs/release_20260921.md](docs/release_20260921.md).
 

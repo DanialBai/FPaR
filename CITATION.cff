@@ -1,9 +1,9 @@
 cff-version: 1.2.0
-message: "Cite this bundle and the associated Paper 1 manuscript, including the exact Git commit used."
+message: "Cite the paper for the study you used and identify the exact Git commit of this repository."
 type: software
-title: "FPaR: minimal data and code bundle for household fuel price risk"
-version: "2026-09-21"
-date-released: "2026-09-21"
+title: "FPaR: data and code for household fuel price risk in England"
+version: "2026-11-27"
+date-released: "2026-11-27"
 url: "https://github.com/DanialBai/FPaR"
 repository-code: "https://github.com/DanialBai/FPaR"
 authors:
@@ -17,7 +17,7 @@ authors:
     given-names: Barbara
   - family-names: He
     given-names: Wei
-abstract: "Minimal public reproduction bundle for the six-area diagnostic analysis in Hidden urban exposure to energy-price shocks: spreading burdens and shifting hotspots."
+abstract: "Analysis code and aggregate data for the England study of successive energy price shocks and the six-authority study of hidden urban exposure."
 keywords:
   - fuel poverty
   - energy burden

@@ -1,0 +1,16 @@
+{
+ "median_income": 30025.0,
+ "income_line": 18015.0,
+ "low_efficiency_bands": [
+  "D",
+  "E",
+  "F",
+  "G"
+ ],
+ "authorities": 296,
+ "neighbourhoods": 33729,
+ "properties": 17134763,
+ "unusable_properties": 0,
+ "low_band_share": 0.5038349815518313,
+ "sha256": "7847edbc4625f9cd8ecb1e0af08a339b194cd12daaf490691354f8193f719a04"
+}

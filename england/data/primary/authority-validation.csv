@@ -1,0 +1,4 @@
+scope,authorities_with_both_rates,baseline_crisis_rank_defined,baseline_crisis_rank_median,baseline_crisis_rank_q25,baseline_crisis_rank_q75,electricity_more_entry,equal_entry,gas_more_entry,median_entry_fraction_difference,spearman_electric_share_iqr_vs_entry_fraction_difference
+England,295,295,0.977313590692755,0.9378727082734111,0.9877394142564855,271,10,14,0.25,0.20180518718653015
+original six,6,6,0.9813530684475869,0.9803157230443995,0.983932896114473,6,0,0,0.2922077922077922,-0.2571428571428572
+other authorities,289,289,0.9772456306733502,0.9352691491414241,0.9879187066323837,265,10,14,0.25,0.20229007088882486

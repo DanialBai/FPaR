@@ -1,0 +1,83 @@
+{
+  "in_sample_r2": 0.7530154211869485,
+  "neighbourhoods": 32394,
+  "msoas": 6791,
+  "effects": 294,
+  "authorities_with_fewer_than_five_msoas": 1,
+  "neighbourhoods_left_out": 4,
+  "control_cv_r2": 0.022927709848473365,
+  "full_cv_r2": 0.7385237664464872,
+  "added_cv_r2": 0.7155960565980138,
+  "block_cv_r2": {
+    "fuel_price_transmission": 0.10270433328898287,
+    "housing_need_fabric": 0.2402740254059349,
+    "income_tail": 0.30806545551897574,
+    "tenure_limited_control_proxy": 0.06455224238412037
+  },
+  "block_share": {
+    "fuel_price_transmission": 0.1435227770500097,
+    "housing_need_fabric": 0.3357676767368058,
+    "income_tail": 0.43050189094604185,
+    "tenure_limited_control_proxy": 0.09020765526714271
+  },
+  "predictors": {
+    "income_tail": [
+      "z__income_log_mean",
+      "z__income_q10_share_of_mean",
+      "z__income_log_q90_q10_ratio"
+    ],
+    "housing_need_fabric": [
+      "z__built_form__detached",
+      "z__built_form__enclosed_terrace",
+      "z__built_form__semi_detached",
+      "z__built_form__unknown",
+      "z__construction_age__1930_1966",
+      "z__construction_age__1991_2011",
+      "z__construction_age__2012_plus",
+      "z__construction_age__pre_1930",
+      "z__construction_age__unknown",
+      "z__energy_consumption",
+      "z__energy_efficiency_score",
+      "z__epc_group__A_B",
+      "z__epc_group__C",
+      "z__epc_group__E_G",
+      "z__floor_area",
+      "z__floor_efficiency__good",
+      "z__floor_efficiency__missing_or_not_applicable",
+      "z__floor_efficiency__poor",
+      "z__property_type__bungalow",
+      "z__property_type__flat",
+      "z__property_type__maisonette",
+      "z__property_type__park_home",
+      "z__roof_efficiency__good",
+      "z__roof_efficiency__missing_or_not_applicable",
+      "z__roof_efficiency__poor",
+      "z__wall_efficiency__good",
+      "z__wall_efficiency__missing_or_not_applicable",
+      "z__wall_efficiency__poor",
+      "z__window_efficiency__good",
+      "z__window_efficiency__missing_or_not_applicable",
+      "z__window_efficiency__poor"
+    ],
+    "fuel_price_transmission": [
+      "z__actual_minus_common_fpar",
+      "z__mean_income_increment_electricity",
+      "z__mean_income_increment_gas",
+      "z__mean_income_increment_standing",
+      "z__price_carrier__electricity"
+    ],
+    "tenure_limited_control_proxy": [
+      "z__tenure_proxy__private_rented",
+      "z__tenure_proxy__social_rented",
+      "z__tenure_proxy__unknown"
+    ]
+  },
+  "controls": [
+    "z__core_share_of_coverage",
+    "z__method__rdsap_10_inferred",
+    "z__method__sap_10_inferred",
+    "z__method__sap_2012_inferred",
+    "z__transition_flag__True"
+  ],
+  "dropped": []
+}
