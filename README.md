@@ -52,7 +52,7 @@ After reviewed changes to release files, run `python scripts/refresh_metadata.py
 
 ## Citation and rights
 
-Cite this repository together with the paper and identify the exact Git commit used. [CITATION.cff](CITATION.cff) contains citation metadata. No DOI or journal publication identifier has been assigned in this release.
+Cite the archived data and code for version `2026-11-30` alongside the accompanying paper. [Version DOI 10.5281/zenodo.24692673](https://doi.org/10.5281/zenodo.24692673) · [Citation metadata](CITATION.cff)
 
 See [RIGHTS.md](RIGHTS.md) for author-created material and third-party rights. Git preserves the exact stored bytes to keep checksums stable across Windows and Unix checkouts.
 
