@@ -33,12 +33,12 @@ python england/reproduce.py --recompute --panel-a-python /path/to/python3.9
 | Figure 3 | Turnover as the relative fuel price changes, neighbourhood membership and profiles | `summaries/turnover_2021_basis.csv`, primary neighbourhood data, `derived/electricity-transition-profiles.csv` |
 | Figure 4 | Burden thresholds, baseline components and regional housing profiles | `extension/neighbourhood-extension.parquet`, `derived/regional-profiles.csv`, `derived/housing-profile-standard-deviations.csv`, `summaries/v1_results.json` |
 | Figure 5 | Predicted and reranked turnover, observed price moves, and which heating groups the shocks reach in each country | `summaries/england_systems.csv`, `summaries/england_turnover_curve.csv`, `france/results/`, `us/results/` |
-| Supplementary Figures 1–4 | Six English case-area maps, the official-rule comparison, exposure distributions and the cross-country turnover gradients | Shared case-area boundaries, `official_rule/`, `extension/regional-tabulations.csv`, local system records |
+| Supplementary Figures 1–4 | Neighbourhood maps for the six English urban case studies (Supplementary Figure 1), the official-rule comparison, exposure distributions and cross-country turnover gradients | Case-area boundaries, `official_rule/`, `extension/regional-tabulations.csv`, local system records. [Detailed case studies](../README.md#six-english-urban-case-studies) |
 | Supplementary Tables 1–7 | Tariffs, 17 price states, changes in membership, sensitivity, hidden counts and fixed groups | `primary/`, `extension/`, `derived/` |
 | Supplementary Tables 8–12 | Income pairing, relative-price turnover, critical multipliers, housing profiles and block contributions | `sensitivity/`, `summaries/`, `derived/` |
 | Supplementary Tables 13–16 | Cross-country system results and cost-share groups, English sample coverage and baseline restatement | Country system records, English neighbourhoods and `sensitivity/national-restatement.csv` |
 
-**How to read Figure 5a.** Each point is a local housing system. Its axes show predicted turnover and turnover calculated by reranking neighbourhoods for the same shock. Supplementary Table 13 reports their Pearson correlation across systems. Figure 2a uses “New” for the 320 English hotspots entering in 2027 and “Dropped” for the 306 leaving since the earlier crisis. The six named English case authorities appear in Supplementary Figure 1.
+**How to read Figure 5a.** Each point is a local housing system. Its axes show predicted turnover and turnover calculated by reranking neighbourhoods for the same shock. Supplementary Table 13 reports their Pearson correlation across systems. Figure 2a uses “New” for the 320 English hotspots entering in 2027 and “Dropped” for the 306 leaving since the earlier crisis.
 
 ## Data sources
 
