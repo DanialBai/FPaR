@@ -86,6 +86,8 @@ def neighbourhoods() -> pd.DataFrame:
         extra = pd.read_parquet(extension)
         keep = [c for c in extra.columns if c not in frame.columns or c == "lsoa21cd"]
         frame = frame.merge(extra[keep], on="lsoa21cd", how="left", validate="one_to_one")
+    if "burden_fixed_s0" not in frame:  # rating-price basis: no fixed part
+        frame["burden_fixed_s0"] = 0.0
     for flag in ("reference_high", "reference_hidden", "gas_3x_hidden", "electricity_3x_hidden",
                  "gas_3x_entering", "electricity_3x_entering"):
         frame[flag] = frame[flag].fillna(False).astype(bool)
@@ -247,90 +249,6 @@ def authority_reordering(frame: pd.DataFrame | None = None) -> pd.DataFrame:
             row["replaced_" + key] = quarter_replaced(base, g["p90_" + state].to_numpy(float))
         rows.append(row)
     return pd.DataFrame(rows)
-
-
-def tilted_probabilities(share: np.ndarray, homes: np.ndarray, target: float, between: float | None = None) -> np.ndarray | None:
-    """Least-informative sampling probabilities that meet a system share and, when given, its spread between neighbourhoods.
-
-    Probabilities are proportional to exp(a * share + b * share^2); b is zero when only the share is targeted.
-    """
-    from scipy.optimize import brentq, least_squares
-    x = share - .5
-
-    def moments(theta):
-        log_w = theta[0] * x + (theta[1] * x ** 2 if len(theta) > 1 else 0.0)
-        p = np.exp(log_w - log_w.max())
-        p /= p.sum()
-        return p, float(np.average(share, weights=p * homes)), float(np.sqrt(np.sum(p * (share - np.sum(p * share)) ** 2)))
-
-    first = brentq(lambda t: moments([t])[1] - target, -400, 400)
-    if between is None:
-        return moments([first])[0]
-    best = None
-    for curvature in (0.0, -10.0, -50.0, -200.0, 10.0, 50.0):
-        fit = least_squares(lambda th: [moments(th)[1] - target, moments(th)[2] - between], x0=[first, curvature],
-                            x_scale=[10.0, 10.0], xtol=1e-13, ftol=1e-13, gtol=1e-13)
-        p, mean, sd = moments(fit.x)
-        error = max(abs(mean - target), abs(sd - between))
-        if best is None or error < best[0]:
-            best = (error, p)
-        if error < 5e-4:
-            break
-    return best[1] if best[0] < 5e-3 else None
-
-
-def assembled_systems(rule: str = "matched", force: bool = False) -> pd.DataFrame:
-    """Housing systems assembled from English neighbourhoods to a target share of homes with electric main heating.
-
-    Under the primary rule ("matched") the draw meets the target share and a between-neighbourhood spread of the share
-    set by the concentration of electric heating observed across English authorities (its 5th, 50th or 95th percentile).
-    The alternative ("unconstrained") meets the share only, which concentrates electric heating in fewer neighbourhoods
-    than in any authority. Every neighbourhood keeps its baseline burden relative to its own authority and its observed
-    response to each stress; local ranks are then recomputed inside each assembled system.
-    """
-    cache = DERIVED / f"assembled-systems-{rule}.csv"
-    if cache.is_file() and not force:
-        return pd.read_csv(cache)
-    if rule not in ("matched", "unconstrained"):
-        raise ValueError(rule)
-    frame = neighbourhoods()
-    a = frame[frame.assessable].reset_index(drop=True)
-    observed = authority_reordering(frame)
-    size = int(observed.neighbourhoods.median())
-    share = a.electric_heating_share.to_numpy(float)
-    homes = a.core_properties.to_numpy(float)
-    log_base = np.log(a.p90_S0)
-    relative = (log_base - log_base.groupby(a.ladcd).transform("mean")).to_numpy(float)
-    response = {key: (a["p90_" + state] / a.p90_S0).to_numpy(float) for key, state in REORDER_STATES.items()}
-    cases = SYSTEM_CASES if rule == "matched" else {"median": (None, .50), "narrow": (None, .05), "wide": (None, .95)}
-    targets = sorted(set(np.round(np.arange(.03, .8801, .025), 3)) | {round(v / 100, 3) for _, v in NATIONAL_ELECTRIC_HEATING})
-    rng = np.random.default_rng(SEED)
-    rows = []
-    for target in targets:
-        for level in dict.fromkeys(q for q, _ in cases.values()):
-            concentration = None if level is None else float(observed.concentration.quantile(level))
-            between = None if level is None else float(np.sqrt(concentration * target * (1 - target)))
-            p = tilted_probabilities(share, homes, target, between)
-            if p is None:
-                continue
-            picks = rng.choice(len(a), size=(SYSTEM_DRAWS, size), replace=True, p=p)
-            realised = (share[picks] * homes[picks]).sum(axis=1) / homes[picks].sum(axis=1)
-            for name, (q_concentration, q_spread) in cases.items():
-                if q_concentration != level:
-                    continue
-                scale = float(observed.baseline_spread.quantile(q_spread) / observed.baseline_spread.median())
-                row = {"rule": rule, "case": name, "target_share": target, "concentration": concentration, "spread_scale": scale,
-                       "neighbourhoods": size, "draws": SYSTEM_DRAWS, "realised_share": float(realised.mean()),
-                       "share_sd_between_neighbourhoods": float(share[picks].std(axis=1, ddof=1).mean())}
-                base = np.exp(scale * relative[picks])
-                for key in REORDER_STATES:
-                    stressed = base * response[key][picks]
-                    row["replaced_" + key] = float(np.mean([quarter_replaced(b, s) for b, s in zip(base, stressed)]))
-                rows.append(row)
-    table = pd.DataFrame(rows)
-    DERIVED.mkdir(parents=True, exist_ok=True)
-    table.to_csv(cache, index=False)
-    return table
 
 
 def moran_by_authority(force: bool = False) -> pd.DataFrame:

@@ -1,0 +1,1172 @@
+{
+ "definition": {
+  "threshold": 0.1,
+  "min_homes_per_neighbourhood": 30,
+  "min_neighbourhoods_per_system": 20
+ },
+ "prices": {
+  "electricity": 0.1574,
+  "gas_by_level": {
+   "1": 0.06263497267759563,
+   "2": 0.06333497267759562,
+   "3": 0.06403497267759563,
+   "4": 0.06478524590163934,
+   "5": 0.06551803278688524,
+   "6": 0.06623497267759562
+  },
+  "ratio_level_2": 2.4851988300561683,
+  "states": {
+   "baseline_apr_sep_2021": {
+    "electricity_multiplier": 1.0,
+    "gas_multiplier": 1.0,
+    "rho": 1.0
+   },
+   "oct_2021_mar_2022": {
+    "electricity_multiplier": 1.0273189326556544,
+    "gas_multiplier": 1.3894377194723175,
+    "rho": 0.7393774605786656
+   },
+   "apr_sep_2022": {
+    "electricity_multiplier": 1.1054637865311308,
+    "gas_multiplier": 1.3894377194723175,
+    "rho": 0.79561953086387
+   },
+   "oct_dec_2022": {
+    "electricity_multiplier": 1.1054637865311308,
+    "gas_multiplier": 1.3894377194723175,
+    "rho": 0.79561953086387
+   },
+   "jan_jun_2023": {
+    "electricity_multiplier": 1.2750005265116147,
+    "gas_multiplier": 1.645220572375176,
+    "rho": 0.774972394534867
+   },
+   "calendar_2021": {
+    "electricity_multiplier": 0.9973420828184018,
+    "gas_multiplier": 1.0644728072683358,
+    "rho": 0.9369352378082764
+   },
+   "calendar_2024": {
+    "electricity_multiplier": 1.5855604391026308,
+    "gas_multiplier": 1.5699495599216258,
+    "rho": 1.0099435546080757
+   },
+   "calendar_2025": {
+    "electricity_multiplier": 1.290748637969748,
+    "gas_multiplier": 1.733286989955634,
+    "rho": 0.7446825860054407
+   },
+   "jan_jun_2026": {
+    "electricity_multiplier": 1.2338343383855048,
+    "gas_multiplier": 1.6952882661632325,
+    "rho": 0.7278020871210961
+   },
+   "jul_nov_2026": {
+    "electricity_multiplier": 1.2634310818779013,
+    "gas_multiplier": 2.1440225064401415,
+    "rho": 0.5892806992850356
+   },
+   "november_2026": {
+    "electricity_multiplier": 1.2712833545108004,
+    "gas_multiplier": 2.4462985634190684,
+    "rho": 0.5196762870734764
+   }
+  }
+ },
+ "homes_in_an_iris": 11288555,
+ "attrition": {
+  "certificates": 15511634,
+  "distinct_certificates": 15511634,
+  "not_replaced": 15511529,
+  "dwelling_certificates": 15111679,
+  "valid_area_and_energy": 15079933,
+  "latest_per_home": 13331148,
+  "geocoded": 11291725,
+  "core_gas_electricity": 8692354,
+  "in_an_iris_of_the_departement": 11288555,
+  "core_in_an_iris": 8689651,
+  "carrier_sum_over_total_median": 96
+ },
+ "gas_price_level_matched_share_of_gas_homes": 0.9468717862426415,
+ "sample_check": {
+  "neighbourhoods": 14985,
+  "correlation_electric_share": 0.885418790593944,
+  "certificate_electric_share": 0.38949351788132025,
+  "census_electric_share": 0.39865529400056143,
+  "mean_abs_difference": 0.08625535193778155,
+  "certificates_per_census_home": 0.5048371301579108
+ },
+ "main_heating_all_certificated_homes": {
+  "gas": 0.4133,
+  "electricity": 0.4031,
+  "district_heat": 0.124,
+  "oil": 0.0333,
+  "wood": 0.0213,
+  "bottled_gas": 0.0047,
+  "other": 0.0002
+ },
+ "core_homes_with_income": 7188904,
+ "core_share_of_homes_in_an_iris": 0.7697753166813645,
+ "primary": {
+  "systems": 88,
+  "neighbourhoods": 13627,
+  "homes": 7132910,
+  "mean_replaced": {
+   "gas_x3": 0.3176372056002407,
+   "electricity_x3": 0.31910997377778033,
+   "rule_gas_x3": 0.3240160625107072,
+   "rule_electricity_x3": 0.3231113788847039
+  },
+  "pooled_replaced": {
+   "gas_x3": 0.3110075713453698,
+   "electricity_x3": 0.3142108328479907
+  },
+  "systems_with_50_neighbourhoods": {
+   "systems": 61,
+   "gas_x3": 0.318127565516862,
+   "electricity_x3": 0.3162516160182878
+  },
+  "median_replaced": {
+   "gas_x3": 0.3117408906882591,
+   "electricity_x3": 0.3224789915966386
+  },
+  "quartiles": {
+   "gas_x3": [
+    0.2372019077901431,
+    0.38782853566958697
+   ],
+   "electricity_x3": [
+    0.25,
+    0.3642765685019206
+   ]
+  },
+  "electricity_x3_larger_share_of_systems": 0.48863636363636365,
+  "gas_x3_larger_share_of_systems": 0.4090909090909091,
+  "rule": {
+   "gas_x3": {
+    "pearson": 0.7137505833158021,
+    "mean_abs_error": 0.0571872098516561
+   },
+   "electricity_x3": {
+    "pearson": 0.38354436957393895,
+    "mean_abs_error": 0.060605636827300996
+   }
+  },
+  "neighbourhoods_with_income_and_homes": 13738,
+  "homes_in_neighbourhoods": 7185138,
+  "electric_heating_share": 0.4561057128156671,
+  "flat_share": 0.8195268130398393,
+  "heat_pump_share_of_electric": 0.04628751620247492,
+  "storage_heater_share_of_electric": 0.0352835114209582,
+  "collective_heating_share": 0.23396341745514804,
+  "median_electricity_cost_share": 0.510547061167575,
+  "mean_burden": 0.08080572977427734,
+  "homes_at_high_burden": {
+   "gas": {
+    "homes": 3879549,
+    "baseline": 0.21724612835151716,
+    "gas_x3": 0.7814648042852403,
+    "electricity_x3": 0.3552851117488141
+   },
+   "electric": {
+    "homes": 3253361,
+    "baseline": 0.21671219394343266,
+    "gas_x3": 0.22197260002809402,
+    "electricity_x3": 0.8583083770906457
+   },
+   "all": {
+    "homes": 7132910,
+    "baseline": 0.21700259781772097,
+    "gas_x3": 0.5262772136477258,
+    "electricity_x3": 0.5847168967504146
+   }
+  },
+  "homes_at_high_burden_electric_systems": {
+   "heat_pump": {
+    "homes": 150590,
+    "baseline": 0.13919915000996083,
+    "gas_x3": 0.15079354538814,
+    "electricity_x3": 0.7679261571153463
+   },
+   "storage_heater": {
+    "homes": 114790,
+    "baseline": 0.22444463803467202,
+    "gas_x3": 0.22677062461886924,
+    "electricity_x3": 0.8989720358916282
+   },
+   "direct_or_other": {
+    "homes": 2987981,
+    "baseline": 0.22032168209904948,
+    "gas_x3": 0.22537559643116875,
+    "electricity_x3": 0.8613013268826006
+   }
+  },
+  "median_concentration": 0.15662135378754122,
+  "median_corr_electric_flats": -0.054340504333712486,
+  "corr_electric_flats_negative_systems": 52,
+  "median_corr_electric_d1": 0.20602458651639816,
+  "entrant_profile_mean": {
+   "gas_x3_entering_electric": 0.22392057392317913,
+   "gas_x3_entering_flat": 0.7267725793222677,
+   "gas_x3_entering_d1": 11172.988916766813,
+   "gas_x3_entering_surface_habitable_logement": 70.66557719282734,
+   "gas_x3_entering_built_after_1988": 0.21253395973159483,
+   "gas_x3_entering_label_efg": 0.2492539478456602,
+   "gas_x3_retained_electric": 0.3388423236735238,
+   "gas_x3_retained_flat": 0.6631443039637521,
+   "gas_x3_retained_d1": 10380.002027995737,
+   "gas_x3_retained_surface_habitable_logement": 73.57382314462168,
+   "gas_x3_retained_built_after_1988": 0.17351938435742273,
+   "gas_x3_retained_label_efg": 0.3155133790886928,
+   "gas_x3_exiting_electric": 0.6343622576782934,
+   "gas_x3_exiting_flat": 0.6291434953540231,
+   "gas_x3_exiting_d1": 11359.879462772687,
+   "gas_x3_exiting_surface_habitable_logement": 72.96584853626963,
+   "gas_x3_exiting_built_after_1988": 0.2142666703983541,
+   "gas_x3_exiting_label_efg": 0.2683012269197271,
+   "electricity_x3_entering_electric": 0.6668433341539008,
+   "electricity_x3_entering_flat": 0.668952675548218,
+   "electricity_x3_entering_d1": 12059.879159065635,
+   "electricity_x3_entering_surface_habitable_logement": 70.12188348243302,
+   "electricity_x3_entering_built_after_1988": 0.27125909528249964,
+   "electricity_x3_entering_label_efg": 0.23148687973293117,
+   "electricity_x3_retained_electric": 0.5199390281520139,
+   "electricity_x3_retained_flat": 0.6222773527517614,
+   "electricity_x3_retained_d1": 10780.601501584944,
+   "electricity_x3_retained_surface_habitable_logement": 74.20205418652195,
+   "electricity_x3_retained_built_after_1988": 0.19657286641452928,
+   "electricity_x3_retained_label_efg": 0.30359357597166103,
+   "electricity_x3_exiting_electric": 0.25253132926103433,
+   "electricity_x3_exiting_flat": 0.6995597172760697,
+   "electricity_x3_exiting_d1": 10527.86941418092,
+   "electricity_x3_exiting_surface_habitable_logement": 72.10408560723039,
+   "electricity_x3_exiting_built_after_1988": 0.17102485155004388,
+   "electricity_x3_exiting_label_efg": 0.30133820190299315
+  },
+  "corr_turnover_with_heating_mix": {
+   "gas_x3": 0.4642102013240821,
+   "electricity_x3": -0.19080196539600022
+  },
+  "corr_turnover_with_cost_share": {
+   "gas_x3": 0.5085672912742353,
+   "electricity_x3": -0.1887036772281443
+  },
+  "own_price_states": {
+   "baseline_apr_sep_2021": {
+    "rho": 1.0,
+    "mean_replaced": 0.0,
+    "q25": 0.0,
+    "q75": 0.0
+   },
+   "oct_2021_mar_2022": {
+    "rho": 0.7393774605786656,
+    "mean_replaced": 0.11180081653656293,
+    "q25": 0.07692307692307687,
+    "q75": 0.1428571428571429
+   },
+   "apr_sep_2022": {
+    "rho": 0.79561953086387,
+    "mean_replaced": 0.08851587972557572,
+    "q25": 0.05602372034956307,
+    "q75": 0.11784055727554182
+   },
+   "oct_dec_2022": {
+    "rho": 0.79561953086387,
+    "mean_replaced": 0.08851587972557572,
+    "q25": 0.05602372034956307,
+    "q75": 0.11784055727554182
+   },
+   "jan_jun_2023": {
+    "rho": 0.774972394534867,
+    "mean_replaced": 0.09890332057102315,
+    "q25": 0.06799029622063335,
+    "q75": 0.12966893039049235
+   },
+   "calendar_2021": {
+    "rho": 0.9369352378082764,
+    "mean_replaced": 0.031490653862221434,
+    "q25": 0.0,
+    "q75": 0.045454545454545414
+   },
+   "calendar_2024": {
+    "rho": 1.0099435546080757,
+    "mean_replaced": 0.005399600281131964,
+    "q25": 0.0,
+    "q75": 0.0013513513513513375
+   },
+   "calendar_2025": {
+    "rho": 0.7446825860054407,
+    "mean_replaced": 0.10920339642340172,
+    "q25": 0.07621082621082617,
+    "q75": 0.1357142857142857
+   },
+   "jan_jun_2026": {
+    "rho": 0.7278020871210961,
+    "mean_replaced": 0.11669599932058805,
+    "q25": 0.08333333333333337,
+    "q75": 0.15874363327674026
+   },
+   "jul_nov_2026": {
+    "rho": 0.5892806992850356,
+    "mean_replaced": 0.1896822720059013,
+    "q25": 0.125,
+    "q75": 0.2335106382978723
+   },
+   "november_2026": {
+    "rho": 0.5196762870734764,
+    "mean_replaced": 0.22614383371609367,
+    "q25": 0.16666666666666663,
+    "q75": 0.2763857782754759
+   }
+  },
+  "by_heating_mix": [
+   {
+    "group": "20-30%",
+    "systems": 8,
+    "share": 0.2526030006628553,
+    "electric_heating": 0.2526030006628553,
+    "electricity_cost_share": 0.3387934170243313,
+    "gas_x3": 0.2628521153787111,
+    "gas_x3_q25": 0.18647416413373863,
+    "gas_x3_q75": 0.28787878787878785,
+    "electricity_x3": 0.3603950472301536,
+    "electricity_x3_q25": 0.3100649350649351,
+    "electricity_x3_q75": 0.41098484848484845,
+    "rule_gas_x3": 0.24810772505714782,
+    "rule_electricity_x3": 0.33324281486370766
+   },
+   {
+    "group": "30-40%",
+    "systems": 25,
+    "share": 0.36613077428747315,
+    "electric_heating": 0.36613077428747315,
+    "electricity_cost_share": 0.4394799209038428,
+    "gas_x3": 0.2656790499982648,
+    "gas_x3_q25": 0.23076923076923073,
+    "gas_x3_q75": 0.3076923076923077,
+    "electricity_x3": 0.3325129719369398,
+    "electricity_x3_q25": 0.2857142857142857,
+    "electricity_x3_q75": 0.375,
+    "rule_gas_x3": 0.2879454629931516,
+    "rule_electricity_x3": 0.31638606960855215
+   },
+   {
+    "group": "40-50%",
+    "systems": 29,
+    "share": 0.44636011439007417,
+    "electric_heating": 0.44636011439007417,
+    "electricity_cost_share": 0.5163070781841999,
+    "gas_x3": 0.332471611129133,
+    "gas_x3_q25": 0.23893805309734517,
+    "gas_x3_q75": 0.40909090909090906,
+    "electricity_x3": 0.30471519520912943,
+    "electricity_x3_q25": 0.24137931034482762,
+    "electricity_x3_q75": 0.36363636363636365,
+    "rule_gas_x3": 0.3301437322058512,
+    "rule_electricity_x3": 0.32648578832934977
+   },
+   {
+    "group": "50-60%",
+    "systems": 14,
+    "share": 0.5412061079160738,
+    "electric_heating": 0.5412061079160738,
+    "electricity_cost_share": 0.6008569684083651,
+    "gas_x3": 0.3648943640092418,
+    "gas_x3_q25": 0.33372093023255817,
+    "gas_x3_q75": 0.46282327586206895,
+    "electricity_x3": 0.31176906639879487,
+    "electricity_x3_q25": 0.23218294051627386,
+    "electricity_x3_q75": 0.38823529411764707,
+    "rule_gas_x3": 0.3807180632631796,
+    "rule_electricity_x3": 0.3380286999307344
+   },
+   {
+    "group": "60%+",
+    "systems": 12,
+    "share": 0.6899899653340902,
+    "electric_heating": 0.6899899653340902,
+    "electricity_cost_share": 0.7516150200043636,
+    "gas_x3": 0.3714235917467193,
+    "gas_x3_q25": 0.33932135728542917,
+    "gas_x3_q75": 0.43058350100603626,
+    "electricity_x3": 0.3070154521276718,
+    "electricity_x3_q25": 0.2391645280866838,
+    "electricity_x3_q75": 0.356255178127589,
+    "rule_gas_x3": 0.36880783383350507,
+    "rule_electricity_x3": 0.3048097851790878
+   }
+  ],
+  "by_electricity_cost_share": [
+   {
+    "group": "<40%",
+    "systems": 11,
+    "share": 0.35157935266763635,
+    "electric_heating": 0.2786013673027272,
+    "electricity_cost_share": 0.35157935266763635,
+    "gas_x3": 0.25791562866810885,
+    "gas_x3_q25": 0.18145896656534954,
+    "gas_x3_q75": 0.30303030303030304,
+    "electricity_x3": 0.3535731610074906,
+    "electricity_x3_q25": 0.30194805194805197,
+    "electricity_x3_q75": 0.40824915824915825,
+    "rule_gas_x3": 0.2476577301562435,
+    "rule_electricity_x3": 0.326742920757596
+   },
+   {
+    "group": "40-50%",
+    "systems": 34,
+    "share": 0.45525591170219093,
+    "electric_heating": 0.3899299741292034,
+    "electricity_cost_share": 0.45525591170219093,
+    "gas_x3": 0.27111374293057855,
+    "gas_x3_q25": 0.21923076923076923,
+    "gas_x3_q75": 0.3057692307692308,
+    "electricity_x3": 0.32596997882356765,
+    "electricity_x3_q25": 0.257051282051282,
+    "electricity_x3_q75": 0.36363636363636365,
+    "rule_gas_x3": 0.2879768746536924,
+    "rule_electricity_x3": 0.32151929166301324
+   },
+   {
+    "group": "50-60%",
+    "systems": 25,
+    "share": 0.5560043350363458,
+    "electric_heating": 0.47920662364561634,
+    "electricity_cost_share": 0.5560043350363458,
+    "gas_x3": 0.3578510781310995,
+    "gas_x3_q25": 0.29230769230769227,
+    "gas_x3_q75": 0.4444444444444444,
+    "electricity_x3": 0.29042460088918526,
+    "electricity_x3_q25": 0.2222222222222222,
+    "electricity_x3_q75": 0.35526315789473684,
+    "rule_gas_x3": 0.362379451647621,
+    "rule_electricity_x3": 0.3214830885674063
+   },
+   {
+    "group": "60-70%",
+    "systems": 9,
+    "share": 0.6414029099700077,
+    "electric_heating": 0.5859776890535711,
+    "electricity_cost_share": 0.6414029099700077,
+    "gas_x3": 0.3480737502758982,
+    "gas_x3_q25": 0.33333333333333337,
+    "gas_x3_q75": 0.4137931034482759,
+    "electricity_x3": 0.36925815025882636,
+    "electricity_x3_q25": 0.33333333333333337,
+    "electricity_x3_q75": 0.4,
+    "rule_gas_x3": 0.397859738290707,
+    "rule_electricity_x3": 0.36435182345640293
+   },
+   {
+    "group": "70-80%",
+    "systems": 5,
+    "share": 0.7461559263688695,
+    "electric_heating": 0.6767414893242609,
+    "electricity_cost_share": 0.7461559263688695,
+    "gas_x3": 0.40598522842270646,
+    "gas_x3_q25": 0.3650793650793651,
+    "gas_x3_q75": 0.4117647058823529,
+    "electricity_x3": 0.27983696472601016,
+    "electricity_x3_q25": 0.23809523809523814,
+    "electricity_x3_q75": 0.33333333333333337,
+    "rule_gas_x3": 0.3448151114482578,
+    "rule_electricity_x3": 0.305004693931646
+   },
+   {
+    "group": "80%+",
+    "systems": 4,
+    "share": 0.8380100873001096,
+    "electric_heating": 0.7538488436672922,
+    "electricity_cost_share": 0.8380100873001096,
+    "gas_x3": 0.4470670174895527,
+    "gas_x3_q25": 0.42719780219780223,
+    "gas_x3_q75": 0.4524647887323944,
+    "electricity_x3": 0.2815676107929629,
+    "electricity_x3_q25": 0.25595238095238093,
+    "electricity_x3_q75": 0.32231852654387866,
+    "rule_gas_x3": 0.4084163094874589,
+    "rule_electricity_x3": 0.26667655050673067
+   }
+  ],
+  "certificates_by_year": {
+   "2021": 294244,
+   "2022": 1046264,
+   "2023": 1628621,
+   "2024": 1692045,
+   "2025": 1422272,
+   "2026": 1049464
+  }
+ },
+ "checks": {
+  "price_ratio_minus_20pct": {
+   "systems": 88,
+   "neighbourhoods": 13627,
+   "homes": 7132910,
+   "mean_replaced": {
+    "gas_x3": 0.26090574429894214,
+    "electricity_x3": 0.36156270446215655,
+    "rule_gas_x3": 0.28603742595621884,
+    "rule_electricity_x3": 0.35262366674643125
+   },
+   "pooled_replaced": {
+    "gas_x3": 0.26092020966802565,
+    "electricity_x3": 0.348573092603378
+   },
+   "systems_with_50_neighbourhoods": {
+    "systems": 61,
+    "gas_x3": 0.26371922582744556,
+    "electricity_x3": 0.35442561918220583
+   },
+   "median_replaced": {
+    "gas_x3": 0.25,
+    "electricity_x3": 0.34674085850556435
+   },
+   "quartiles": {
+    "gas_x3": [
+     0.18181818181818177,
+     0.33333333333333337
+    ],
+    "electricity_x3": [
+     0.2946678321678321,
+     0.425332383665717
+    ]
+   },
+   "electricity_x3_larger_share_of_systems": 0.6931818181818182,
+   "gas_x3_larger_share_of_systems": 0.14772727272727273,
+   "rule": {
+    "gas_x3": {
+     "pearson": 0.7142197528066634,
+     "mean_abs_error": 0.06193867540673193
+    },
+    "electricity_x3": {
+     "pearson": 0.5234082898103749,
+     "mean_abs_error": 0.05982459216327551
+    }
+   },
+   "median_electricity_cost_share": 0.45507187679990746,
+   "homes_at_high_burden": {
+    "gas": {
+     "homes": 3879549,
+     "baseline": 0.20421780985367113,
+     "gas_x3": 0.7742848459962743,
+     "electricity_x3": 0.31552456226226294
+    },
+    "electric": {
+     "homes": 3253361,
+     "baseline": 0.12999664039742284,
+     "gas_x3": 0.13586595523829048,
+     "electricity_x3": 0.7526222881506233
+    },
+    "all": {
+     "homes": 7132910,
+     "baseline": 0.1703651104528166,
+     "gas_x3": 0.4830983427521166,
+     "electricity_x3": 0.5148873320986807
+    }
+   }
+  },
+  "price_ratio_plus_20pct": {
+   "systems": 88,
+   "neighbourhoods": 13627,
+   "homes": 7132910,
+   "mean_replaced": {
+    "gas_x3": 0.35503782890541175,
+    "electricity_x3": 0.28149130734450734,
+    "rule_gas_x3": 0.3488439763703896,
+    "rule_electricity_x3": 0.2926222350767171
+   },
+   "pooled_replaced": {
+    "gas_x3": 0.34478741991846246,
+    "electricity_x3": 0.27810133954571925
+   },
+   "systems_with_50_neighbourhoods": {
+    "systems": 61,
+    "gas_x3": 0.3513439665135943,
+    "electricity_x3": 0.2780047030060406
+   },
+   "median_replaced": {
+    "gas_x3": 0.353393665158371,
+    "electricity_x3": 0.2857142857142857
+   },
+   "quartiles": {
+    "gas_x3": [
+     0.26858974358974363,
+     0.4450354609929078
+    ],
+    "electricity_x3": [
+     0.2222222222222222,
+     0.32657657657657657
+    ]
+   },
+   "electricity_x3_larger_share_of_systems": 0.2727272727272727,
+   "gas_x3_larger_share_of_systems": 0.625,
+   "rule": {
+    "gas_x3": {
+     "pearson": 0.6791837266119078,
+     "mean_abs_error": 0.0627873480928878
+    },
+    "electricity_x3": {
+     "pearson": 0.6000137725040455,
+     "mean_abs_error": 0.054764605098922996
+    }
+   },
+   "median_electricity_cost_share": 0.5560796995615198,
+   "homes_at_high_burden": {
+    "gas": {
+     "homes": 3879549,
+     "baseline": 0.23052731129314258,
+     "gas_x3": 0.7883192092689124,
+     "electricity_x3": 0.39315575083598636
+    },
+    "electric": {
+     "homes": 3253361,
+     "baseline": 0.3122414020454539,
+     "gas_x3": 0.3170093942848642,
+     "electricity_x3": 0.9185522295250973
+    },
+    "all": {
+     "homes": 7132910,
+     "baseline": 0.26779757490280964,
+     "gas_x3": 0.5733521101485929,
+     "electricity_x3": 0.6327920862593247
+    }
+   }
+  },
+  "pilot_placeholder_ratio_2.02": {
+   "systems": 88,
+   "neighbourhoods": 13627,
+   "homes": 7132910,
+   "mean_replaced": {
+    "gas_x3": 0.2654113018881173,
+    "electricity_x3": 0.35854341923691047,
+    "rule_gas_x3": 0.28917120431156823,
+    "rule_electricity_x3": 0.3507504559113724
+   },
+   "pooled_replaced": {
+    "gas_x3": 0.2644146767617938,
+    "electricity_x3": 0.34711706464764125
+   },
+   "systems_with_50_neighbourhoods": {
+    "systems": 61,
+    "gas_x3": 0.2683975529870572,
+    "electricity_x3": 0.35338173561169006
+   },
+   "median_replaced": {
+    "gas_x3": 0.2532051282051282,
+    "electricity_x3": 0.33333333333333337
+   },
+   "quartiles": {
+    "gas_x3": [
+     0.18434343434343436,
+     0.33333333333333337
+    ],
+    "electricity_x3": [
+     0.29807692307692313,
+     0.42028535980148884
+    ]
+   },
+   "electricity_x3_larger_share_of_systems": 0.6931818181818182,
+   "gas_x3_larger_share_of_systems": 0.1590909090909091,
+   "rule": {
+    "gas_x3": {
+     "pearson": 0.7023353494060498,
+     "mean_abs_error": 0.06312471013366533
+    },
+    "electricity_x3": {
+     "pearson": 0.5601472269273021,
+     "mean_abs_error": 0.05696086987361066
+    }
+   },
+   "median_electricity_cost_share": 0.45938317777827864,
+   "homes_at_high_burden": {
+    "gas": {
+     "homes": 3879549,
+     "baseline": 0.316368732551129,
+     "gas_x3": 0.8524127417903473,
+     "electricity_x3": 0.4526631832720762
+    },
+    "electric": {
+     "homes": 3253361,
+     "baseline": 0.2173622908739608,
+     "gas_x3": 0.22364625382796438,
+     "electricity_x3": 0.8585951574387226
+    },
+    "all": {
+     "homes": 7132910,
+     "baseline": 0.2712113288966214,
+     "gas_x3": 0.565628754603661,
+     "electricity_x3": 0.6378110757040254
+    }
+   }
+  },
+  "appliance_load": {
+   "systems": 88,
+   "neighbourhoods": 13627,
+   "homes": 7132910,
+   "mean_replaced": {
+    "gas_x3": 0.27611308879897706,
+    "electricity_x3": 0.2759583035433502,
+    "rule_gas_x3": 0.28889435427706506,
+    "rule_electricity_x3": 0.25799254717718817
+   },
+   "pooled_replaced": {
+    "gas_x3": 0.2743156668608037,
+    "electricity_x3": 0.26092020966802565
+   },
+   "systems_with_50_neighbourhoods": {
+    "systems": 61,
+    "gas_x3": 0.27429860284545804,
+    "electricity_x3": 0.2686880703681377
+   },
+   "median_replaced": {
+    "gas_x3": 0.2666666666666667,
+    "electricity_x3": 0.270979020979021
+   },
+   "quartiles": {
+    "gas_x3": [
+     0.20493900980626645,
+     0.33333333333333337
+    ],
+    "electricity_x3": [
+     0.22126436781609193,
+     0.33333333333333337
+    ]
+   },
+   "electricity_x3_larger_share_of_systems": 0.42045454545454547,
+   "gas_x3_larger_share_of_systems": 0.4659090909090909,
+   "rule": {
+    "gas_x3": {
+     "pearson": 0.7109318160255933,
+     "mean_abs_error": 0.05520238797554085
+    },
+    "electricity_x3": {
+     "pearson": 0.5790708242328217,
+     "mean_abs_error": 0.05474990721845652
+    }
+   },
+   "median_electricity_cost_share": 0.6575244249222814,
+   "homes_at_high_burden": {
+    "gas": {
+     "homes": 3879549,
+     "baseline": 0.4773557441857288,
+     "gas_x3": 0.9076243140633099,
+     "electricity_x3": 0.9861264801656069
+    },
+    "electric": {
+     "homes": 3253361,
+     "baseline": 0.46898146255518525,
+     "gas_x3": 0.4747115367768901,
+     "electricity_x3": 0.9995558439410812
+    },
+    "all": {
+     "homes": 7132910,
+     "baseline": 0.4735361864933106,
+     "gas_x3": 0.7101703231920773,
+     "electricity_x3": 0.9922516897030805
+    }
+   }
+  },
+  "census_weights": {
+   "systems": 88,
+   "neighbourhoods": 13627,
+   "homes": 7132910,
+   "mean_replaced": {
+    "gas_x3": 0.3012586077098145,
+    "electricity_x3": 0.3081855659430996,
+    "rule_gas_x3": 0.3213303428361224,
+    "rule_electricity_x3": 0.31158646928413547
+   },
+   "pooled_replaced": {
+    "gas_x3": 0.29586488060570765,
+    "electricity_x3": 0.31071636575422246
+   },
+   "systems_with_50_neighbourhoods": {
+    "systems": 61,
+    "gas_x3": 0.3001677541465443,
+    "electricity_x3": 0.30451743374141665
+   },
+   "median_replaced": {
+    "gas_x3": 0.29289215686274506,
+    "electricity_x3": 0.3076923076923077
+   },
+   "quartiles": {
+    "gas_x3": [
+     0.22133950120675785,
+     0.36363636363636365
+    ],
+    "electricity_x3": [
+     0.23076923076923073,
+     0.3578571428571428
+    ]
+   },
+   "electricity_x3_larger_share_of_systems": 0.4431818181818182,
+   "gas_x3_larger_share_of_systems": 0.3977272727272727,
+   "rule": {
+    "gas_x3": {
+     "pearson": 0.7549075531694383,
+     "mean_abs_error": 0.05731673385851191
+    },
+    "electricity_x3": {
+     "pearson": 0.592040772860452,
+     "mean_abs_error": 0.05682869290759358
+    }
+   },
+   "median_electricity_cost_share": 0.500976424156341,
+   "homes_at_high_burden": {
+    "gas": {
+     "homes": 3879549,
+     "baseline": 0.2241593515573986,
+     "gas_x3": 0.7876382418892018,
+     "electricity_x3": 0.36262411301696273
+    },
+    "electric": {
+     "homes": 3253361,
+     "baseline": 0.22534935793292823,
+     "gas_x3": 0.2306700530506105,
+     "electricity_x3": 0.8623944695612152
+    },
+    "all": {
+     "homes": 7132910,
+     "baseline": 0.22468881182700254,
+     "gas_x3": 0.5398307229653918,
+     "electricity_x3": 0.5849830458406654
+    }
+   }
+  },
+  "min_50_homes": {
+   "systems": 88,
+   "neighbourhoods": 13468,
+   "homes": 7126534,
+   "mean_replaced": {
+    "gas_x3": 0.32340047295586866,
+    "electricity_x3": 0.31941293502652784,
+    "rule_gas_x3": 0.3267681322970653,
+    "rule_electricity_x3": 0.326121421890216
+   },
+   "pooled_replaced": {
+    "gas_x3": 0.3172596295207292,
+    "electricity_x3": 0.3146133490149956
+   },
+   "systems_with_50_neighbourhoods": {
+    "systems": 60,
+    "gas_x3": 0.3284672415651553,
+    "electricity_x3": 0.3188491963324657
+   },
+   "median_replaced": {
+    "gas_x3": 0.32456140350877194,
+    "electricity_x3": 0.33333333333333337
+   },
+   "quartiles": {
+    "gas_x3": [
+     0.2388235294117647,
+     0.39545454545454545
+    ],
+    "electricity_x3": [
+     0.24946581196581197,
+     0.36778846153846156
+    ]
+   },
+   "electricity_x3_larger_share_of_systems": 0.4431818181818182,
+   "gas_x3_larger_share_of_systems": 0.4431818181818182,
+   "rule": {
+    "gas_x3": {
+     "pearson": 0.7057817383779037,
+     "mean_abs_error": 0.05646795626478084
+    },
+    "electricity_x3": {
+     "pearson": 0.385168685230283,
+     "mean_abs_error": 0.062067954374218456
+    }
+   },
+   "median_electricity_cost_share": 0.5113722275657504,
+   "homes_at_high_burden": {
+    "gas": {
+     "homes": 3875304,
+     "baseline": 0.21693240065811611,
+     "gas_x3": 0.781296125413645,
+     "electricity_x3": 0.35493938023958893
+    },
+    "electric": {
+     "homes": 3251230,
+     "baseline": 0.2165454304986113,
+     "gas_x3": 0.22180866933437499,
+     "electricity_x3": 0.8582521076638687
+    },
+    "all": {
+     "homes": 7126534,
+     "baseline": 0.21675585915958584,
+     "gas_x3": 0.5260496897931027,
+     "electricity_x3": 0.5845580754964474
+    }
+   }
+  },
+  "individual_heating_only": {
+   "systems": 88,
+   "neighbourhoods": 13297,
+   "homes": 5459716,
+   "mean_replaced": {
+    "gas_x3": 0.2993825699328582,
+    "electricity_x3": 0.2893340386279582,
+    "rule_gas_x3": 0.31976672250010973,
+    "rule_electricity_x3": 0.3086046727050063
+   },
+   "pooled_replaced": {
+    "gas_x3": 0.2920512057159869,
+    "electricity_x3": 0.27597499255730873
+   },
+   "systems_with_50_neighbourhoods": {
+    "systems": 61,
+    "gas_x3": 0.3043504880951663,
+    "electricity_x3": 0.28732344368188506
+   },
+   "median_replaced": {
+    "gas_x3": 0.28641975308641976,
+    "electricity_x3": 0.28174603174603174
+   },
+   "quartiles": {
+    "gas_x3": [
+     0.22296626984126983,
+     0.37006578947368424
+    ],
+    "electricity_x3": [
+     0.2222222222222222,
+     0.3431174089068826
+    ]
+   },
+   "electricity_x3_larger_share_of_systems": 0.4318181818181818,
+   "gas_x3_larger_share_of_systems": 0.4090909090909091,
+   "rule": {
+    "gas_x3": {
+     "pearson": 0.7719139955634833,
+     "mean_abs_error": 0.05639643748392728
+    },
+    "electricity_x3": {
+     "pearson": 0.563446310789975,
+     "mean_abs_error": 0.06702300197987991
+    }
+   },
+   "median_electricity_cost_share": 0.5847260095102452,
+   "homes_at_high_burden": {
+    "gas": {
+     "homes": 2383074,
+     "baseline": 0.25746829515155634,
+     "gas_x3": 0.8123004153458936,
+     "electricity_x3": 0.38092732328077095
+    },
+    "electric": {
+     "homes": 3076642,
+     "baseline": 0.21465935913245676,
+     "gas_x3": 0.21919579853619628,
+     "electricity_x3": 0.8619348627497122
+    },
+    "all": {
+     "homes": 5459716,
+     "baseline": 0.2333447380779513,
+     "gas_x3": 0.47807596585609946,
+     "electricity_x3": 0.6519831800774986
+    }
+   }
+  },
+  "geocoding_score_0.8": {
+   "systems": 80,
+   "neighbourhoods": 10706,
+   "homes": 1619195,
+   "mean_replaced": {
+    "gas_x3": 0.3076479132557359,
+    "electricity_x3": 0.3174853295552781,
+    "rule_gas_x3": 0.3288786939880691,
+    "rule_electricity_x3": 0.3077241535900407
+   },
+   "pooled_replaced": {
+    "gas_x3": 0.3239852398523985,
+    "electricity_x3": 0.3081180811808118
+   },
+   "systems_with_50_neighbourhoods": {
+    "systems": 54,
+    "gas_x3": 0.3201926757227834,
+    "electricity_x3": 0.30216414597147717
+   },
+   "median_replaced": {
+    "gas_x3": 0.3052351375332742,
+    "electricity_x3": 0.3207991706719442
+   },
+   "quartiles": {
+    "gas_x3": [
+     0.25,
+     0.3664772727272727
+    ],
+    "electricity_x3": [
+     0.2543604651162791,
+     0.375
+    ]
+   },
+   "electricity_x3_larger_share_of_systems": 0.45,
+   "gas_x3_larger_share_of_systems": 0.4125,
+   "rule": {
+    "gas_x3": {
+     "pearson": 0.7229995636064174,
+     "mean_abs_error": 0.06521061010492134
+    },
+    "electricity_x3": {
+     "pearson": 0.4965098368861137,
+     "mean_abs_error": 0.06049313418371864
+    }
+   },
+   "median_electricity_cost_share": 0.5258460945108474,
+   "homes_at_high_burden": {
+    "gas": {
+     "homes": 861701,
+     "baseline": 0.2077019755112272,
+     "gas_x3": 0.7758363980081258,
+     "electricity_x3": 0.33757881214017393
+    },
+    "electric": {
+     "homes": 757494,
+     "baseline": 0.19712499372932327,
+     "gas_x3": 0.20137189205459052,
+     "electricity_x3": 0.8530483409769583
+    },
+    "all": {
+     "homes": 1619195,
+     "baseline": 0.2027538375550814,
+     "gas_x3": 0.5070896340465478,
+     "electricity_x3": 0.5787264659290573
+    }
+   }
+  },
+  "without_building_derived_certificates": {
+   "systems": 88,
+   "neighbourhoods": 13498,
+   "homes": 5487391,
+   "mean_replaced": {
+    "gas_x3": 0.26725756610934626,
+    "electricity_x3": 0.3085750736477137,
+    "rule_gas_x3": 0.28836853861749456,
+    "rule_electricity_x3": 0.31372727976797354
+   },
+   "pooled_replaced": {
+    "gas_x3": 0.26784140969162995,
+    "electricity_x3": 0.31013215859030835
+   },
+   "systems_with_50_neighbourhoods": {
+    "systems": 61,
+    "gas_x3": 0.26847248443898686,
+    "electricity_x3": 0.31594461965596926
+   },
+   "median_replaced": {
+    "gas_x3": 0.25,
+    "electricity_x3": 0.293076522644456
+   },
+   "quartiles": {
+    "gas_x3": [
+     0.19867256637168138,
+     0.33333333333333337
+    ],
+    "electricity_x3": [
+     0.23985801217038544,
+     0.38110902255639095
+    ]
+   },
+   "electricity_x3_larger_share_of_systems": 0.5681818181818182,
+   "gas_x3_larger_share_of_systems": 0.26136363636363635,
+   "rule": {
+    "gas_x3": {
+     "pearson": 0.7428004419339618,
+     "mean_abs_error": 0.059943333751011664
+    },
+    "electricity_x3": {
+     "pearson": 0.6794537184852723,
+     "mean_abs_error": 0.061510343205209164
+    }
+   },
+   "median_electricity_cost_share": 0.5418293664722578,
+   "homes_at_high_burden": {
+    "gas": {
+     "homes": 2574401,
+     "baseline": 0.280737926997387,
+     "gas_x3": 0.8275179352400811,
+     "electricity_x3": 0.425451590486486
+    },
+    "electric": {
+     "homes": 2912990,
+     "baseline": 0.2243299839683624,
+     "gas_x3": 0.2294031218782076,
+     "electricity_x3": 0.8688055915056351
+    },
+    "all": {
+     "homes": 5487391,
+     "baseline": 0.25079368319115586,
+     "gas_x3": 0.5100077614297942,
+     "electricity_x3": 0.6608067476875623
+    }
+   }
+  },
+  "certificates_2023_onwards": {
+   "systems": 88,
+   "neighbourhoods": 13552,
+   "homes": 5790836,
+   "mean_replaced": {
+    "gas_x3": 0.3340577645553926,
+    "electricity_x3": 0.33949231493825127,
+    "rule_gas_x3": 0.338000312293843,
+    "rule_electricity_x3": 0.3372995760396881
+   },
+   "pooled_replaced": {
+    "gas_x3": 0.32261835184102866,
+    "electricity_x3": 0.33401519579193456
+   },
+   "systems_with_50_neighbourhoods": {
+    "systems": 61,
+    "gas_x3": 0.32793977111667727,
+    "electricity_x3": 0.3363130336776631
+   },
+   "median_replaced": {
+    "gas_x3": 0.33333333333333337,
+    "electricity_x3": 0.33333333333333337
+   },
+   "quartiles": {
+    "gas_x3": [
+     0.23739495798319332,
+     0.4218500797448166
+    ],
+    "electricity_x3": [
+     0.26225128960943256,
+     0.38988095238095233
+    ]
+   },
+   "electricity_x3_larger_share_of_systems": 0.4318181818181818,
+   "gas_x3_larger_share_of_systems": 0.42045454545454547,
+   "rule": {
+    "gas_x3": {
+     "pearson": 0.7555264892355227,
+     "mean_abs_error": 0.059192794829018805
+    },
+    "electricity_x3": {
+     "pearson": 0.6406187227758348,
+     "mean_abs_error": 0.05650578340105223
+    }
+   },
+   "median_electricity_cost_share": 0.49052757293865235,
+   "homes_at_high_burden": {
+    "gas": {
+     "homes": 3286673,
+     "baseline": 0.203786321304249,
+     "gas_x3": 0.7674341195488569,
+     "electricity_x3": 0.33980867582506685
+    },
+    "electric": {
+     "homes": 2504163,
+     "baseline": 0.19113691880280956,
+     "gas_x3": 0.19540341423461652,
+     "electricity_x3": 0.846335082820088
+    },
+    "all": {
+     "homes": 5790836,
+     "baseline": 0.19831627074225552,
+     "gas_x3": 0.5200677415143513,
+     "electricity_x3": 0.5588486705546487
+    }
+   }
+  }
+ }
+}

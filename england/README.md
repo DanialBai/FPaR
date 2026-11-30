@@ -1,54 +1,57 @@
-# Energy price shocks spread household burdens and shift hidden hotspots
+# Hardship maps from one energy crisis hold in the next only when the fuel repeats
 
 Yunfei Bai, Aaron Tesfa Tsion, Raúl Rosales, Barbara Shollock and Wei He
 
-This directory contains the England study of 17 price states across 296 local authorities and 33,755 neighbourhoods. The core sample contains 15,890,923 gas- or electricity-eligible properties. Local rankings use 32,398 assessable neighbourhoods. The public analysis starts from neighbourhood, authority and regional aggregates.
+This release accompanies the restated-baseline manuscript of 30 November 2026. It prices heating, hot water and lighting for 15,890,923 English homes at April–September 2021 regional tariffs, then applies the 2021–2022 and January–March 2027 price shocks to the same housing and income baseline. Coverage spans 296 authorities and 33,755 neighbourhoods. Local hotspot rankings use 32,398 assessable neighbourhoods. The cross-country analysis ranks neighbourhoods within 294 English authorities, 88 metropolitan French départements and 677 US counties with at least 20 eligible neighbourhoods apiece.
 
-## Reproduce the figures and Table 1
+## Reproduce the paper
 
-From the root of a full FPaR checkout, run the following commands in a Python 3.13 environment.
+From the repository root, use Python 3.13 and the pinned environment. The public reproduction runs offline from aggregate records.
 
 ```bash
 python -m pip install -r england/requirements.txt
 python england/reproduce.py --verify-only
-python england/reproduce.py
+python england/reproduce.py --recompute
 ```
 
-The first reproduction command verifies the release checksums and recalculates every cell of Table 1 from the neighbourhood aggregates and regional category totals. The second also writes Figures 1–7 and Supplementary Figures 1–5 as PDF and PNG, and Table 1 as CSV and LaTeX, to `outputs/england/`. Use `--output DIRECTORY` to select a different destination. Reproduction runs offline.
+`--verify-only` checks the release files, reconstructs English hotspot membership, reranks French and US neighbourhoods within every system, and checks the numerical rows of all 16 supplementary tables against the final manuscript. `--recompute` also recalculates the English scenario summaries, income and price sensitivities, authority outcomes and turnover curves before drawing the figures. Running without either flag redraws the figures with the archived English summaries and performs the same table and country checks.
 
-The submitted figures use Arial. Figures 1–6 and Supplementary Figures 1–5 used Matplotlib 3.10.6. Figure 7 used Matplotlib 3.9.4, which places some lettering slightly differently. To reproduce the original rendering of all twelve figures, install the repository's root `requirements.txt` in a second Python 3.9 environment and pass that interpreter to the England command. On the study platform these settings reproduce all 24 submitted PDF and PNG files byte for byte.
+The output directory defaults to `outputs/england/`. It contains Figures 1–5 and Supplementary Figures 1–4 as PDF and PNG, and the 16 supplementary tables as LaTeX in manuscript order. The paper's table layouts and captions are applied once the calculated rows agree. To include a table in LaTeX, load `booktabs`, `tabularx`, `array`, `graphicx` and `textcomp`, and input `supplementary-tables/table-values.tex` once. Use `--output DIRECTORY` for another destination.
+
+The original artwork uses Arial. Figure 5a was typeset separately with Matplotlib 3.9.4. For its original lettering, install the root `requirements.txt` in a second Python 3.9 environment, then pass that environment’s interpreter to the main Python 3.13 command. The figures use the same plotted data in both modes.
 
 ```bash
-python england/reproduce.py --figure-7-python /path/to/python3.9
+python england/reproduce.py --recompute --panel-a-python /path/to/python3.9
 ```
 
-## Figure and table data
+## Figures and tables
 
-| Figure or table | Principal public inputs under `england/data/` |
-| --- | --- |
-| Fig. 1 | `extension/price-surface-by-region.csv`, `extension/regional-tabulations.csv` and the regional tariff tables |
-| Fig. 2 | `extension/neighbourhood-extension.parquet` and the baseline fifths and burden transitions in `extension/regional-tabulations.csv` |
-| Fig. 3 | `primary/neighbourhood-aggregates.parquet` and official neighbourhood rates and household counts in `derived/official-rule-neighbourhoods.csv` |
-| Fig. 4 | Neighbourhood classifications, `derived/authority-outlines.gpkg`, the shared case-area boundaries and `derived/moran-by-authority.csv` |
-| Fig. 5 | `derived/regional-profiles.csv` and `derived/housing-profile-standard-deviations.csv`. The latter gives the across-neighbourhood standard deviations used to scale panel a. |
-| Fig. 6 | Primary and extension neighbourhood aggregates and `derived/electricity-transition-profiles.csv`. The latter gives the group means and whole-MSOA bootstrap intervals in panel d. |
-| Fig. 7 | Primary and extension aggregates, `extension/england-reference-tariff.csv`, `derived/assembled-systems-matched.csv`, `derived/other-systems.csv` and `derived/other-system-units.csv` |
-| Table 1 | Primary and extension neighbourhood aggregates, regional category totals and official neighbourhood household counts. The submitted values are in `derived/table-1-regions.csv`. |
-| Supplementary Figs. 1–5 | Neighbourhood exposure and prices, regional category totals, case-area boundaries, `derived/state-composition.csv` and the official-rule run in `official_rule/` |
+| Item | What to reproduce | Principal inputs under `data/` |
+| --- | --- | --- |
+| Figure 1 | Who crosses the high-burden threshold at the two gas-led shocks and under other price combinations | `extension/england-reference-tariff.csv`, `extension/regional-tabulations.csv`, `summaries/price_surface_england.csv` |
+| Figure 2 | Hotspots shared, new or dropped in 2027, geography and the comparison with the official fuel-poverty rule | `primary/neighbourhood-aggregates.parquet`, `derived/authority-summary.csv`, `derived/authority-outlines.gpkg`, `derived/official-rule-neighbourhoods.csv` |
+| Figure 3 | Turnover as the relative fuel price changes, neighbourhood membership and profiles | `summaries/turnover_2021_basis.csv`, primary neighbourhood data, `derived/electricity-transition-profiles.csv` |
+| Figure 4 | Burden thresholds, baseline components and regional housing profiles | `extension/neighbourhood-extension.parquet`, `derived/regional-profiles.csv`, `derived/housing-profile-standard-deviations.csv`, `summaries/v1_results.json` |
+| Figure 5 | Predicted and reranked turnover, observed price moves, and which heating groups the shocks reach in each country | `summaries/england_systems.csv`, `summaries/england_turnover_curve.csv`, `france/results/`, `us/results/` |
+| Supplementary Figures 1–4 | Six English case-area maps, the official-rule comparison, exposure distributions and the cross-country turnover gradients | Shared case-area boundaries, `official_rule/`, `extension/regional-tabulations.csv`, local system records |
+| Supplementary Tables 1–7 | Tariffs, 17 price states, changes in membership, sensitivity, hidden counts and fixed groups | `primary/`, `extension/`, `derived/` |
+| Supplementary Tables 8–12 | Income pairing, relative-price turnover, critical multipliers, housing profiles and block contributions | `sensitivity/`, `summaries/`, `derived/` |
+| Supplementary Tables 13–16 | Cross-country system results and cost-share groups, English sample coverage and baseline restatement | Country system records, English neighbourhoods and `sensitivity/national-restatement.csv` |
 
-The case-area LSOA boundaries and earlier regional prices have the same values as the inputs to the nationwide run and are shared with the six-authority study. [Case-area boundaries](../data/geography/study_lsoa.gpkg) · [Regional prices](../data/analysis/dynamic/regional_price_spine.csv)
+**How to read Figure 5a.** Each point is a local housing system. Its axes show predicted turnover and turnover calculated by reranking neighbourhoods for the same shock. Supplementary Table 13 reports their Pearson correlation across systems. Figure 2a uses “New” for the 320 English hotspots entering in 2027 and “Dropped” for the 306 leaving since the earlier crisis. The six named English case authorities appear in Supplementary Figure 1.
 
 ## Data sources
 
-- The primary and extension Parquet files contain aggregates by Lower layer Super Output Area (LSOA). The upstream calculation links Energy Performance Certificates to geography, required energy costs and small-area income distributions. The EPC certificate window closes on 30 June 2026. Official fuel-poverty rates and household counts refer to 2024. [EPC, ONS and DESNZ sources](../docs/third_party_data.md)
-- The national authority outlines use the ONS December 2021 LSOA BGC V5 boundaries in British National Grid coordinates. Contains OS data © Crown copyright and database right. Contains National Statistics data © Crown copyright and database right. [ONS source service](https://services1.arcgis.com/ESMARspQHYMw9BZ9/arcgis/rest/services/Lower_layer_Super_Output_Areas_December_2021_Boundaries_EW_BGC_V5/FeatureServer)
-- The October–December 2026 and January–March 2027 Direct Debit tariffs come from Ofgem's Annex 9 workbooks v1.11 and v1.12. The extracted regional unit rates and standing charges are in `data/tariffs/`. [Ofgem default tariff cap levels](https://www.ofgem.gov.uk/energy-regulation/domestic-and-non-domestic/energy-pricing-rules/energy-price-cap/energy-price-cap-default-tariff-levels)
-- The U.S. comparison uses 2020–2024 American Community Survey tract tables B25040, B25024 and B19080. The French comparison uses 2023 census housing tables and 2021 Filosofi income statistics for IRIS and undivided communes. Public unit and system tables identify statistical areas. The price responses use matches to English neighbourhoods. [U.S. Census Bureau](https://www2.census.gov/programs-surveys/acs/summary_file/2024/table-based-SF/) · [INSEE housing](https://www.insee.fr/fr/statistiques/9061333) · [INSEE income](https://www.insee.fr/fr/statistiques/8229323)
+- **England.** The upstream calculation combines Energy Performance Certificates through 30 June 2026, small-area incomes, 2024 official fuel-poverty rates, and Ofgem unit rates and standing charges. `data/tariffs/s0_multiregister.csv` contains the regional baseline inputs for off-peak electricity. The DESNZ metered gas comparison is in `data/sensitivity/metered-gas.json`. The shared case-area boundaries and English authority outlines use the ONS December 2021 LSOA BGC V5 geography. Contains OS data © Crown copyright and database right. Contains National Statistics data © Crown copyright and database right. [EPC, ONS and DESNZ source guide](../docs/third_party_data.md) · [Ofgem tariff cap levels](https://www.ofgem.gov.uk/energy-regulation/domestic-and-non-domestic/energy-pricing-rules/energy-price-cap/energy-price-cap-default-tariff-levels) · [ONS boundary service](https://services1.arcgis.com/ESMARspQHYMw9BZ9/arcgis/rest/services/Lower_layer_Super_Output_Areas_December_2021_Boundaries_EW_BGC_V5/FeatureServer)
+- **France.** Five-use required energy from existing-dwelling DPE certificates is priced at the French tariffs and paired with the 2021 Filosofi first income decile. IRIS statistical areas form the neighbourhoods. The public files contain 13,627 neighbourhoods in the 88 retained départements, system and group summaries, sample counts and the price assumptions. [ADEME certificates](https://data.ademe.fr/datasets/dpe03existant) · [IRIS geography](https://public.opendatasoft.com/explore/dataset/georef-france-iris) · [INSEE income](https://www.insee.fr/fr/statistiques/8229323) · [Regulated electricity tariffs](https://www.data.gouv.fr/datasets/historique-des-tarifs-reglementes-de-vente-delectricite-pour-les-consommateurs-residentiels) · [Regulated gas tariffs](https://www.data.gouv.fr/datasets/historique-des-tarifs-reglementes-de-vente-de-gaz-naturel-pour-les-consommateurs-residentiels) · [CRE gas reference price](https://www.cre.fr/documents/open-data/construction-du-prix-repere-de-vente-de-gaz-de-la-cre.html)
+- **United States.** The 2022 DOE LEAD Tool provides tract-level household counts, income and whole-bill electricity and gas spending. The primary comparison uses households below 30% of area median income, with 60,298 retained tracts across 677 counties. The alternative income definitions and state-level EIA price moves are included. [DOE LEAD data](https://data.openei.org/submissions/6219) · [EIA electricity sales and revenue](https://www.eia.gov/electricity/data/eia861m/) · [EIA residential gas prices](https://www.eia.gov/dnav/ng/ng_pri_sum_a_EPG0_PRS_DMcf_m.htm)
 
-## Upstream computation
+## Upstream calculations
 
-The public run reads the published Moran statistics, housing profiles, bootstrap intervals and assembled-system draws. The `code/` directory also contains the routines used to calculate them. Property-level linkage, required-cost reconstruction and detailed housing-category counts stay with the authorised study inputs. The two extra figure-profile files can be regenerated from the full extension with `code/export_figure_profiles.py`.
+The property-level English analysis ran on King's College London's CREATE HPC. The public entry point starts at the neighbourhood aggregates. The rating-price sensitivity uses the original, fixed rating-method burdens in `data/sensitivity/rating-price-burdens.parquet`. The income-pairing bounds and uprating use separate neighbourhood totals from the restated run. Detailed housing counts remain in the authorised environment. The public profile tables supply group means and whole-MSOA bootstrap intervals.
 
-On CREATE the study directory has `raw/`, `intermediate/`, `results/` and `code/` subdirectories. The original calculation used Python 3.9, pandas 2.2.3, NumPy 2.0.1, SciPy 1.13.1 and PyArrow 20. Set `FUEL_RISK_ROOT` to the run directory and `FUEL_RISK_PYTHON` to the cluster interpreter. With the provider inputs and shared modelling modules in place, `bash code/submit.sh` runs the primary analysis. `bash code/submit_extension.sh` runs the reference calculation, 296 authority calculations and the extension aggregation. `code/submit_extension_parallel.sh` runs the authority stage with 12 workers. `code/official_rule.py` computes the neighbourhood estimates for Supplementary Fig. 5. The data retrieval scripts accept a project path and verify the result digests. [Shared modelling modules](../code/upstream/scripts/) · [Income-fitting modules](../code/upstream/scratch/mqd_independent_v1/) · [Upstream input guide](../docs/upstream_pipeline.md)
+- In `code/`, `restate.py` reconstructs service costs and standing charges at regional 2021 tariffs. `build_panels.py` writes the restated panels for each authority and certificate window. `risk.py`, `extension.py`, `price_grid.py`, `profiles.py` and `official_rule.py` run on the authorised source inputs. `export_figure_profiles.py` exports the aggregate housing-profile statistics. `restated_analysis.py` and `restated_values.py` compare the original rating-price and restated runs using the full neighbourhood diagnostics. [Shared modelling modules](../code/upstream/scripts/) · [UK source preparation](../docs/upstream_pipeline.md)
+- In `code/france/`, `fetch_dpe_national.py` retrieves the certificate pages, `france_build.py` deduplicates dwellings and locates them in IRIS areas, and `france_analysis.py` constructs neighbourhood burdens and département rankings. `france_prices.py` builds the price inputs.
+- In `code/us/`, `fetch_lead.sh` retrieves the state tract files, `us_state_prices.py` prepares price moves, and `us_national.py` builds the tract inputs and analyses county rankings under three income definitions.
 
-For a full local analysis tree, `FUEL_RISK_ANALYSIS_ROOT` selects its original inputs, including the full England extension, ONS lookup and geographies. The supplementary table generator and the association model refit use those inputs. To rebuild the U.S. input from the Census Bureau Summary File, run `python -I england/code/build_acs5_tract_csv.py RAW_DIR OUT_CSV`. The original preparation script reads B25040, B19080, B19013, B25024 and B25003. `other_systems.py` reads the combined tract table and the two INSEE files. Leave `FUEL_RISK_ANALYSIS_ROOT` unset for the public reproduction command. The repository rights statement applies to both releases. [Rights and attribution](../RIGHTS.md)
+Source-specific licensing and attribution apply to the provider data. [Rights and attribution](../RIGHTS.md)

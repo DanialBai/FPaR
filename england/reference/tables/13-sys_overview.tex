@@ -1,0 +1,33 @@
+% SI table layout with unscaled type
+\begin{table}[htbp]
+\centering\small\setlength{\tabcolsep}{3pt}
+\caption{Housing systems in England, France and the United States under threefold single-fuel price stress.}
+\label{tab:sys-overview}
+\begin{tabularx}{\linewidth}{@{}>{\raggedright\arraybackslash}p{0.32\linewidth}>{\raggedleft\arraybackslash}X>{\raggedleft\arraybackslash}X>{\raggedleft\arraybackslash}X>{\raggedleft\arraybackslash}X@{}}
+\toprule
+ & \multicolumn{2}{c}{England} & \multicolumn{1}{c}{France} & \multicolumn{1}{c}{United States} \\
+\cmidrule(lr){2-3}
+Cost basis & \centering\arraybackslash Heating, hot water and lighting (required) & \centering\arraybackslash With appliance load (required) & \centering\arraybackslash Five certificate uses (required) & \centering\arraybackslash Whole bill (reported spending) \\
+\midrule
+Systems & 294 & 294 & 88 & 677 \\
+Neighbourhoods & 32,394 & 32,394 & 13,627 & 60,298 \\
+Homes (million) & 15.7 & 15.7 & 7.1 & 11.5 \\
+Electric heating (\%) & 13 & 13 & 46 & 44 \\
+Electricity share of cost (\%) & 21 & 52 & 51 & 76 \\
+\midrule
+\multicolumn{5}{@{}l}{\textbf{Gas-only tripling}} \\
+Turnover from reranking (\%) & 19.1 (12--23) & 20.2 (13--25) & 31.8 (24--39) & 13.1 (8--17) \\
+Mean predicted turnover (\%) & 21.7 & 21.9 & 32.4 & 12.2 \\
+Pearson $r$ & 0.67 & 0.72 & 0.71 & 0.51 \\
+Systems with more turnover than under electricity (\%) & 25 & 53 & 41 & 51 \\
+\midrule
+\multicolumn{5}{@{}l}{\textbf{Electricity-only tripling}} \\
+Turnover from reranking (\%) & 24.3 (16--31) & 17.6 (12--22) & 31.9 (25--36) & 8.9 (0--14) \\
+Mean predicted turnover (\%) & 22.9 & 17.6 & 32.3 & 8.3 \\
+Pearson $r$ & 0.77 & 0.71 & 0.38 & 0.49 \\
+Systems with more turnover than under gas (\%) & 61 & 30 & 49 & 19 \\
+\bottomrule
+\end{tabularx}
+\medskip
+\begin{minipage}{0.98\linewidth}\footnotesize\textit{Notes:} A system is a local authority (England), a d\'epartement (France) or a county (United States) with at least 20 neighbourhoods. Turnover is the share of a system's most exposed quarter of neighbourhoods that the stress replaces, relative to its ranking at baseline prices: mean across systems with the interquartile range in brackets. Homes are core properties in England, certificated homes in France and lower-income households in the United States. The electricity share of cost is the median across neighbourhoods. The rule is the bivariate-normal prediction of the Article Methods. Pearson $r$ compares predicted and reranked turnover across systems.\end{minipage}
+\end{table}

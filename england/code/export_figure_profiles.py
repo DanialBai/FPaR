@@ -1,4 +1,4 @@
-"""Export the results used by Figures 5a and 6d from an authorised England analysis run."""
+"""Export the results used by Figures 3c and 4c from an authorised English analysis run."""
 
 import argparse
 from pathlib import Path

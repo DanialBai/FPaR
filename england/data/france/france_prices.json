@@ -1,0 +1,231 @@
+{
+ "sources": {
+  "electricity": "CRE, regulated tariff, base option, 6 kVA, all taxes (Option_Base.csv)",
+  "gas": "CRE, regulated tariff B1, all taxes, six price levels (TRV_gaz_naturel_residentiel_B1_2013-2022.xlsx)",
+  "gas_from_july_2023": "CRE, gas reference price, heating customer, variable part, all taxes (OPEN_DATA_GRDF.xlsx)",
+  "gas_price_levels": "CRE, price level by commune (niveaux_prix_commune.csv)"
+ },
+ "units": "euros per kWh, all taxes; standing charges in euros a year",
+ "states": {
+  "baseline_apr_sep_2021": {
+   "window": [
+    "2021-04-01",
+    "2021-09-30"
+   ],
+   "gas_source": "regulated tariff B1",
+   "electricity": 0.1574,
+   "electricity_standing": 131.07999999999998,
+   "gas_by_level": {
+    "1": 0.06263497267759563,
+    "2": 0.06333497267759562,
+    "3": 0.06403497267759563,
+    "4": 0.06478524590163934,
+    "5": 0.06551803278688524,
+    "6": 0.06623497267759562
+   },
+   "gas_standing": 249.24284153005465,
+   "electricity_multiplier": 1.0,
+   "gas_multiplier": 1.0,
+   "rho": 1.0,
+   "price_ratio_electricity_to_gas": 2.4851988300561683
+  },
+  "oct_2021_mar_2022": {
+   "window": [
+    "2021-10-01",
+    "2022-03-31"
+   ],
+   "gas_source": "regulated tariff B1",
+   "electricity": 0.1617,
+   "electricity_standing": 137.16725274725275,
+   "gas_by_level": {
+    "1": 0.0873,
+    "2": 0.088,
+    "3": 0.0887,
+    "4": 0.0894,
+    "5": 0.09015054945054947,
+    "6": 0.0909
+   },
+   "gas_standing": 249.76,
+   "electricity_multiplier": 1.0273189326556544,
+   "gas_multiplier": 1.3894377194723175,
+   "rho": 0.7393774605786656,
+   "price_ratio_electricity_to_gas": 1.8375000000000001
+  },
+  "apr_sep_2022": {
+   "window": [
+    "2022-04-01",
+    "2022-09-30"
+   ],
+   "gas_source": "regulated tariff B1",
+   "electricity": 0.174,
+   "electricity_standing": 136.37666666666667,
+   "gas_by_level": {
+    "1": 0.08729999999999999,
+    "2": 0.088,
+    "3": 0.08870000000000001,
+    "4": 0.08940000000000001,
+    "5": 0.0901,
+    "6": 0.09090000000000001
+   },
+   "gas_standing": 249.80958505063785,
+   "electricity_multiplier": 1.1054637865311308,
+   "gas_multiplier": 1.3894377194723175,
+   "rho": 0.79561953086387,
+   "price_ratio_electricity_to_gas": 1.9772727272727273
+  },
+  "oct_dec_2022": {
+   "window": [
+    "2022-10-01",
+    "2022-12-31"
+   ],
+   "gas_source": "regulated tariff B1",
+   "electricity": 0.174,
+   "electricity_standing": 136.85,
+   "gas_by_level": {
+    "1": 0.08729999999999999,
+    "2": 0.088,
+    "3": 0.08870000000000001,
+    "4": 0.0894,
+    "5": 0.09010000000000001,
+    "6": 0.0909
+   },
+   "gas_standing": 249.858631133334,
+   "electricity_multiplier": 1.1054637865311308,
+   "gas_multiplier": 1.3894377194723175,
+   "rho": 0.79561953086387,
+   "price_ratio_electricity_to_gas": 1.9772727272727273
+  },
+  "jan_jun_2023": {
+   "window": [
+    "2023-01-01",
+    "2023-06-30"
+   ],
+   "gas_source": "regulated tariff B1",
+   "electricity": 0.20068508287292816,
+   "electricity_standing": 142.53508287292817,
+   "gas_by_level": {
+    "1": 0.1035,
+    "2": 0.1042,
+    "3": 0.105,
+    "4": 0.1057,
+    "5": 0.10640000000000001,
+    "6": 0.1071
+   },
+   "gas_standing": 249.858631133334,
+   "electricity_multiplier": 1.2750005265116147,
+   "gas_multiplier": 1.645220572375176,
+   "rho": 0.774972394534867,
+   "price_ratio_electricity_to_gas": 1.9259604882238788
+  },
+  "calendar_2021": {
+   "window": [
+    "2021-01-01",
+    "2021-12-31"
+   ],
+   "gas_source": "regulated tariff B1",
+   "electricity": 0.15698164383561644,
+   "electricity_standing": 131.9892876712329,
+   "gas_by_level": {
+    "1": 0.06670219178082192,
+    "2": 0.06741835616438356,
+    "3": 0.06811835616438357,
+    "4": 0.06884356164383561,
+    "5": 0.06959369863013698,
+    "6": 0.07030219178082192
+   },
+   "gas_standing": 249.24427397260274,
+   "electricity_multiplier": 0.9973420828184018,
+   "gas_multiplier": 1.0644728072683358,
+   "rho": 0.9369352378082764,
+   "price_ratio_electricity_to_gas": 2.3284703568395257
+  },
+  "calendar_2024": {
+   "window": [
+    "2024-01-01",
+    "2024-12-31"
+   ],
+   "gas_source": "reference price",
+   "electricity": 0.2495672131147541,
+   "electricity_standing": 151.6990710382514,
+   "gas_reference": 0.1011422131147541,
+   "gas_standing": 267.3575467317812,
+   "electricity_multiplier": 1.5855604391026308,
+   "gas_multiplier": 1.5699495599216258,
+   "rho": 1.0099435546080757,
+   "price_ratio_electricity_to_gas": 2.467488157804098
+  },
+  "calendar_2025": {
+   "window": [
+    "2025-01-01",
+    "2025-12-31"
+   ],
+   "gas_source": "reference price",
+   "electricity": 0.20316383561643833,
+   "electricity_standing": 172.7458904109589,
+   "gas_reference": 0.1116650410958904,
+   "gas_standing": 300.9364899571313,
+   "electricity_multiplier": 1.290748637969748,
+   "gas_multiplier": 1.733286989955634,
+   "rho": 0.7446825860054407,
+   "price_ratio_electricity_to_gas": 1.8194041180889813
+  },
+  "jan_jun_2026": {
+   "window": [
+    "2026-01-01",
+    "2026-06-30"
+   ],
+   "gas_source": "reference price",
+   "electricity": 0.19420552486187848,
+   "electricity_standing": 187.81292817679557,
+   "gas_reference": 0.10921701657458564,
+   "gas_standing": 343.8959999999999,
+   "electricity_multiplier": 1.2338343383855048,
+   "gas_multiplier": 1.6952882661632325,
+   "rho": 0.7278020871210961,
+   "price_ratio_electricity_to_gas": 1.778161782411014
+  },
+  "jul_nov_2026": {
+   "window": [
+    "2026-07-01",
+    "2026-11-30"
+   ],
+   "gas_source": "reference price",
+   "electricity": 0.1988640522875817,
+   "electricity_standing": 190.28117647058824,
+   "gas_reference": 0.1381262091503268,
+   "gas_standing": 360.7915990453461,
+   "electricity_multiplier": 1.2634310818779013,
+   "gas_multiplier": 2.1440225064401415,
+   "rho": 0.5892806992850356,
+   "price_ratio_electricity_to_gas": 1.4397271416545727
+  },
+  "november_2026": {
+   "window": [
+    "2026-11-01",
+    "2026-11-30"
+   ],
+   "gas_source": "reference price",
+   "electricity": 0.2001,
+   "electricity_standing": 190.81,
+   "gas_reference": 0.1576,
+   "gas_standing": 360.79159904534606,
+   "electricity_multiplier": 1.2712833545108004,
+   "gas_multiplier": 2.4462985634190684,
+   "rho": 0.5196762870734764,
+   "price_ratio_electricity_to_gas": 1.2696700507614214
+  }
+ },
+ "baseline_gas_mean_of_levels": 0.06442386156648451,
+ "reference_price_months": [
+  "2023-06-01",
+  "2026-11-01"
+ ],
+ "gas_price_level_communes": {
+  "1": 2981,
+  "2": 2040,
+  "3": 1607,
+  "4": 1008,
+  "5": 652,
+  "6": 1475
+ }
+}

@@ -1,0 +1,715 @@
+{
+ "checks": {
+  "identity_S0_max_abs": 1.1102230246251565e-16,
+  "identity_gas3_max_abs": 2.220446049250313e-16,
+  "identity_elec3_max_abs": 4.440892098500626e-16,
+  "reference_hidden": 4302,
+  "reference_hidden_recomputed": 4302,
+  "elec3_entry_published": 0.41271703425621775,
+  "gas3_entry_published": 0.14858281665190434,
+  "S7_entry_published": 0.07414272474513438,
+  "assessable": 32398,
+  "top_quarter": 8205
+ },
+ "states": {
+  "S0": {
+   "gas": 1.0,
+   "electricity": 1.0,
+   "rho": 1.0
+  },
+  "S1": {
+   "gas": 1.2180570394319274,
+   "electricity": 1.0979900218939802,
+   "rho": 0.9014274260966108
+  },
+  "S2": {
+   "gas": 2.2056880277220725,
+   "electricity": 1.5068664689565516,
+   "rho": 0.683172982768905
+  },
+  "S3": {
+   "gas": 4.42151677939996,
+   "electricity": 2.755500801776712,
+   "rho": 0.623202611062048
+  },
+  "S4": {
+   "gas": 3.095621098802608,
+   "electricity": 1.8098522719855121,
+   "rho": 0.5846491589960949
+  },
+  "S6a": {
+   "gas": 1.7710301481550592,
+   "electricity": 1.4613165476078096,
+   "rho": 0.8251223442639367
+  },
+  "S6b": {
+   "gas": 1.7207032031050133,
+   "electricity": 1.302993651722783,
+   "rho": 0.7572448574347554
+  },
+  "S6c": {
+   "gas": 2.1956080965205587,
+   "electricity": 1.3791657553901655,
+   "rho": 0.6281475084628116
+  },
+  "S6d": {
+   "gas": 2.387374303300439,
+   "electricity": 1.3914445820851478,
+   "rho": 0.582834698422253
+  },
+  "S7": {
+   "gas": 3.283284662706396,
+   "electricity": 1.7298845618151766,
+   "rho": 0.5268762046326013
+  }
+ },
+ "S7_unit_vs_full_hidden_jaccard": 0.9524881783382121,
+ "s7_vs_reference": {
+  "same": 3996,
+  "new": 320,
+  "dropped": 306,
+  "hidden_S7": 4316
+ },
+ "turnover": {
+  "2022_unmitigated_S3": {
+   "rho": 0.623202611062048,
+   "new_vs_2027": 0.03360370799536501,
+   "new_vs_reference": 0.05121668597914253,
+   "top_quarter_new_vs_2027": 0.033272394881170016
+  },
+  "2027_cap_S7": {
+   "rho": 0.5268762046326013,
+   "new_vs_2027": 0.0,
+   "new_vs_reference": 0.07416762342135476,
+   "top_quarter_new_vs_2027": 0.0
+  },
+  "2027_electricity_plus50": {
+   "rho": 0.7903143069489019,
+   "new_vs_2027": 0.08937368050668543,
+   "new_vs_reference": 0.06966924700914849,
+   "top_quarter_new_vs_2027": 0.08165752589884218
+  },
+  "electricity_catches_gas": {
+   "rho": 1.0,
+   "new_vs_2027": 0.14596126594237127,
+   "new_vs_reference": 0.11903637222484648,
+   "top_quarter_new_vs_2027": 0.1295551492992078
+  },
+  "gas_at_mid2026_electricity_2027": {
+   "rho": 1.0053358177596203,
+   "new_vs_2027": 0.14013799666904592,
+   "new_vs_reference": 0.11301451344277896,
+   "top_quarter_new_vs_2027": 0.12504570383912247
+  },
+  "gas_at_2021_electricity_2027": {
+   "rho": 1.7298845618151766,
+   "new_vs_2027": 0.2972908175497483,
+   "new_vs_reference": 0.2658834811795732,
+   "top_quarter_new_vs_2027": 0.2420475319926874
+  },
+  "rho_1.5": {
+   "rho": 1.5,
+   "new_vs_2027": 0.2498796340876264,
+   "new_vs_reference": 0.22002888781896968,
+   "top_quarter_new_vs_2027": 0.2092626447288239
+  },
+  "rho_2": {
+   "rho": 2.0,
+   "new_vs_2027": 0.342775529635801,
+   "new_vs_reference": 0.31087836229469173,
+   "top_quarter_new_vs_2027": 0.274466788543571
+  },
+  "electricity_only_x3": {
+   "rho": 3.0,
+   "new_vs_2027": 0.4441576724542468,
+   "new_vs_reference": 0.41271703425621775,
+   "top_quarter_new_vs_2027": 0.3497867154174284
+  }
+ },
+ "area_reach": {
+  "S0": 0.04824371874807087,
+  "S7_unit": 0.9453052657571455,
+  "S7_full": 0.9670967343663189,
+  "S7_electricity_follows_gas": 0.9795975060188901,
+  "gas_2021_electricity_2027": 0.10432742761898883,
+  "gas_2021_electricity_x3": 0.25662077906043584
+ },
+ "primary_like_for_like": {
+  "hidden_share_2027": 0.5307739183424741,
+  "jaccard_2027_with_primary": 1.0,
+  "rank_rho_2027_with_primary": 1.0,
+  "area_reach_S0": 0.04824371874807087,
+  "area_reach_2027": 0.9453052657571455,
+  "area_reach_gas3": 0.8338169022779184,
+  "area_reach_elec3": 0.25662077906043584,
+  "new_vs_2027__2021": 0.130958112662494,
+  "new_vs_2027__electricity_catches_gas": 0.14596126594237127,
+  "new_vs_2027__gas_2021_electricity_2027": 0.2972908175497483,
+  "new_vs_2027__gas_x3": 0.09255978742249779,
+  "new_vs_2027__electricity_x3": 0.4441576724542468
+ },
+ "rating_prices": {
+  "hidden_share_2027": 0.543327239488117,
+  "jaccard_2027_with_primary": 0.8204916339599256,
+  "rank_rho_2027_with_primary": 0.9559191143622694,
+  "area_reach_S0": 0.040558059139453054,
+  "area_reach_2027": 0.968794370022841,
+  "area_reach_gas3": 0.9136983764429903,
+  "area_reach_elec3": 0.15102784122476695,
+  "new_vs_2027__2021": 0.07629107981220658,
+  "new_vs_2027__electricity_catches_gas": 0.07629107981220658,
+  "new_vs_2027__gas_2021_electricity_2027": 0.19825708061002179,
+  "new_vs_2027__gas_x3": 0.049857236986602244,
+  "new_vs_2027__electricity_x3": 0.36529126213592233
+ },
+ "appliance_cost_s0_gbp": 471.8469709672492,
+ "with_appliance_load": {
+  "hidden_share_2027": 0.4976234003656307,
+  "jaccard_2027_with_primary": 0.7656413475622516,
+  "rank_rho_2027_with_primary": 0.970852595878066,
+  "area_reach_S0": 0.28875239212297055,
+  "area_reach_2027": 0.9996913389715415,
+  "area_reach_gas3": 0.9824989196864004,
+  "area_reach_elec3": 0.9999382677943083,
+  "new_vs_2027__2021": 0.1499223200414293,
+  "new_vs_2027__electricity_catches_gas": 0.15382639958911146,
+  "new_vs_2027__gas_2021_electricity_2027": 0.2846696265343432,
+  "new_vs_2027__gas_x3": 0.11155378486055777,
+  "new_vs_2027__electricity_x3": 0.37854144805876183
+ },
+ "rating_with_appliance_load": {
+  "hidden_share_2027": 0.5101767215112736,
+  "jaccard_2027_with_primary": 0.7129963898916968,
+  "rank_rho_2027_with_primary": 0.9379750694898106,
+  "area_reach_S0": 0.2558182603864436,
+  "area_reach_2027": 0.999567874560158,
+  "area_reach_gas3": 0.9889190690783382,
+  "area_reach_elec3": 0.9999074016914624,
+  "new_vs_2027__2021": 0.10752688172043011,
+  "new_vs_2027__electricity_catches_gas": 0.10752688172043011,
+  "new_vs_2027__gas_2021_electricity_2027": 0.22664543524416136,
+  "new_vs_2027__gas_x3": 0.08531242794558451,
+  "new_vs_2027__electricity_x3": 0.3360984747123361
+ },
+ "electricity_share_of_cost": {
+  "primary_median": 0.2050220485464777,
+  "with_appliances_median": 0.5192818360871462,
+  "rating_median": 0.1549531955766965,
+  "fixed_share_median": 0.1143319105951503
+ },
+ "turnover_sensitivity": {
+  "2022_unmitigated_S3": {
+   "primary": 0.03360370799536501,
+   "rating": 0.017249205628688154,
+   "appliances": 0.04041656335234317,
+   "rating_appliances": 0.026954832442933462
+  },
+  "2027_cap_S7": {
+   "primary": 0.0,
+   "rating": 0.0,
+   "appliances": 0.0,
+   "rating_appliances": 0.0
+  },
+  "2027_electricity_plus50": {
+   "primary": 0.08937368050668543,
+   "rating": 0.04490740740740741,
+   "appliances": 0.0945602440264362,
+   "rating_appliances": 0.0645241654210264
+  },
+  "electricity_catches_gas": {
+   "primary": 0.14596126594237127,
+   "rating": 0.07629107981220658,
+   "appliances": 0.15382639958911146,
+   "rating_appliances": 0.10752688172043011
+  },
+  "gas_at_mid2026_electricity_2027": {
+   "primary": 0.14013799666904592,
+   "rating": 0.07746478873239436,
+   "appliances": 0.15428276573787408,
+   "rating_appliances": 0.10917478216299334
+  },
+  "gas_at_2021_electricity_2027": {
+   "primary": 0.2972908175497483,
+   "rating": 0.19825708061002179,
+   "appliances": 0.2846696265343432,
+   "rating_appliances": 0.22664543524416136
+  },
+  "rho_1.5": {
+   "primary": 0.2498796340876264,
+   "rating": 0.1620448517000241,
+   "appliances": 0.2519623233908948,
+   "rating_appliances": 0.19642857142857142
+  },
+  "rho_2": {
+   "primary": 0.342775529635801,
+   "rating": 0.24040796503156872,
+   "appliances": 0.3108957569408067,
+   "rating_appliances": 0.2597713374102632
+  },
+  "electricity_only_x3": {
+   "primary": 0.4441576724542468,
+   "rating": 0.36529126213592233,
+   "appliances": 0.37854144805876183,
+   "rating_appliances": 0.3360984747123361
+  }
+ },
+ "uprating_property": {
+  "1.00": 0.7379052179662566,
+  "1.05": 0.7078452900438823,
+  "1.10": 0.6774366095663543,
+  "1.15": 0.6468660127545769,
+  "1.20": 0.6162733907904532,
+  "1.25": 0.585852627943638
+ },
+ "income_pairing_2027": {
+  "income_q25": {
+   "hidden": 4387,
+   "jaccard_with_p10": 0.7326299024487358,
+   "replaced": 0.14735866543095455,
+   "rank_rho": 0.9555042898049125
+  },
+  "income_q50": {
+   "hidden": 4484,
+   "jaccard_with_p10": 0.5608371763036538,
+   "replaced": 0.2673772011121409,
+   "rank_rho": 0.8432060849384846
+  },
+  "mean_probability": {
+   "hidden": 4401,
+   "jaccard_with_p10": 0.654393623078383,
+   "replaced": 0.20111214087117701,
+   "rank_rho": 0.9361722635333706,
+   "hidden_share": 0.5363802559414991
+  },
+  "rank_matched": {
+   "hidden": 4288,
+   "jaccard_with_p10": 0.5801652892561984,
+   "replaced": 0.2680722891566265,
+   "rank_rho": 0.8760856280326639,
+   "hidden_share": 0.5226081657525898,
+   "reach_S7": 0.09731253496099629,
+   "reach_S0": 0.005576642716096479
+  },
+  "rank_reversed": {
+   "hidden": 4390,
+   "jaccard_with_p10": 0.6862289366647298,
+   "replaced": 0.17910101946246526,
+   "rank_rho": 0.9457442315286225,
+   "hidden_share": 0.5350396099939062,
+   "reach_S7": 0.312246872003596,
+   "reach_S0": 0.09028254683507056
+  }
+ },
+ "by_fuel": {
+  "electricity": {
+   "properties": 2177292.0,
+   "mean_cost_s0": 1057.826521128424,
+   "reach_S0": 0.27916375019978945,
+   "probability_S0": 0.09531835724225193,
+   "reach_S3": 0.882127431690375,
+   "probability_S3": 0.4259060655914037,
+   "reach_S6c": 0.5269876525518855,
+   "probability_S6c": 0.1793483854524532,
+   "reach_S7": 0.664952151571769,
+   "probability_S7": 0.24553846102374338,
+   "reach_gas_3x": 0.2798535979556256,
+   "probability_gas_3x": 0.09560382265704181,
+   "reach_electricity_3x": 0.8924338122769018,
+   "probability_electricity_3x": 0.45195927723754575
+  },
+  "mains_gas": {
+   "properties": 13713631.0,
+   "mean_cost_s0": 725.1584562662129,
+   "reach_S0": 0.07881588763763586,
+   "probability_S0": 0.038145425329354846,
+   "reach_S3": 0.8665484728296977,
+   "probability_S3": 0.40460717598742746,
+   "reach_S6c": 0.5126947049982605,
+   "probability_S6c": 0.15449606628227877,
+   "reach_S7": 0.7494878635716536,
+   "probability_S7": 0.27426541976732965,
+   "reach_gas_3x": 0.6254098568059765,
+   "probability_gas_3x": 0.20950574362097452,
+   "reach_electricity_3x": 0.14356759344042436,
+   "probability_electricity_3x": 0.057048234365754194
+  }
+ },
+ "by_electric_system": {
+  "direct_or_other": {
+   "properties": 1067594.0,
+   "mean_cost_s0": 944.1867268316383,
+   "reach_S0": 0.24355513425515693,
+   "probability_S0": 0.0851112254173253,
+   "reach_S3": 0.8686897828200608,
+   "probability_S3": 0.3851691917882824,
+   "reach_S6c": 0.49136188476143555,
+   "probability_S6c": 0.1603943209223982,
+   "reach_S7": 0.6346288945048398,
+   "probability_S7": 0.2190472921957092,
+   "reach_gas_3x": 0.2443578738734013,
+   "probability_gas_3x": 0.08544064558913812,
+   "reach_electricity_3x": 0.8786561183371207,
+   "probability_electricity_3x": 0.4084607189310087
+  },
+  "heat_pump": {
+   "properties": 237943.0,
+   "mean_cost_s0": 945.511946555469,
+   "reach_S0": 0.17398284463085698,
+   "probability_S0": 0.06777567090876456,
+   "reach_S3": 0.7335076047624851,
+   "probability_S3": 0.3192781028600566,
+   "reach_S6c": 0.3499241414960726,
+   "probability_S6c": 0.12822667905150645,
+   "reach_S7": 0.4756181102196745,
+   "probability_S7": 0.17686582355721214,
+   "reach_gas_3x": 0.17424341123714504,
+   "probability_gas_3x": 0.06782934299463579,
+   "reach_electricity_3x": 0.7517052403306674,
+   "probability_electricity_3x": 0.3417492995666826
+  },
+  "not_electric": {
+   "properties": 13713631.0,
+   "mean_cost_s0": 725.1584562662129,
+   "reach_S0": 0.07881588763763586,
+   "probability_S0": 0.038145425329354846,
+   "reach_S3": 0.8665484728296977,
+   "probability_S3": 0.40460717598742746,
+   "reach_S6c": 0.5126947049982605,
+   "probability_S6c": 0.15449606628227877,
+   "reach_S7": 0.7494878635716536,
+   "probability_S7": 0.27426541976732965,
+   "reach_gas_3x": 0.6254098568059765,
+   "probability_gas_3x": 0.20950574362097452,
+   "reach_electricity_3x": 0.14356759344042436,
+   "probability_electricity_3x": 0.057048234365754194
+  },
+  "storage": {
+   "properties": 871755.0,
+   "mean_cost_s0": 1227.6513335701027,
+   "reach_S0": 0.3514806338936972,
+   "probability_S0": 0.11533620871170117,
+   "reach_S3": 0.939149187558431,
+   "probability_S3": 0.5048982358538677,
+   "reach_S6c": 0.6189456900161169,
+   "probability_S6c": 0.21651398559705812,
+   "reach_S7": 0.7537656795774043,
+   "probability_S7": 0.29672484512305475,
+   "reach_gas_3x": 0.3521493997740191,
+   "probability_gas_3x": 0.11563111228881157,
+   "reach_electricity_3x": 0.9477181088723322,
+   "probability_electricity_3x": 0.5353112426104399
+  }
+ },
+ "national": {
+  "S0": {
+   "reach": 0.1062665145378906,
+   "reach20": 0.016354934197340205,
+   "probability": 0.045978964468050276
+  },
+  "S3": {
+   "reach": 0.8686830211184083,
+   "reach20": 0.4440571513687405,
+   "probability": 0.407525439573729
+  },
+  "S4": {
+   "reach": 0.704174641082837,
+   "reach20": 0.212257525884431,
+   "probability": 0.2495387895619502
+  },
+  "S6c": {
+   "reach": 0.5146530506755335,
+   "reach20": 0.09923822549514588,
+   "probability": 0.1579012023911547
+  },
+  "S7": {
+   "reach": 0.7379052179662566,
+   "reach20": 0.24007944661238367,
+   "probability": 0.2703294006036385
+  }
+ },
+ "sample_electric_share": 0.13701482286460012,
+ "reweighted": {
+  "S0": {
+   "reach_sample": 0.1062665145378906,
+   "reach_fuel_reweighted": 0.09684719526822969,
+   "probability_fuel_reweighted": 0.043290989201515584,
+   "reach_household_weighted": 0.10793925721759096
+  },
+  "S3": {
+   "reach_sample": 0.8686830211184083,
+   "reach_fuel_reweighted": 0.8679505791271587,
+   "probability_fuel_reweighted": 0.40652407605178537,
+   "reach_household_weighted": 0.877461993778444
+  },
+  "S7": {
+   "reach_sample": 0.7379052179662566,
+   "reach_fuel_reweighted": 0.7418796494916641,
+   "probability_fuel_reweighted": 0.2716799934804069,
+   "reach_household_weighted": 0.7484009306935091
+  },
+  "gas_3x": {
+   "reach_sample": 0.5780635272098418,
+   "reach_fuel_reweighted": 0.594309793509445,
+   "probability_fuel_reweighted": 0.1992545707342206
+  },
+  "electricity_3x": {
+   "reach_sample": 0.24617336576358717,
+   "reach_fuel_reweighted": 0.21096555313570733,
+   "probability_fuel_reweighted": 0.09259022822421543
+  }
+ },
+ "surface_standing_increments": [
+  0,
+  100
+ ],
+ "surface_marks": {
+  "S7_unit_rates": 0.6878830190518173,
+  "gas_x3": 0.5780635272098418,
+  "electricity_x3": 0.24617336576358717,
+  "both_x3": 0.7190329976427423,
+  "2027_then_electricity_follows": 0.755928243601788,
+  "gas_2021_electricity_2027": 0.16978718876746035
+ },
+ "hidden_breakdown": {
+  "crisis_exposure_vs_published": {
+   "high": 8205,
+   "hidden": 4302,
+   "hidden_share": 0.5243144424131627
+  },
+  "crisis_exposure_vs_rule": {
+   "high": 8205,
+   "hidden": 2636,
+   "hidden_share": 0.32126751980499696
+  },
+  "2021_exposure_vs_published": {
+   "high": 8205,
+   "hidden": 4154,
+   "hidden_share": 0.5062766605728215
+  },
+  "2021_exposure_vs_rule": {
+   "high": 8205,
+   "hidden": 2644,
+   "hidden_share": 0.32224253503961
+  },
+  "2027_exposure_vs_published": {
+   "high": 8205,
+   "hidden": 4316,
+   "hidden_share": 0.5260207190737355
+  },
+  "2027_exposure_vs_rule": {
+   "high": 8205,
+   "hidden": 2705,
+   "hidden_share": 0.32967702620353445
+  },
+  "hidden_under_both": 2204,
+  "hidden_published_only": 2098,
+  "hidden_rule_only": 432,
+  "rule_vs_published_top_quarter_jaccard": 0.4281984334203655,
+  "profiles": {
+   "hidden_both": {
+    "n": 2204,
+    "low_band_share": 0.5798557496652723,
+    "income_p10": 14177.667344870622,
+    "income_mean": 41209.4282986025,
+    "floor_area": 118.7085165615385,
+    "electric_heating": 0.10905947369431362,
+    "p90_S0": 0.0743640308835837
+   },
+   "hidden_published_only": {
+    "n": 2098,
+    "low_band_share": 0.629119494332979,
+    "income_p10": 12246.215287513212,
+    "income_mean": 36125.14531206383,
+    "floor_area": 102.7683588896965,
+    "electric_heating": 0.11833388769323407,
+    "p90_S0": 0.08149574505801899
+   },
+   "other": {
+    "n": 24193,
+    "low_band_share": 0.4954602074221681,
+    "income_p10": 14538.942145562845,
+    "income_mean": 34895.15779647922,
+    "floor_area": 85.80733962751356,
+    "electric_heating": 0.10447389662293674,
+    "p90_S0": 0.05197642381323053
+   },
+   "visible": {
+    "n": 3903,
+    "low_band_share": 0.618272377386603,
+    "income_p10": 10662.571830478497,
+    "income_mean": 29943.86828788913,
+    "floor_area": 90.87894455553861,
+    "electric_heating": 0.15261400617237852,
+    "p90_S0": 0.09229954932212538
+   }
+  },
+  "areas_at_10pct": {
+   "hidden": {
+    "S0": 0.11738726173872617,
+    "S1": 0.22780102278010228,
+    "S2": 0.9934913993491399,
+    "S3": 1.0,
+    "S6c": 0.995118549511855,
+    "S7": 1.0
+   },
+   "visible": {
+    "S0": 0.25672559569561876,
+    "S1": 0.38970023059185244,
+    "S2": 0.9984627209838586,
+    "S3": 1.0,
+    "S6c": 0.9989751473225724,
+    "S7": 1.0
+   },
+   "comparison": {
+    "S0": 0.0022623296968478208,
+    "S1": 0.006686441104016892,
+    "S2": 0.49992458901010506,
+    "S3": 0.9917550651048213,
+    "S6c": 0.5336584384897692,
+    "S7": 0.9483183349253431
+   }
+  }
+ },
+ "rule_validation": {
+  "authorities": 294,
+  "electricity_x3": {
+   "mean_predicted": 0.22866479565951098,
+   "mean_observed": 0.2431351434023701,
+   "pearson": 0.7748681683649594,
+   "spearman": 0.7420566116129813,
+   "mean_abs_error": 0.05436855997927402,
+   "r2_about_identity": 0.5654385851263224
+  },
+  "gas_x3": {
+   "mean_predicted": 0.2170810159631045,
+   "mean_observed": 0.1906380433369824,
+   "pearson": 0.6731479860905043,
+   "spearman": 0.6527737176922765,
+   "mean_abs_error": 0.0665537807280842,
+   "r2_about_identity": 0.3679481346553216
+  },
+  "cap_2027": {
+   "mean_predicted": 0.13212976249691258,
+   "mean_observed": 0.1261080695029478,
+   "pearson": 0.5837241216414617,
+   "spearman": 0.5359801728997257,
+   "mean_abs_error": 0.045883085261446306,
+   "r2_about_identity": 0.3220959097064573
+  },
+  "pooled": {
+   "pearson": 0.7459982694347433,
+   "mean_abs_error": 0.05560180865626818,
+   "r2_about_identity": 0.5531175233464125,
+   "n": 882
+  },
+  "median_top_quarter_size": 22.0
+ },
+ "baseline_split_approx": {
+  "income": 0.5832323534124816,
+  "floor_area": 0.18486018028733364,
+  "cost_per_m2": 0.23190746630018494
+ },
+ "turnover_2021": {
+  "gas_only_x3": {
+   "rho": 0.3333333333333333,
+   "mean": 0.1906380433369824,
+   "q25": 0.11928571428571427,
+   "q75": 0.23461012311901505,
+   "pooled": 0.18003412969283278,
+   "rating": 0.12648960876432622,
+   "appliances": 0.20201191158775372,
+   "rating_appliances": 0.16471201040952463
+  },
+  "2022_unmitigated_S3": {
+   "rho": 0.623202611062048,
+   "mean": 0.09843693805428674,
+   "q25": 0.05581761006289308,
+   "q75": 0.13333333333333333,
+   "pooled": 0.09275962944904924,
+   "rating": 0.07397878483634743,
+   "appliances": 0.0979516912753169,
+   "rating_appliances": 0.08746977504763902
+  },
+  "2027_cap_S7": {
+   "rho": 0.5268762046326013,
+   "mean": 0.1261080695029478,
+   "q25": 0.07407407407407407,
+   "q75": 0.16666666666666666,
+   "pooled": 0.11872257435397367,
+   "rating": 0.09037754044792727,
+   "appliances": 0.13027177831420608,
+   "rating_appliances": 0.11267035903554853
+  },
+  "2027_electricity_plus50": {
+   "rho": 0.7903143069489019,
+   "mean": 0.05038868155365627,
+   "q25": 0.020555555555555556,
+   "q75": 0.06976744186046512,
+   "pooled": 0.04729400292540224,
+   "rating": 0.04043659443834687,
+   "appliances": 0.051301456467378145,
+   "rating_appliances": 0.050933112519368204
+  },
+  "electricity_catches_gas": {
+   "rho": 1.0,
+   "mean": 0.030494958273984827,
+   "q25": 0.0,
+   "q75": 0.05263157894736842,
+   "pooled": 0.03132618235007314,
+   "rating": 0.0,
+   "appliances": 0.025881320814462084,
+   "rating_appliances": 0.0
+  },
+  "gas_at_mid2026_electricity_2027": {
+   "rho": 1.0053358177596203,
+   "mean": 0.02035369352032922,
+   "q25": 0.0,
+   "q75": 0.03686868686868687,
+   "pooled": 0.020721599219892736,
+   "rating": 0.0011098258807152647,
+   "appliances": 0.017347983820001835,
+   "rating_appliances": 0.002206665507063965
+  },
+  "gas_at_2021_electricity_2027": {
+   "rho": 1.7298845618151766,
+   "mean": 0.13396970993320742,
+   "q25": 0.07692307692307693,
+   "q75": 0.1762125902992776,
+   "pooled": 0.13213066796684544,
+   "rating": 0.11768773807448918,
+   "appliances": 0.10770537649950249,
+   "rating_appliances": 0.10313739021341323
+  },
+  "rho_1.5": {
+   "rho": 1.5,
+   "mean": 0.10002800456067057,
+   "q25": 0.05555555555555555,
+   "q75": 0.14223057644110276,
+   "pooled": 0.09824475865431496,
+   "rating": 0.08695742616858375,
+   "appliances": 0.08354795823350272,
+   "rating_appliances": 0.07876434081064533
+  },
+  "rho_2": {
+   "rho": 2.0,
+   "mean": 0.1663890220391588,
+   "q25": 0.1111111111111111,
+   "q75": 0.21428571428571427,
+   "pooled": 0.16479765967820575,
+   "rating": 0.15233485169971742,
+   "appliances": 0.12620390846159407,
+   "rating_appliances": 0.12738641880878102
+  },
+  "electricity_only_x3": {
+   "rho": 3.0,
+   "mean": 0.2431351434023701,
+   "q25": 0.1648009950248756,
+   "q75": 0.31025641025641026,
+   "pooled": 0.24049244271087275,
+   "rating": 0.2445498170759738,
+   "appliances": 0.17607455657894497,
+   "rating_appliances": 0.18401342468562787
+  }
+ },
+ "turnover_2021_authorities": 294
+}

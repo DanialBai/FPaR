@@ -25,7 +25,7 @@ import pandas as pd
 import pyarrow.parquet as pq
 from scipy.stats import rankdata
 
-from risk import STATES, costs, fpar90, income_cdf
+from risk import STATES, costs, energy_fixed, fpar90, income_cdf
 
 TAU = .10
 CRISIS = ("S1", "S2", "S3")
@@ -120,19 +120,19 @@ def reference_terms(core, reference):
 
 
 def extra_costs(core, terms):
-    c0 = core.structural_required_cost_index_s0.to_numpy(float)
+    c0, fixed = energy_fixed(core)
     gas = core.weight_mains_gas.to_numpy(float)
     elec = core.weight_electricity.to_numpy(float)
     meters = core.gas_meter_exposure_flag.to_numpy(float) + core.electricity_meter_exposure_flag.to_numpy(float)
-    values = {"common_3x": 3 * c0, "fixed_100": c0 + 100 * meters}
+    values = {"common_3x": 3 * c0 + fixed, "fixed_100": c0 + fixed + 100 * meters}
     for state in SUPPLEMENT:
         g, e, fees = terms[state]
-        values[state] = np.maximum(0, c0 * (gas * g + elec * e) + fees)
+        values[state] = np.maximum(0, c0 * (gas * g + elec * e) + fixed + fees)
     for base in ("S6c", "S7"):
         g, e, fees = terms[base]
-        values[base + "_gas_150"] = np.maximum(0, c0 * (gas * g * 1.5 + elec * e) + fees)
-        values[base + "_electricity_150"] = np.maximum(0, c0 * (gas * g + elec * e * 1.5) + fees)
-        values[base + "_both_150"] = np.maximum(0, c0 * 1.5 * (gas * g + elec * e) + fees)
+        values[base + "_gas_150"] = np.maximum(0, c0 * (gas * g * 1.5 + elec * e) + fixed + fees)
+        values[base + "_electricity_150"] = np.maximum(0, c0 * (gas * g + elec * e * 1.5) + fixed + fees)
+        values[base + "_both_150"] = np.maximum(0, c0 * 1.5 * (gas * g + elec * e) + fixed + fees)
     return np.column_stack([values[s] for s in EXTRA])
 
 
@@ -194,7 +194,7 @@ def reference(root):
     usable = set(scope.index[scope.income_status.eq("calibrated")])
     columns = ["lsoa21cd", "primary_property_id", "core_scenario_eligible", "structural_required_cost_index_s0",
                "weight_mains_gas", "weight_electricity", "gas_meter_exposure_flag", "electricity_meter_exposure_flag",
-               "ofgem_region"]
+               "ofgem_region", "energy_cost_s0", "fixed_cost_s0"]
     b0, b3, regions = [], [], []
     for lad in lad_list(root):
         core = core_panel(root, lad, columns)
@@ -330,6 +330,7 @@ def analyse(root, lad):
         core[column] = pd.to_numeric(core[column], errors="coerce").astype(float)
 
     c0 = core.structural_required_cost_index_s0.to_numpy(float)
+    energy, fixed = energy_fixed(core)
     gas = core.weight_mains_gas.to_numpy(float)
     elec = core.weight_electricity.to_numpy(float)
     q10 = core.lsoa21cd.map(scope.income_p10).to_numpy(float)
@@ -337,11 +338,12 @@ def analyse(root, lad):
     common = reference_terms(core, reference_tariff)
     v = costs(core, prices)
     g6, e6, f6 = actual["S6c"]
-    if not np.allclose(v[:, STATES.index("S6c")], np.maximum(0, c0 * (gas * g6 + elec * e6) + f6), rtol=1e-12, atol=1e-9):
+    if not np.allclose(v[:, STATES.index("S6c")], np.maximum(0, energy * (gas * g6 + elec * e6) + fixed + f6), rtol=1e-12, atol=1e-9):
         raise ValueError("Tariff terms do not reproduce the primary repricing")
     vx = extra_costs(core, actual)
     values = np.column_stack([v, vx])
-    v_common = np.column_stack([np.maximum(0, c0 * (gas * common[s][0] + elec * common[s][1]) + common[s][2]) for s in CRISIS])
+    v_common = np.column_stack([np.maximum(0, energy * (gas * common[s][0] + elec * common[s][1]) + fixed + common[s][2])
+                                for s in CRISIS])
     burden = values / q10[:, None]
     path_cols = [ALL_STATES.index(s) for s in PATH]
     monotone_violations = int((np.diff(burden[:, path_cols], axis=1) < -1e-12).any(axis=1).sum())
@@ -350,7 +352,7 @@ def analyse(root, lad):
         g = np.mean([np.broadcast_to(terms[s][0], c0.shape) for s in CRISIS], axis=0)
         e = np.mean([np.broadcast_to(terms[s][1], c0.shape) for s in CRISIS], axis=0)
         fees = np.mean([terms[s][2] for s in CRISIS], axis=0)
-        return c0 * gas * (g - 1), c0 * elec * (e - 1), fees
+        return energy * gas * (g - 1), energy * elec * (e - 1), fees
 
     inc_actual, inc_common = increments(actual), increments(common)
     probability = np.empty_like(values)
@@ -381,14 +383,14 @@ def analyse(root, lad):
     band6 = np.searchsorted(BANDS, burden[:, STATES.index("S6c")], side="right")
     band7 = np.searchsorted(BANDS, burden[:, ALL_STATES.index("S7")], side="right")
 
-    frame = pd.DataFrame({"lsoa21cd": core.lsoa21cd.to_numpy(), "n": 1, "c0": c0, "c0_gas": c0 * gas, "c0_electricity": c0 * elec,
+    frame = pd.DataFrame({"lsoa21cd": core.lsoa21cd.to_numpy(), "n": 1, "c0": c0, "c0_gas": energy * gas, "c0_electricity": energy * elec, "c0_fixed": fixed,
                           "weight_gas": gas, "weight_electricity": elec,
                           "gas_meter": core.gas_meter_exposure_flag.to_numpy(float),
                           "electricity_meter": core.electricity_meter_exposure_flag.to_numpy(float),
                           "floor_area": core.total_floor_area.to_numpy(float),
                           "energy_efficiency_score": core.current_energy_efficiency.to_numpy(float),
                           "energy_consumption": core.energy_consumption_current.to_numpy(float),
-                          "burden_gas_s0": burden[:, 0] * gas, "burden_electricity_s0": burden[:, 0] * elec,
+                          "burden_gas_s0": energy * gas / q10, "burden_electricity_s0": energy * elec / q10, "burden_fixed_s0": fixed / q10,
                           "fpar90": ref, "fpar90_common": ref_common,
                           "increment_gas_actual": inc_actual[0], "increment_electricity_actual": inc_actual[1],
                           "increment_standing_actual": inc_actual[2],
@@ -494,10 +496,10 @@ def analyse(root, lad):
         for region, count in core.ofgem_region[use].value_counts().items():
             tab.append({"table": "tariff_region", "rural_urban": name, "row": region, "column": "properties", "value": int(count)})
     pd.DataFrame(tab).assign(ladcd=lad).to_parquet(out / "tabulations.parquet", index=False)
-    gas_b, elec_b = burden[:, 0] * gas, burden[:, 0] * elec
+    gas_b, elec_b = energy * gas / q10, energy * elec / q10
     meters = core.gas_meter_exposure_flag.to_numpy(float) + core.electricity_meter_exposure_flag.to_numpy(float)
-    surfaces = np.stack([grid_counts(gas_b, elec_b, np.zeros(len(core)), is_rural, 2),
-                         grid_counts(gas_b, elec_b, 100 * meters / q10, is_rural, 2)])
+    surfaces = np.stack([grid_counts(gas_b, elec_b, fixed / q10, is_rural, 2),
+                         grid_counts(gas_b, elec_b, fixed / q10 + 100 * meters / q10, is_rural, 2)])
     np.save(out / "price-surface.npy", surfaces)
     # The surface and the single-state counts use different floating-point routes to the same
     # inequality, so an exact tie can fall on either side. Record the gaps; reject real drift.

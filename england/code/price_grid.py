@@ -16,7 +16,8 @@ class PriceGrid:
     def add(self, data, areas):
         support = areas.set_index("lsoa21cd")
         q10 = data.lsoa21cd.map(support.income_p10).to_numpy(float)
-        c0 = data.structural_required_cost_index_s0.to_numpy(float)
+        c0 = (data.energy_cost_s0 if "energy_cost_s0" in data else data.structural_required_cost_index_s0).to_numpy(float)
+        fixed = data.fixed_cost_s0.to_numpy(float) / q10 if "fixed_cost_s0" in data else np.zeros(len(data))
         gas = c0 * data.weight_mains_gas.to_numpy(float) / q10
         elec = c0 * data.weight_electricity.to_numpy(float) / q10
         rural = data.lsoa21cd.map(support.rural_urban).eq("Rural").to_numpy(dtype=np.int64)
@@ -32,7 +33,7 @@ class PriceGrid:
         for row, mg in enumerate(GRID):
             # For each home, locate the first grid price at which the burden reaches
             # 10%. Monotonicity gives every subsequent grid cell by a cumulative sum.
-            remainder = .1 - gas * mg
+            remainder = .1 - fixed - gas * mg
             threshold = np.divide(remainder, elec, out=np.full(total, np.inf), where=elec > 0)
             threshold[(elec == 0) & (remainder <= 0)] = -np.inf
             index = np.searchsorted(GRID, threshold, side="left")

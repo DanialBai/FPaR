@@ -1,4 +1,4 @@
-# England figure and table reproduction, tested with Python 3.13.9.
+# Restated manuscript reproduction, tested with Python 3.13.9.
 numpy==2.3.5
 pandas==2.3.3
 scipy==1.16.3
@@ -9,3 +9,4 @@ pyproj==3.7.2
 pyogrio==0.12.1
 pyarrow==21.0.0
 pillow==12.0.0
+PyMuPDF==1.28.2

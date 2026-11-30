@@ -1,15 +1,7 @@
-"""Supplementary figures and tables for the England manuscript, written from the verified aggregates.
-
-    python scripts/england_fuel_risk/national_si.py --paper "<writing repo>/paper1_england"
-
-Figures go to `<paper>/figures_rebuild/fig_s0N_*.pdf`; tables and their numeric macros go to
-`<paper>/si/generated/`. The narrative of the Supplementary Information lives in `<paper>/si/`.
-"""
+"""Numerical rows and figures for the restated Supplementary Information."""
 
 from __future__ import annotations
 
-import argparse
-import json
 import re
 from pathlib import Path
 
@@ -102,32 +94,14 @@ def jaccard(x, y):
 # ---------------------------------------------------------------------------------------------
 
 def build_tables(out: Path) -> dict:
-    if na.PUBLIC_DATA:
-        raise ValueError("Generating all supplementary tables requires the full analysis tree. For the public figures run python england/reproduce.py.")
     frame = na.neighbourhoods()
     a = frame[frame.assessable].copy()
     core = frame[frame.core_properties.gt(0)]
     lad = na.authorities(frame)
-    manifest = json.loads((na.RESULTS / "manifest.json").read_text())
     tabs = pd.read_csv(na.EXTENSION / "regional-tabulations.csv")
     n = frame.core_properties.sum()
-    macros = {}
     scopes = [("England", frame)] + [(nv.REGION_TABLE[r], frame[frame.region.eq(r)]) for r in na.REGIONS] + [
         ("Urban", frame[frame.rural_urban.eq("Urban")]), ("Rural", frame[frame.rural_urban.eq("Rural")])]
-
-    # S2 sample accounting
-    acc = manifest["cohort_accounting"]
-    years = manifest["certificate_years"]
-    rows = [row("English certificate events in the release, to 30 June 2026", c(sum(y["retained"] for y in years)), "--"),
-            row("Certificate events in the analysis window", c(manifest["common_window_source_certificates"]), c(sum(y["retained"] for y in years))),
-            row("Latest properties selected", c(acc["primary_selected"]), c(acc["archive_selected"])),
-            row("Coverage sample", c(acc["primary_coverage_properties"]), c(acc["archive_coverage_properties"])),
-            row("Cost-eligible gas/electricity properties", c(acc["primary_cost_eligible"]), c(acc["archive_cost_eligible"])),
-            row("Core properties with a calibrated income distribution", c(n), c(frame.core_properties_full_archive.sum()))]
-    (out / "table_sample.tex").write_text(table(
-        "Certificate events, latest selected properties and analytical samples in England.", "tab:supp-sample", "lrr",
-        row("Stage", "From 1 April 2012 (primary)", "From 2008 (sensitivity)"), rows,
-        "Both windows close on 30 June 2026 and use the November 2026 bulk release. The coverage sample retains the latest certificate of each property after exclusion and geography checks. Cost-eligible properties have every positive-cost service supplied by mains gas or electricity and a regional tariff. Six LSOAs with complex boundary changes and twenty others in their calibration MSOAs have no calibrated income distribution."), encoding="utf-8")
 
     # S3 coverage by region
     rows = []
@@ -157,30 +131,6 @@ def build_tables(out: Path) -> dict:
             "\\shortstack{Electricity\\\\standing (p/day)}", "\\shortstack{Gas\\\\ratio}", "\\shortstack{Electricity\\\\ratio}"), rows,
         "Direct Debit, single-register electricity, including value-added tax at 5\\%, except that electricity carries none in S6d and S7. The reference tariff is the mean of the regional components weighted by each Ofgem region's core properties; the primary analysis applies each property's own regional tariff. Ratios are to the matching S0 component.", sep="2.6pt"), encoding="utf-8")
 
-    # S5 method composition and electric systems by region
-    rows = []
-    for name, g in scopes[:10]:
-        w = g.core_properties.sum()
-        s = lambda col: p(g[col].sum() / w) if col in g else "0.0"
-        electric = g["n__price_carrier__electricity"].sum()
-        rows.append(row(name, s("n__method__rdsap_2012_inferred"), s("n__method__rdsap_10_inferred"), s("n__method__sap_2012_inferred"),
-                        s("n__method__sap_10_inferred"), s("n__transition_flag__True"), p(electric / w),
-                        p(g["n__electric_system__storage"].sum() / electric), p(g["n__electric_system__direct_or_other"].sum() / electric),
-                        p(g["n__electric_system__heat_pump"].sum() / electric)))
-    rows.insert(1, r"\midrule")
-    (out / "table_methods.tex").write_text(table(
-        "Inferred assessment method and electric heating systems in the core sample (\\% of core properties unless stated).",
-        "tab:supp-methods", "lrrrrrrrrr",
-        row("Scope", "\\shortstack{RdSAP\\\\2012}", "\\shortstack{RdSAP\\\\10}", "\\shortstack{SAP\\\\2012}", "\\shortstack{SAP\\\\10.2}",
-            "\\shortstack{Transition\\\\window}", "\\shortstack{Electric\\\\main fuel}", "\\shortstack{Storage\\\\(\\% of electric)}",
-            "\\shortstack{Direct or other\\\\(\\% of electric)}", "\\shortstack{Heat pump\\\\(\\% of electric)}"), rows,
-        "Method families are inferred from report type and lodgement date. The transition window contains Full SAP certificates lodged from 15 June 2022 to 15 June 2023. Electric systems are classified from the main-heating description of properties whose main fuel is electricity."), encoding="utf-8")
-    macros["CoreHeatPumps"] = c(frame["n__electric_system__heat_pump"].sum())
-    macros["CoreHeatPumpShare"] = p(frame["n__electric_system__heat_pump"].sum() / n)
-    macros["CoreElectricShare"] = p(frame["n__price_carrier__electricity"].sum() / n)
-    macros["ElectricHeatPumpShare"] = p(frame["n__electric_system__heat_pump"].sum() / frame["n__price_carrier__electricity"].sum())
-    macros["TransitionWindowProperties"] = c(frame["n__transition_flag__True"].sum())
-
     # price states
     rows = []
     for s in ALL_STATES:
@@ -197,9 +147,9 @@ def build_tables(out: Path) -> dict:
     # S9 critical multipliers by region
     rows = []
     for name, g in [("England", core)] + [(nv.REGION_TABLE[r], core[core.region.eq(r)]) for r in na.REGIONS]:
-        e = 1 + (.1 - g.p90_S0) / (g.electricity_share_s0 * g.p90_S0)
-        gas = 1 + (.1 - g.p90_S0) / ((1 - g.electricity_share_s0) * g.p90_S0)
-        common = .1 / g.p90_S0
+        e = 1 + (.1 - g.p90_S0) / g.burden_electricity_s0
+        gas = 1 + (.1 - g.p90_S0) / g.burden_gas_s0
+        common = (.1 - g.burden_fixed_s0.fillna(0)) / (g.burden_gas_s0 + g.burden_electricity_s0)
         q = lambda s: f"{s.median():.2f} ({s.quantile(.25):.2f}--{s.quantile(.75):.2f})"
         rows.append(row(name, c(len(g)), p((g.p90_S0 >= .1).mean()), q(gas), q(e), q(common), p(g.electricity_share_s0.median())))
     rows.insert(1, r"\midrule")
@@ -223,7 +173,6 @@ def build_tables(out: Path) -> dict:
         rows.append(row(key, "--", c(len(ga)), c(ga.reference_high.sum()), c(ga.reference_hidden.sum()),
                         p(ga.reference_hidden.sum() / ga.reference_high.sum()), c(ga.visible.sum()), "--", "--", c(ga.mirror.sum()), c(ga.comparison.sum())))
     rows.insert(11, r"\midrule")
-    macros["LondonHiddenShare"] = p(lad[lad.region.eq("London")].hidden.sum() / lad[lad.region.eq("London")].high.sum())
     (out / "table_hidden.tex").write_text(table(
         "Reference groups and agreement between the two local upper quarters.", "tab:supp-hidden", "lrrrrrrrrrr",
         row("Scope", "LADs", "Assessable", "High", "Hidden", "(\\%)", "Visible", "\\shortstack{Expected\\\\overlap}", "$\\kappa$", "Mirror", "Comparison"), rows,
@@ -262,7 +211,7 @@ def build_tables(out: Path) -> dict:
     stats = pd.read_csv(na.DERIVED / "regional-profiles.csv")
     def cell(region, group, variable, scale, digits):
         s = stats[(stats.region.eq(region)) & (stats.group.eq(group)) & (stats.variable.eq(variable))].iloc[0]
-        return f"{scale * s['mean']:,.{digits}f} ({scale * s['low']:,.{digits}f}--{scale * s['high']:,.{digits}f})"
+        return rf"\SIestimate{{{scale * s['mean']:,.{digits}f}}}{{{scale * s['low']:,.{digits}f}--{scale * s['high']:,.{digits}f}}}"
     def profile_table(variables, name, caption, label, notes):
         rows = []
         for region in na.REGIONS:
@@ -279,20 +228,6 @@ def build_tables(out: Path) -> dict:
                   "table_profiles_housing.tex", "Income and housing profiles of the reference groups by region.", "tab:supp-profiles-housing",
                   "Equal-LSOA means with 95\\% intervals from 1,000 whole-MSOA bootstrap draws within local authorities. Groups are assigned within each neighbourhood's own authority. Article Fig.~5b gives the cost increments of the same groups.")
 
-    # S15 income benchmark
-    rows = []
-    for name, g in [("England", a)] + [(nv.REGION_TABLE[r], a[a.region.eq(r)]) for r in na.REGIONS]:
-        cells = []
-        for group in ("hidden", "visible", "comparison"):
-            sub = g[g.group.eq(group)]
-            cells += [c(len(sub)), p((sub.income_mean > 34500).mean())]
-        rows.append(row(name, *cells, p((g.income_mean > 34500).mean())))
-    rows.insert(1, r"\midrule")
-    (out / "table_benchmark.tex").write_text(table(
-        "Neighbourhoods with fitted mean income above the national benchmark of \\pounds34,500.", "tab:supp-benchmark", "lrrrrrrr",
-        row("Scope", "Hidden", "(\\%)", "Visible", "(\\%)", "Comparison", "(\\%)", "All assessable (\\%)"), rows,
-        "The benchmark is the ONS median of MSOA mean equivalised disposable household income after housing costs in England and Wales, FYE 2023. Percentages give the share of each group's LSOAs whose fitted mean exceeds it; this is an equally weighted area-level comparison."), encoding="utf-8")
-
     # S16 state composition
     high0, hidden0 = single_state(a, "p90_S0")
     rows, composition = [], []
@@ -306,56 +241,10 @@ def build_tables(out: Path) -> dict:
                         p(record["entering"] / record["hidden"]), f"{record['jaccard_reference']:.3f}", f"{record['jaccard_s0']:.3f}"))
     rows.insert(TARIFFS, r"\midrule")
     composition = pd.DataFrame(composition)
-    composition.to_csv(na.DERIVED / "state-composition.csv", index=False)
     (out / "table_composition.tex").write_text(table(
         "Neighbourhood rank agreement and single-state hidden groups across the seventeen states.", "tab:supp-composition", "lrrrrrrr",
         row("State", "\\shortstack{$\\rho$ with\\\\reference}", "\\shortstack{$\\rho$ with\\\\S0}", "Hidden", "Entering", "(\\%)", "\\shortstack{Jaccard with\\\\reference}", "\\shortstack{Jaccard\\\\with S0}"), rows,
         f"Spearman correlations compare assessable-LSOA mean P90 burden under each state with mean reference FPaR and with S0 burden. Single-state hidden groups reapply the within-authority upper-quarter rule to each state's mean P90 burden, with the official boundary unchanged; entering areas are absent from the reference hidden group of {c(a.reference_hidden.sum())}."), encoding="utf-8")
-    tariffs = composition.set_index("state").loc[ALL_STATES[1:TARIFFS]]
-    macros["TariffRhoMin"] = f"{tariffs.rho_reference.min():.2f}"
-    macros["TariffJaccardMin"] = f"{tariffs.jaccard_reference.min():.2f}"
-    macros["TariffJaccardMax"] = f"{tariffs.jaccard_reference.max():.2f}"
-    macros["SzeroHiddenJaccard"] = f"{composition.set_index('state').at['S0', 'jaccard_reference']:.3f}"
-    macros["CommonThreeJaccardSzero"] = f"{composition.set_index('state').at['common_3x', 'jaccard_s0']:.3f}"
-
-    # S17 membership counts by region
-    rows = []
-    for name, g in [("England", a)] + [(nv.REGION_TABLE[r], a[a.region.eq(r)]) for r in na.REGIONS]:
-        cells = [c(g.reference_hidden.sum())]
-        for s in ("electricity_3x", "gas_3x"):
-            m = g[s + "_membership"]
-            hidden = (m.eq("retained") | m.eq("entering")).sum()
-            cells += [c(hidden), c(m.eq("retained").sum()), c(m.eq("entering").sum()), c(m.eq("exiting").sum()), p(m.eq("entering").sum() / hidden)]
-        rows.append(row(name, *cells))
-    rows.insert(1, r"\midrule")
-    (out / "table_membership.tex").write_text(table(
-        "Retained, entering and exiting neighbourhoods under single-fuel threefold prices.", "tab:supp-membership", "lrrrrrrrrrrr",
-        row("", "", "\\multicolumn{5}{c}{Electricity $\\times3$}", "\\multicolumn{5}{c}{Gas $\\times3$}") + "\n" + r"\cmidrule(lr){3-7}\cmidrule(lr){8-12}" + "\n"
-        + row("Scope", "Reference", "Hidden", "Retained", "Entering", "Exiting", "Entry (\\%)", "Hidden", "Retained", "Entering", "Exiting", "Entry (\\%)"), rows,
-        "Entry is the share of the single-state hidden group absent from the reference hidden group. Every entering area lies below both reference cut-offs, and no exiting area remains in its authority's upper quarter of single-state burden.", sep="2.6pt"), encoding="utf-8")
-
-    # S18 membership profiles
-    below = a[~a.official_high].copy()
-    below = below.assign(**nf.profile_columns(below))
-    below["heat_pump"] = below["n__electric_system__heat_pump"] / below.core_properties
-    below["state_burden"] = below.p90_electricity_3x
-    below["reference_exposure"] = below.fpar90
-    variables = [("electric_heating", "Electric main heating (\\%)", 100, 1), ("heat_pump", "Heat pumps (\\%)", 100, 1), ("flats", "Flats (\\%)", 100, 1),
-                 ("built_after_1990", "Built after 1990 (\\%)", 100, 1), ("low_efficiency", "EPC E--G (\\%)", 100, 1),
-                 ("private_renting", "Private renting (\\%)", 100, 1), ("social_renting", "Social renting (\\%)", 100, 1),
-                 ("owner_occupied", "Owner-occupied (\\%)", 100, 1), ("floor_area", "Floor area (m$^2$)", 1, 0), ("income_mean", "Mean income (\\pounds)", 1, 0),
-                 ("income_p10", "Lower-end income (\\pounds)", 1, 0), ("increment_gas_common", "Gas increment (\\pounds/year)", 1, 0),
-                 ("increment_electricity_common", "Electricity increment (\\pounds/year)", 1, 0),
-                 ("reference_exposure", "Mean reference FPaR (\\%)", 100, 1), ("state_burden", "Mean P90 burden, electricity $\\times3$ (\\%)", 100, 1)]
-    stats = nf.bootstrap_means(below, "electricity_3x_membership", [v for v, *_ in variables]).set_index(["variable", "group"])
-    order = ["retained", "entering", "exiting", "below_both"]
-    rows = [row(label, *[f"{scale * stats.at[(v, g), 'mean']:,.{d}f} ({scale * stats.at[(v, g), 'low']:,.{d}f}--{scale * stats.at[(v, g), 'high']:,.{d}f})" for g in order])
-            for v, label, scale, d in variables]
-    counts = below.electricity_3x_membership.value_counts()
-    (out / "table_membership_profiles.tex").write_text(table(
-        "Profiles of the electricity-only transition groups.", "tab:supp-membership-profiles", "lrrrr",
-        row("Variable", *[f"\\shortstack{{{n_}\\\\($n=$~{c(counts[g])})}}" for g, n_ in zip(order, ("Retained", "Entering", "Exiting", "Comparison"))]), rows,
-        "Equal-LSOA means across England with 95\\% intervals from 1,000 whole-MSOA bootstrap draws stratified by local authority. The comparison group lies below both reference cut-offs and does not enter. Increments use the England reference tariff, averaged over S1--S3 relative to S0.", size="scriptsize"), encoding="utf-8")
 
     # S19 classification sensitivity
     rows = []
@@ -370,7 +259,6 @@ def build_tables(out: Path) -> dict:
             state_hidden = a["p90_" + s].ge(cut("p90_" + s)) & below_official
             entry[s] = (state_hidden & ~hidden).sum() / state_hidden.sum()
         rows.append(row("Local cut-off", name, c(len(a)), c(high.sum()), c(hidden.sum()), p(hidden.sum() / high.sum()), p(entry["gas_3x"]), p(entry["electricity_3x"])))
-        macros["HiddenShare" + {"Upper third": "Third", "Upper quarter (primary)": "Quarter", "Upper fifth": "Fifth"}[name]] = p(hidden.sum() / high.sum())
     rows.append(r"\midrule")
     floors = pd.read_csv(na.RESULTS / "support-threshold-sensitivity.csv")
     for _, r_ in floors[floors.scope.eq("England")].iterrows():
@@ -400,43 +288,12 @@ def build_tables(out: Path) -> dict:
             alt(a.fpar90 * a.msoa_income_mean / a.msoa_income_upper, "Income anchor", "Upper MSOA confidence limit"),
             alt(a.fpar90 * a.msoa_income_mean / a.msoa_income_lower, "", "Lower MSOA confidence limit"), r"\midrule",
             alt(a.fpar90_common, "Price geography", "England reference tariff"), r"\midrule",
-            alt(a.fpar90_sample_valid10.fillna(a.fpar90), "EPC validity", "Certificates within ten years"),
-            alt(a.fpar90_sample_strict_uprn.fillna(a.fpar90), "Property identity", "Strict UPRN sample")]
+            alt(a.fpar90_sample_valid10.fillna(a.fpar90), "EPC validity", "Certificates within ten years")]
     (out / "table_one_factor.tex").write_text(table(
         "One-factor sensitivities of neighbourhood exposure ranks and hidden membership.", "tab:supp-one-factor", "llrrrr",
         row("Factor", "Alternative", "\\shortstack{$\\rho$ with\\\\primary}", "Hidden", "\\shortstack{High-quarter\\\\Jaccard}", "\\shortstack{Hidden\\\\Jaccard}"), rows,
-        f"Each row recomputes mean reference exposure for the {c(len(a))} assessable LSOAs, reapplies the within-authority comparison and compares it with the primary specification ({c(a.reference_hidden.sum())} hidden areas). Income-anchor rows rescale every fitted distribution in an MSOA to the published confidence limit. Ten-year validity retains {p(frame.count_sample_valid10.sum() / n)}\\% of core properties and the strict-UPRN sample {p(frame.count_sample_strict_uprn.sum() / n)}\\%."), encoding="utf-8")
-    weights = nv.weight_sensitivity(a)
-    macros["ValidityJaccard"] = f"{jaccard(single_state(a.assign(alt=a.fpar90_sample_valid10.fillna(a.fpar90)), 'alt')[1], a.reference_hidden):.3f}"
-    macros["CommonPriceJaccard"] = f"{jaccard(single_state(a.assign(alt=a.fpar90_common), 'alt')[1], a.reference_hidden):.3f}"
-    macros["IncomeAnchorJaccard"] = f"{min(jaccard(single_state(a.assign(alt=a.fpar90 * a.msoa_income_mean / a[col]), 'alt')[1], a.reference_hidden) for col in ('msoa_income_upper', 'msoa_income_lower')):.3f}"
-    macros["StrictUprnJaccard"] = f"{jaccard(single_state(a.assign(alt=a.fpar90_sample_strict_uprn.fillna(a.fpar90)), 'alt')[1], a.reference_hidden):.3f}"
-
-    # S23 authority gradients
-    validation = pd.read_csv(na.RESULTS / "authority-validation.csv").set_index("scope").loc["England"]
-    lad["entry_difference"] = lad.electricity_3x_entering / lad.electricity_3x_hidden - lad.gas_3x_entering / lad.gas_3x_hidden
-    lad_extra = a.groupby("ladcd").agg(income_mean=("income_mean", "median"), electric_iqr=("electricity_share_s0", lambda s: s.quantile(.75) - s.quantile(.25)),
-                                       reach_s0=("above10_S0", "sum"), core=("core_properties", "sum"))
-    lad = lad.join(lad_extra, on="ladcd")
-    lad["reach_s0"] = lad.reach_s0 / lad.core
-    lad.to_csv(na.DERIVED / "authority-gradients.csv", index=False)
-    macros["EntrySpreadRho"] = f"{spearmanr(lad.dropna(subset=['entry_difference']).electric_iqr, lad.dropna(subset=['entry_difference']).entry_difference).statistic:.2f}"
-    macros["HiddenIncomeRho"] = f"{spearmanr(lad.dropna(subset=['hidden_share']).income_mean, lad.dropna(subset=['hidden_share']).hidden_share).statistic:.2f}"
-    macros["WithinAuthorityRankMedian"] = f"{validation.baseline_crisis_rank_median:.2f}"
-
-    # official rule applied to the exposure inputs (Fig. S5)
-    rule_table, rule = na.official_rule()
-    macros["OfficialRuleAxisLimit"] = str(RULE_AXIS)
-    macros["OfficialRuleBeyondAxis"] = c((100 * rule_table.rule_rate).gt(RULE_AXIS).sum())
-    macros.update({"OfficialRuleNeighbourhoods": c(rule["neighbourhoods"]), "OfficialRuleProperties": c(rule["properties"]),
-                   "OfficialRuleLine": c(rule["income_line"]), "OfficialRuleMedianIncome": c(rule["median_income"]),
-                   "OfficialRuleSpearman": f"{rule['spearman']:.2f}", "OfficialRuleAuthorities": c(rule["authorities"]),
-                   "OfficialRuleAuthorityCorrelation": f"{rule['authority_pearson']:.2f}",
-                   "OfficialRuleAuthorityDifference": f"{100 * rule['authority_mean_absolute_difference']:.1f}",
-                   "OfficialRuleHidden": c(rule["rule_hidden"]), "OfficialRuleHiddenShare": p(rule["rule_hidden_share"]),
-                   "OfficialRuleKappa": f"{rule['kappa_exposure_rule']:.2f}"})
-    (out / "si_values.tex").write_text("\n".join(f"\\newcommand{{\\{k}}}{{{v}}}" for k, v in sorted(macros.items())) + "\n", encoding="utf-8")
-    return {"frame": frame, "a": a, "lad": lad, "tabs": tabs, "weights": weights, "composition": composition}
+        f"Each row recomputes mean reference exposure for the {c(len(a))} assessable LSOAs, reapplies the within-authority comparison and compares it with the primary specification ({c(a.reference_hidden.sum())} hidden areas). Income-anchor rows rescale every fitted distribution in an MSOA to the published confidence limit. Ten-year validity retains {p(frame.count_sample_valid10.sum() / n)}\\% of core properties."), encoding="utf-8")
+    return {"frame": frame, "a": a, "lad": lad, "tabs": tabs}
 
 
 def nf_unit():
@@ -497,39 +354,6 @@ def figures(output: Path, data: dict) -> None:
     nf.panel_label(ax, "c", x=-.12, y=1.01)
     nf.export(fig, output, "fig_s02_exposure_distributions")
 
-    # S4 critical multipliers and weighting schemes
-    fig = plt.figure(figsize=(7.2, 5.2))
-    grid = fig.add_gridspec(2, 2, left=.16, right=.985, top=.94, bottom=.09, wspace=.50, hspace=.42)
-    e_star = 1 + (.1 - core.p90_S0) / (core.electricity_share_s0 * core.p90_S0)
-    g_star = 1 + (.1 - core.p90_S0) / ((1 - core.electricity_share_s0) * core.p90_S0)
-    order = na.REGIONS
-    for index, (values, title, letter, limit) in enumerate(((g_star, "Gas-only critical multiplier", "a", (.8, 5)), (e_star, "Electricity-only critical multiplier", "b", (.8, 30)))):
-        ax = fig.add_subplot(grid[0, index])
-        ax.boxplot([values[core.region.eq(r)].clip(*limit) for r in order], vert=False, widths=.6, showfliers=False, patch_artist=True,
-                   boxprops=dict(facecolor=nf.PALE_BLUE, edgecolor=nf.BLUE, linewidth=.7), medianprops=dict(color=nf.DARK, linewidth=1.1),
-                   whiskerprops=dict(color=nf.BLUE, linewidth=.7), capprops=dict(color=nf.BLUE, linewidth=.7))
-        ax.axvline(3, color="#555555", lw=.7, ls=(0, (3, 2)))
-        ax.set_xscale("log"); ticks = [1, 2, 3, 5] if index == 0 else [1, 3, 10, 30]
-        ax.set_xticks(ticks, [str(t) for t in ticks]); ax.minorticks_off(); ax.invert_yaxis()
-        ax.set_yticks(range(1, len(order) + 1), [short[r] for r in order] if index == 0 else [""] * len(order))
-        ax.set_xlabel(title); ax.tick_params(axis="y", length=0); nf.clean_axes(ax, "x"); nf.panel_label(ax, letter, x=-.42 if index == 0 else -.10, y=1.02)
-    weights = data["weights"]
-    names = {"S1": "S1 only", "S2": "S2 only", "S3": "S3 only", "S1S2": "S1 + S2", "S1S3": "S1 + S3", "S2S3": "S2 + S3",
-             "S1_heavy": "0.8 on S1", "S2_heavy": "0.8 on S2", "S3_heavy": "0.8 on S3"}
-    yy = np.arange(len(weights))
-    ax = fig.add_subplot(grid[1, 0])
-    ax.scatter(weights.rank_correlation, yy, s=18, color=nf.BLUE, zorder=3)
-    ax.set_yticks(yy, [names[s] for s in weights.scheme]); ax.invert_yaxis(); ax.set_xlim(.96, 1.002)
-    ax.set_xlabel("Spearman correlation with equal-weight exposure"); ax.tick_params(axis="y", length=0); nf.clean_axes(ax, "x"); nf.panel_label(ax, "c", x=-.42, y=1.02)
-    ax = fig.add_subplot(grid[1, 1])
-    ax.hlines(yy, weights.hidden_jaccard, weights.high_jaccard, color="#BBBBBB", lw=1)
-    ax.scatter(weights.hidden_jaccard, yy, s=18, color=nf.ORANGE, edgecolor=nf.HIDDEN_OUTLINE, linewidths=.5, zorder=3, label="Hidden group")
-    ax.scatter(weights.high_jaccard, yy, s=18, color="#7A7A7A", zorder=3, label="High-exposure quarter")
-    ax.set_yticks(yy, [""] * len(yy)); ax.invert_yaxis(); ax.set_xlim(.8, 1.005); ax.set_xlabel("Jaccard overlap with equal-weight membership")
-    ax.tick_params(axis="y", length=0); nf.clean_axes(ax, "x"); ax.legend(loc="lower left", frameon=False, fontsize=6.4, handletextpad=.2)
-    nf.panel_label(ax, "d", x=-.10, y=1.02)
-    nf.export(fig, output, "fig_s01_multipliers_weights")
-
     # S5 continuous gap in the six case authorities
     fig, axes = plt.subplots(2, 3, figsize=(7.2, 4.9))
     fig.subplots_adjust(left=.01, right=.90, top=.94, bottom=.02, wspace=.03, hspace=.12)
@@ -550,34 +374,6 @@ def figures(output: Path, data: dict) -> None:
     bar = fig.colorbar(mpl.cm.ScalarMappable(norm=norm, cmap=cmap), cax=cax, extend="both", ticks=[-3, -2, -1, 0, 1, 2, 3])
     bar.set_label("Exposure–visibility gap, $D_l$", fontsize=7); bar.outline.set_linewidth(.4)
     nf.export(fig, output, "fig_s03_continuous_gap")
-
-    # price states
-    composition = data["composition"].set_index("state")
-    fig = plt.figure(figsize=(7.2, 6.9))
-    grid = fig.add_gridspec(2, 2, height_ratios=[1.12, 1], left=.17, right=.985, top=.95, bottom=.08, wspace=.42, hspace=.46)
-    yy = np.arange(len(ALL_STATES)); n = frame.core_properties.sum()
-    ax = fig.add_subplot(grid[0, 0])
-    ax.barh(yy - .19, [100 * frame["above10_" + s].sum() / n for s in ALL_STATES], height=.36, color=nf.BLUE, label="P90 burden at/above 10%")
-    ax.barh(yy + .19, [100 * frame["mass_" + s].sum() / n for s in ALL_STATES], height=.36, color="#D55E00", label="Mean probability")
-    ax.set_yticks(yy, [STATE_PLOT[s] for s in ALL_STATES]); ax.invert_yaxis(); ax.set_xlim(0, 100); ax.set_xlabel("Core properties (%)")
-    ax.axhline(TARIFFS - .5, color="#888888", lw=.5); ax.tick_params(axis="y", length=0); nf.clean_axes(ax, "x")
-    ax.legend(loc="upper center", bbox_to_anchor=(.42, -.16), ncol=2, frameon=False, fontsize=6.2, columnspacing=1.0); nf.panel_label(ax, "a", x=-.50, y=1.01)
-    ax = fig.add_subplot(grid[0, 1])
-    ax.scatter(composition.rho_reference.reindex(ALL_STATES), yy, s=18, color=nf.BLUE, zorder=3, label="Rank correlation with reference")
-    ax.scatter(composition.jaccard_reference.reindex(ALL_STATES), yy, s=18, color=nf.ORANGE, edgecolor=nf.HIDDEN_OUTLINE, linewidths=.5, zorder=3, label="Hidden-group Jaccard")
-    ax.set_yticks(yy, [""] * len(yy)); ax.invert_yaxis(); ax.set_xlim(.4, 1.02); ax.axhline(TARIFFS - .5, color="#888888", lw=.5)
-    ax.set_xlabel("Agreement with the S1–S3 reference"); ax.tick_params(axis="y", length=0); nf.clean_axes(ax, "x")
-    ax.legend(loc="lower left", frameon=False, fontsize=6.2, handletextpad=.2); nf.panel_label(ax, "b", x=-.10, y=1.01)
-    ax = fig.add_subplot(grid[1, :])
-    xx = np.arange(len(ALL_STATES))
-    for group, colour, marker, label in (("hidden", nf.ORANGE, "o", "Hidden"), ("visible", nf.BLUE, "s", "Visible"), ("comparison", "#7A7A7A", "D", "Comparison"),
-                                         ("mirror", "#B8C7D1", "v", "Mirror")):
-        ax.plot(xx, [100 * a.loc[a.group.eq(group), "p90_" + s].ge(.1).mean() for s in ALL_STATES], color=colour, marker=marker, ms=4, lw=0, label=label)
-    ax.set_xticks(xx, [STATE_PLOT[s] for s in ALL_STATES], rotation=40, ha="right"); ax.axvline(TARIFFS - .5, color="#888888", lw=.5)
-    ax.set_ylabel("LSOAs with mean P90 burden\nat/above 10% (%)"); ax.set_ylim(-3, 103); nf.clean_axes(ax, "y")
-    ax.legend(loc="center left", bbox_to_anchor=(1.0, .5), frameon=False, fontsize=6.6); nf.panel_label(ax, "c", x=-.16, y=1.01)
-    fig.subplots_adjust(right=.88)
-    nf.export(fig, output, "fig_s04_price_states")
 
     # official rule applied to the exposure inputs: one square panel with equal axes, so the equality line is the diagonal
     table, _ = na.official_rule()
@@ -602,18 +398,3 @@ def figures(output: Path, data: dict) -> None:
     ax.set_xlabel("Official fuel-poverty rate, 2024 (%)"); ax.set_ylabel("Official rule applied to the\nexposure inputs (%)")
     nf.clean_axes(ax)
     nf.export(fig, output, "fig_s05_official_rule")
-
-
-
-if __name__ == "__main__":
-    parser = argparse.ArgumentParser(description=__doc__, formatter_class=argparse.RawDescriptionHelpFormatter)
-    parser.add_argument("--paper", type=Path, required=True)
-    parser.add_argument("--tables-only", action="store_true")
-    args = parser.parse_args()
-    nf.configure_style()
-    generated = args.paper / "si" / "generated"
-    generated.mkdir(parents=True, exist_ok=True)
-    data = build_tables(generated)
-    if not args.tables_only:
-        figures(args.paper / "figures_rebuild", data)
-    print("supplementary tables" + ("" if args.tables_only else " and figures") + " written")

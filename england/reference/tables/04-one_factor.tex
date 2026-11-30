@@ -1,0 +1,31 @@
+\begin{table}[htbp]
+\centering\footnotesize\setlength{\tabcolsep}{3pt}
+\caption{Hotspot membership under alternative crisis weights, incomes, tariffs and certificate windows.}
+\label{tab:supp-one-factor}
+\resizebox{\ifdim\width>\linewidth\linewidth\else\width\fi}{!}{%
+\begin{tabular}{@{}llrrrr@{}}
+\toprule
+ &  & $\rho$ with &  & High-quarter & Hidden \\
+Factor & Alternative & primary & Hidden & Jaccard & Jaccard \\
+\midrule
+Reference weights & S1 only & 0.977 & 4,194 & 0.856 & 0.819 \\
+ & S2 only & 0.992 & 4,246 & 0.906 & 0.884 \\
+ & S3 only & 0.995 & 4,296 & 0.919 & 0.900 \\
+ & S1 and S2 equally & 0.994 & 4,225 & 0.915 & 0.894 \\
+ & S1 and S3 equally & 1.000 & 4,327 & 0.976 & 0.970 \\
+ & S2 and S3 equally & 0.998 & 4,282 & 0.954 & 0.943 \\
+ & 0.8 on S1 & 0.997 & 4,247 & 0.932 & 0.913 \\
+ & 0.8 on S2 & 0.997 & 4,247 & 0.938 & 0.922 \\
+ & 0.8 on S3 & 0.997 & 4,299 & 0.945 & 0.929 \\
+\midrule
+Income anchor & Upper MSOA confidence limit & 1.000 & 4,308 & 0.985 & 0.982 \\
+ & Lower MSOA confidence limit & 1.000 & 4,288 & 0.983 & 0.979 \\
+\midrule
+Price geography & England reference tariff & 0.998 & 4,297 & 0.986 & 0.981 \\
+\midrule
+EPC validity & Certificates within ten years & 0.987 & 4,294 & 0.868 & 0.831 \\
+\bottomrule
+\end{tabular}}
+\medskip
+\begin{minipage}{0.98\linewidth}\footnotesize\textit{Notes:} Each alternative uses the same \Assessable{} neighbourhoods. Rank correlations and Jaccard indices use the equal-weight crisis ranking and its \HiddenAreas{} hidden hotspots as the reference. The income bounds scale the neighbourhood distributions to the published confidence limits of the MSOA mean. The ten-year window selects certificates by lodgement date.\end{minipage}
+\end{table}

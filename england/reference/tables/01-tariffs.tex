@@ -1,0 +1,26 @@
+% SI table layout with unscaled type
+\begin{table}[htbp]
+\centering\footnotesize\setlength{\tabcolsep}{3pt}
+\caption{Complete tariff states and the England reference tariff.}
+\label{tab:supp-tariffs}
+\begin{tabularx}{\linewidth}{@{}l>{\raggedright\arraybackslash}X*{6}{>{\raggedleft\arraybackslash}p{0.093\linewidth}}@{}}
+\toprule
+ &  & \multicolumn{2}{c}{Unit rate (p/kWh)} & \multicolumn{2}{c}{Standing charge (p/day)} & \multicolumn{2}{c}{Unit-rate ratio to S0} \\
+\cmidrule(lr){3-4}\cmidrule(lr){5-6}\cmidrule(lr){7-8}
+State & Definition & Gas & Electricity & Gas & Electricity & Gas & Electricity \\
+\midrule
+S0 & April--September 2021 cap & 3.34 & 18.87 & 26.6 & 24.6 & 1.00 & 1.00 \\
+S1 & October 2021--March 2022 cap & 4.07 & 20.72 & 26.1 & 24.6 & 1.22 & 1.10 \\
+S2 & April--September 2022 cap & 7.36 & 28.44 & 27.2 & 43.4 & 2.21 & 1.51 \\
+S3 & Unmitigated October--December 2022 underlying cap & 14.76 & 52.01 & 28.5 & 44.4 & 4.42 & 2.76 \\
+S4 & Energy Price Guarantee unit rates with S3 standing charges & 10.34 & 34.16 & 28.5 & 44.4 & 3.10 & 1.81 \\
+S6a & January--March 2026 cap & 5.91 & 27.58 & 35.0 & 52.5 & 1.77 & 1.46 \\
+S6b & April--June 2026 cap & 5.75 & 24.59 & 29.0 & 55.2 & 1.72 & 1.30 \\
+S6c & July--September 2026 cap & 7.33 & 26.03 & 28.9 & 55.2 & 2.20 & 1.38 \\
+S6d & October--December 2026 cap & 7.97 & 26.26 & 29.6 & 52.9 & 2.39 & 1.39 \\
+S7 & January--March 2027 cap, set on 25 November 2026 & 10.96 & 32.65 & 29.5 & 52.9 & 3.28 & 1.73 \\
+\bottomrule
+\end{tabularx}
+\medskip
+\begin{minipage}{0.98\linewidth}\footnotesize\textit{Notes:} Direct Debit, single-register electricity, including value-added tax at 5\%, except that electricity carries none in S6d and S7. The reference tariff is the mean of the regional components weighted by each Ofgem region's core properties; the primary analysis applies each property's own regional tariff. Ratios are to the matching S0 component.\end{minipage}
+\end{table}

@@ -1,24 +1,24 @@
 {
-  "in_sample_r2": 0.7530154211869485,
+  "in_sample_r2": 0.7500531080829744,
   "neighbourhoods": 32394,
   "msoas": 6791,
   "effects": 294,
   "authorities_with_fewer_than_five_msoas": 1,
   "neighbourhoods_left_out": 4,
-  "control_cv_r2": 0.022927709848473365,
-  "full_cv_r2": 0.7385237664464872,
-  "added_cv_r2": 0.7155960565980138,
+  "control_cv_r2": 0.024216692970420062,
+  "full_cv_r2": 0.734864384387071,
+  "added_cv_r2": 0.710647691416651,
   "block_cv_r2": {
-    "fuel_price_transmission": 0.10270433328898287,
-    "housing_need_fabric": 0.2402740254059349,
-    "income_tail": 0.30806545551897574,
-    "tenure_limited_control_proxy": 0.06455224238412037
+    "fuel_price_transmission": 0.09031670913322327,
+    "housing_need_fabric": 0.2453640745547413,
+    "income_tail": 0.3141844238796777,
+    "tenure_limited_control_proxy": 0.060782483849008605
   },
   "block_share": {
-    "fuel_price_transmission": 0.1435227770500097,
-    "housing_need_fabric": 0.3357676767368058,
-    "income_tail": 0.43050189094604185,
-    "tenure_limited_control_proxy": 0.09020765526714271
+    "fuel_price_transmission": 0.1270906951842482,
+    "housing_need_fabric": 0.34526823560858505,
+    "income_tail": 0.4421099620451341,
+    "tenure_limited_control_proxy": 0.08553110716203254
   },
   "predictors": {
     "income_tail": [

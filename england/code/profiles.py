@@ -23,7 +23,7 @@ def profiles(root, frame):
         data = pd.read_parquet(root / "intermediate/housing-windows" / lad / "properties.parquet",
                                columns=["lsoa21cd", "primary_property_id", "core_scenario_eligible",
                                         "construction_age_band", "current_energy_rating", "structural_required_cost_index_s0",
-                                        "weight_mains_gas", "weight_electricity"])
+                                        "weight_mains_gas", "weight_electricity", "energy_cost_s0", "fixed_cost_s0"])
         data = data.loc[data.primary_property_id.notna() & data.core_scenario_eligible & data.lsoa21cd.isin(eligible.index)].copy()
         grid.add(data, areas)
         age = data.construction_age_band.astype("string").str.strip().str.casefold().map(registry).fillna("unknown")

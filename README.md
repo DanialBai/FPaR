@@ -1,14 +1,18 @@
 # FPaR: Household Fuel Price-at-Risk
 
-## England
+## Current study
 
-**Energy price shocks spread household burdens and shift hidden hotspots** covers 296 English local authorities, 33,755 neighbourhoods and 17 price states. The England release includes the analysis code and aggregate data for Figures 1–7, Table 1 and the supplementary analyses. To regenerate the figures and Table 1, use the England environment and run `python england/reproduce.py` from this directory. [England data, code and instructions](england/)
+**Hardship maps from one energy crisis hold in the next only when the fuel repeats** compares the 2021–2022 and January–March 2027 gas-led shocks using a restated 2021 price baseline for 15.9 million homes in England. Local French and US data test how costs and prices reorder neighbourhoods within 88 départements and 677 counties. The release contains the data and code for all five main figures, four supplementary figures and sixteen supplementary tables. [Current study and reproduction instructions](england/)
 
-## Six-authority study
+```bash
+python -m pip install -r england/requirements.txt
+python england/reproduce.py --verify-only
+python england/reproduce.py --recompute
+```
 
-Data and code for **Hidden urban exposure to energy-price shocks: spreading burdens and shifting hotspots**, by Yunfei Bai, Aaron Tesfa Tsion, Raúl Rosales, Barbara Shollock and Wei He.
+## Earlier six-authority preprint
 
-It covers Bristol, Manchester, Liverpool, Birmingham, Solihull and Westminster: 962,869 core gas/electricity properties, 1,781 LSOAs and 1,754 assessable LSOAs. It includes the corrected July–September 2026 (S6c) tariffs and the fifteen-state hidden-membership analysis.
+The original six-authority study, **Hidden urban exposure to energy-price shocks: spreading burdens and shifting hotspots**, is archived here with its own data and reproduction commands. It covers Bristol, Manchester, Liverpool, Birmingham, Solihull and Westminster, with 962,869 core properties and 1,754 assessable neighbourhoods. [Preprint, version 1](https://arxiv.org/abs/2610.24388v1)
 
 ### Run the six-authority reproduction
 

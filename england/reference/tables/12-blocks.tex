@@ -1,0 +1,22 @@
+\begin{table}[htbp]
+\centering\footnotesize\setlength{\tabcolsep}{3pt}
+\caption{Cross-validated contribution of four predictor blocks to the exposure--visibility gap.}
+\label{tab:supp-blocks}
+\resizebox{\ifdim\width>\linewidth\linewidth\else\width\fi}{!}{%
+\begin{tabular}{@{}lrrrr@{}}
+\toprule
+ &  & Out-of-sample & Share of added & Range over \\
+Block & Predictors & $R^2$ increment & information (\%) & entry orders \\
+\midrule
+Lower-income tail & 3 & 0.314 & 44.2 & 0.212--0.474 \\
+Housing need and fabric & 31 & 0.245 & 34.5 & 0.096--0.415 \\
+Fuel-price transmission & 5 & 0.090 & 12.7 & 0.000--0.226 \\
+Tenure or limited-control proxies & 3 & 0.061 & 8.6 & 0.005--0.183 \\
+\midrule
+Controls and authority effects alone & 5 & 0.024 & -- & -- \\
+All blocks &  & 0.735 & 100.0 & -- \\
+\bottomrule
+\end{tabular}}
+\medskip
+\begin{minipage}{0.98\linewidth}\footnotesize\textit{Notes:} The model covers \ModelNeighbourhoods{} neighbourhoods in \ModelMsoas{} Middle layer Super Output Areas. Controls describe core coverage and the mix of certificate assessment methods. Fuel-cost increments are expressed relative to mean income. The shares divide the gain in out-of-sample $R^2$ among correlated predictor blocks.\end{minipage}
+\end{table}

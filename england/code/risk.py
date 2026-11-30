@@ -12,8 +12,16 @@ from scipy.special import log_expit
 STATES = ("S0", "S1", "S2", "S3", "S4", "S6a", "S6b", "S6c", "gas_3x", "electricity_3x")
 
 
-def costs(data, tariffs):
+def energy_fixed(data):
+    """Energy part of the S0 cost, which scales with unit rates, and the fixed standing charges (restated basis)."""
     c0 = data.structural_required_cost_index_s0.to_numpy(float)
+    if "energy_cost_s0" in data:
+        return data.energy_cost_s0.to_numpy(float), data.fixed_cost_s0.to_numpy(float)
+    return c0, np.zeros(len(c0))
+
+
+def costs(data, tariffs):
+    c0, fixed = energy_fixed(data)
     gas = data.weight_mains_gas.to_numpy(float)
     elec = data.weight_electricity.to_numpy(float)
     if not np.allclose(gas + elec, 1, atol=1e-12, rtol=0):
@@ -27,12 +35,12 @@ def costs(data, tariffs):
     s0g, s0e = rate("S0", "gas", standing), rate("S0", "electricity", standing)
     gm = data.gas_meter_exposure_flag.to_numpy(bool)
     em = data.electricity_meter_exposure_flag.to_numpy(bool)
-    result = {"S0": c0, "gas_3x": c0 * (1 + 2 * gas), "electricity_3x": c0 * (1 + 2 * elec)}
+    result = {"S0": c0 + fixed, "gas_3x": c0 * (1 + 2 * gas) + fixed, "electricity_3x": c0 * (1 + 2 * elec) + fixed}
     for state in STATES[1:-2]:
         g = rate(state, "gas", unit) / u0g
         e = rate(state, "electricity", unit) / u0e
         fees = 3.65 * (gm * (rate(state, "gas", standing) - s0g) + em * (rate(state, "electricity", standing) - s0e))
-        result[state] = np.maximum(0, c0 * (gas * g + elec * e) + fees)
+        result[state] = np.maximum(0, c0 * (gas * g + elec * e) + fixed + fees)
     values = np.column_stack([result[s] for s in STATES])
     if not np.isfinite(values).all() or (values < 0).any():
         raise ValueError("Invalid repricing")
@@ -109,10 +117,11 @@ def analyse(root, lad, window):
             ref = fpar90(v[:, 1:4], q10, component)
             gas = group.weight_mains_gas.to_numpy(float)
             e = group.weight_electricity.to_numpy(float)
-            b0 = v[:, 0] / q10
+            energy, fixed = energy_fixed(group)
+            b0 = energy / q10
             row = {"lsoa21cd": key, "core_properties": len(group), "fpar90": ref.mean(),
                    "mean_electricity_cost_share": e.mean(), "gas_burden_s0": np.mean(b0 * gas),
-                   "electricity_burden_s0": np.mean(b0 * e),
+                   "electricity_burden_s0": np.mean(b0 * e), "fixed_burden_s0": np.mean(fixed / q10),
                    "electric_heating_share": group.canonical_price_carrier.eq("electricity").mean(),
                    "flat_share": group.property_type.str.lower().eq("flat").mean(),
                    "epc_ac_share": group.current_energy_rating.str.upper().isin(["A", "B", "C"]).mean(),
@@ -128,7 +137,7 @@ def analyse(root, lad, window):
     if len(results):
         scope = scope.join(results.set_index("lsoa21cd"), how="left")
     else:
-        for col in ["core_properties", "fpar90", "mean_electricity_cost_share", "gas_burden_s0", "electricity_burden_s0",
+        for col in ["core_properties", "fpar90", "mean_electricity_cost_share", "gas_burden_s0", "electricity_burden_s0", "fixed_burden_s0",
                     *["mass_" + s for s in STATES], *["p90_" + s for s in STATES], *["above10_" + s for s in STATES]]:
             scope[col] = np.nan
     scope["core_properties"] = scope.core_properties.fillna(0).astype(int)

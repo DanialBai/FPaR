@@ -1,0 +1,25 @@
+% SI table layout with unscaled type
+\begin{table}[htbp]
+\centering\footnotesize\setlength{\tabcolsep}{3pt}
+\caption{Turnover of the most exposed quarter relative to the 2021 ranking, by relative price move and specification (\%).}
+\label{tab:v1-turnover}
+\begin{tabularx}{\linewidth}{@{}>{\raggedright\arraybackslash}Xrrrrrrrr@{}}
+\toprule
+ &  & \multicolumn{4}{c}{Primary} & \multicolumn{3}{c}{Alternative costs (authority means)} \\
+\cmidrule(lr){3-6}\cmidrule(lr){7-9}
+Price case & $\rho=m_e/m_g$ & Mean & Q25 & Q75 & Pooled & \shortstack[r]{Appliance\\load} & \shortstack[r]{Rating-method\\prices} & Both \\
+\midrule
+Gas $\times3$, electricity at S0 & 0.33 & 19.1 & 11.9 & 23.5 & 18.0 & 20.2 & 12.6 & 16.5 \\
+January--March 2027 cap (S7) & 0.53 & 12.6 & 7.4 & 16.7 & 11.9 & 13.0 & 9.0 & 11.3 \\
+Late 2022, unmitigated (S3) & 0.62 & 9.8 & 5.6 & 13.3 & 9.3 & 9.8 & 7.4 & 8.7 \\
+S7 with electricity $+50\%$ & 0.79 & 5.0 & 2.1 & 7.0 & 4.7 & 5.1 & 4.0 & 5.1 \\
+Electricity rise equals gas rise & 1.00 & 3.0 & 0.0 & 5.3 & 3.1 & 2.6 & 0.0 & 0.0 \\
+Electricity rise 1.5 times gas rise & 1.50 & 10.0 & 5.6 & 14.2 & 9.8 & 8.4 & 8.7 & 7.9 \\
+Gas at S0, electricity at S7 & 1.73 & 13.4 & 7.7 & 17.6 & 13.2 & 10.8 & 11.8 & 10.3 \\
+Electricity rise twice gas rise & 2.00 & 16.6 & 11.1 & 21.4 & 16.5 & 12.6 & 15.2 & 12.7 \\
+Electricity $\times3$, gas at S0 & 3.00 & 24.3 & 16.5 & 31.0 & 24.0 & 17.6 & 24.5 & 18.4 \\
+\bottomrule
+\end{tabularx}
+\medskip
+\begin{minipage}{0.98\linewidth}\footnotesize\textit{Notes:} Turnover is the share of the most exposed quarter replaced relative to the 2021 ranking for the same cost specification. Standing charges are held at 2021 levels. Means and quartiles describe \VoneBaseAuthorities{} authorities with at least \ReorderMinimum{} assessable neighbourhoods. The pooled column divides the total replaced by the total in the highest quarters. The appliance load adds 2,500\,kWh per home per year. Rating-method prices come from the SAP 2012 or SAP 10.2 tables.\end{minipage}
+\end{table}

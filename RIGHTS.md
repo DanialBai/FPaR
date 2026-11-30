@@ -10,5 +10,4 @@ Public statistical boundaries are derived from the ONS December 2021 LSOA BGC V5
 
 Provider access routes and dataset citations are listed in [docs/third_party_data.md](docs/third_party_data.md).
 
-The England release also includes authority outlines derived from the same ONS boundaries and aggregate tables derived from U.S. Census Bureau and INSEE statistics. The boundary attribution above applies to the outlines. The England documentation identifies the source datasets and vintages. [England data sources](england/README.md#data-sources)
-
+The current study includes English authority outlines derived from the ONS boundaries above. The French aggregates draw on ADEME certificates, INSEE income and geography, and CRE tariffs. US aggregates draw on the Department of Energy’s LEAD Tool and Energy Information Administration residential prices. These providers’ source pages give their access and attribution terms. [Study data sources](england/README.md#data-sources)
