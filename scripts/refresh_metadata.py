@@ -8,7 +8,7 @@ from pathlib import Path
 import pandas as pd
 
 ROOT = Path(__file__).resolve().parents[1]
-TOP_LEVEL = [".gitattributes", ".gitignore", "CITATION.cff", "README.md", "RIGHTS.md",
+TOP_LEVEL = [".gitattributes", ".gitignore", ".zenodo.json", "CITATION.cff", "README.md", "RIGHTS.md",
              "reproduce.py", "requirements.txt", "requirements-upstream.txt"]
 RELEASE_FOLDERS = ["code", "data", "docs", "england", "metadata", "reference", "scripts"]
 

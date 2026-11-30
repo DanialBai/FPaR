@@ -1,6 +1,7 @@
 {
   ".gitattributes": "4f1857427aba20eee70592a6d000906ba253171024b8b6c8c2b488af6489f4e7",
   ".gitignore": "d87ee5e5b3653efa0dc59cf664135a1cc42a50ba70ddffd9797a9ade111dbf75",
+  ".zenodo.json": "b253234b3a4ea10f126eff50866d79e45c3ba16c3f7cf88ee235b957e6187fb9",
   "CITATION.cff": "c54043c1530c3337c67b7c853bae4d192e0ab5cfcf1c40779602628e42ba8d8d",
   "code/income_benchmark.py": "1f5384e5622a9b872cea1def19dccd0af7d201938cebe6ce0202bd9827d232f5",
   "code/publication_tables.py": "85a18d9fd89c5c8c1b9e5d4c9ad4c2a89dd1ce6dfcb7caed1ed52045a034969a",
@@ -504,5 +505,5 @@
   "requirements-upstream.txt": "66749fd255bcc8aec963a00d39a54f56e8c3b514d3174c89af5d273e09b498ee",
   "requirements.txt": "cffdee5ffee75bff584b30a88349f1c4ddfd60c0f86f72eb4923a409d3acb7eb",
   "RIGHTS.md": "8b01c6d3afbf3df77b855b53f8ca4c5526fb1276d1b08cdc2eedafe18b4e226b",
-  "scripts/refresh_metadata.py": "0231b380df8ce6ca819b75b208949bb4248c1c0110318fecca1e0df3644f4293"
+  "scripts/refresh_metadata.py": "2ffb129b050e16b8b4f5ff6cbeb60c8aad0e75c6d866a17f8e2657d274f687e3"
 }
