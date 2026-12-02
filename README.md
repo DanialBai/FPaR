@@ -2,7 +2,7 @@
 
 ## Study overview
 
-**Hardship maps from one energy crisis hold in the next only when the fuel repeats** compares the 2021–2022 and January–March 2027 gas-led shocks using a restated 2021 price baseline for 15.9 million homes in England. Local French and US data test how costs and prices reorder neighbourhoods within 88 départements and 677 counties. The release contains the data and code for all five main figures, four supplementary figures and sixteen supplementary tables. [Study data and reproduction instructions](england/)
+**Hardship maps from one energy crisis hold in the next only when the fuel repeats** compares the 2021–2022 and January–March 2027 gas-led shocks using a restated 2021 price baseline for 15.9 million homes in England. Local French and US data test how costs and prices reorder neighbourhoods within 88 départements and 677 counties. A further stress test converts gas-heated houses and bungalows in England to heat pumps while keeping gas-heated flats on their existing systems. The release reproduces all six main figures, four supplementary figures and seventeen supplementary tables. [Study data and reproduction instructions](england/)
 
 ```bash
 python -m pip install -r england/requirements.txt
@@ -52,7 +52,7 @@ After reviewed changes to release files, run `python scripts/refresh_metadata.py
 
 ## Citation and rights
 
-Cite the archived data and code for version `2026-11-30` alongside the accompanying paper. [Version DOI 10.5281/zenodo.24692673](https://doi.org/10.5281/zenodo.24692673) · [Citation metadata](CITATION.cff)
+Cite the archived data and code for version `2026-12-02` alongside the accompanying paper. [FPaR on Zenodo (all versions)](https://doi.org/10.5281/zenodo.24692672) · [Citation metadata](CITATION.cff)
 
 See [RIGHTS.md](RIGHTS.md) for author-created material and third-party rights. Git preserves the exact stored bytes to keep checksums stable across Windows and Unix checkouts.
 

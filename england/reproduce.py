@@ -30,6 +30,7 @@ FIGURES = [
     ("fig_v1_03_fuel_turnover", "figure-3"),
     ("fig_v1_04_mechanism", "figure-4"),
     ("fig_v1_05_transfer", "figure-5"),
+    ("fig_v1_06_electrification", "figure-6"),
     ("fig_s03_continuous_gap", "supplementary-figure-1"),
     ("fig_s05_official_rule", "supplementary-figure-2"),
     ("fig_s02_exposure_distributions", "supplementary-figure-3"),
@@ -115,9 +116,19 @@ def build_tables(work):
     run("v1_tables.py", work, tables)
     run("systems_values.py", work, work / "country-values.tex", tables)
     run("restatement_table.py", DATA / "sensitivity/national-restatement.csv", tables / "table_restatement.tex")
+    heat = work / "heat-pumps"
+    run("electrification_analysis.py", DATA / "electrification", DATA, heat)
+    run("electrification_values.py", heat, heat / "values.tex", tables)
+    published = (REFERENCE / "values_electrification.tex").read_text(encoding="utf-8").splitlines()
+    calculated = (heat / "values.tex").read_text(encoding="utf-8").splitlines()
+    if [v for v in calculated if v.startswith(r"\newcommand")] != [v for v in published if v.startswith(r"\newcommand")]:
+        raise ValueError("Heat-pump values differ from the manuscript")
+    pd.testing.assert_frame_equal(pd.read_csv(heat / "map_shift_by_share.csv"),
+                                  pd.read_csv(REFERENCE / "figure-6-map-shift.csv"), rtol=1e-10, atol=1e-12)
+    print("Recalculated heat-pump exposure and hotspot turnover, including the Figure 6c intervals.", flush=True)
     references = sorted((REFERENCE / "tables").glob("*.tex"))
-    if [p.name[:2] for p in references] != [f"{n:02d}" for n in range(1, 17)]:
-        raise ValueError("Expected Supplementary Tables 1–16 in manuscript order")
+    if [p.name[:2] for p in references] != [f"{n:02d}" for n in range(1, 18)]:
+        raise ValueError("Expected Supplementary Tables 1–17 in manuscript order")
     for ref in references:
         calculated = tables / ("table_" + ref.stem.split("-", 1)[1] + ".tex")
         actual, expected = table_rows(calculated), table_rows(ref)
@@ -125,7 +136,7 @@ def build_tables(work):
             index = next((i for i, (a, b) in enumerate(zip(actual, expected)) if a != b), min(len(actual), len(expected)))
             raise ValueError(f"Supplementary Table {ref.name[:2]}, row {index + 1} differs: "
                              f"{actual[index:index + 1]} vs {expected[index:index + 1]}")
-    print("All numerical rows match Supplementary Tables 1–16, including confidence intervals and correlations.", flush=True)
+    print("All numerical rows match Supplementary Tables 1–17, including confidence intervals and correlations.", flush=True)
     return analyses
 
 
@@ -140,6 +151,7 @@ def draw_figures(work, analyses, panel_python):
         run("systems_figure.py", work, rendered, "--panel-a-file", rendered / "panel-a.pdf")
     else:
         run("systems_figure.py", work, rendered)
+    run("electrification_figure.py", work / "heat-pumps", rendered)
     return rendered
 
 
@@ -172,10 +184,15 @@ def main():
                 shutil.copyfile(folder / (source + suffix), output / (name + suffix))
         tables = output / "supplementary-tables"
         tables.mkdir(exist_ok=True)
+        # The previous release used numbers 15 and 16 for the last two tables.
+        for previous, current in (("15-coverage.tex", "16-coverage.tex"), ("16-restatement.tex", "17-restatement.tex")):
+            old = tables / previous
+            if old.is_file() and old.read_bytes() == (REFERENCE / "tables" / current).read_bytes():
+                old.unlink()
         for ref in sorted((REFERENCE / "tables").glob("*.tex")):
             shutil.copyfile(ref, tables / ref.name)
         shutil.copyfile(REFERENCE / "table-values.tex", tables / "table-values.tex")
-    print(f"Five main figures, four supplementary figures and sixteen supplementary tables written to {output}.", flush=True)
+    print(f"Six main figures, four supplementary figures and seventeen supplementary tables written to {output}.", flush=True)
 
 
 if __name__ == "__main__":
