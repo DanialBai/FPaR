@@ -1,12 +1,12 @@
-# Hardship maps from one energy crisis hold in the next only when the fuel repeats
+# Hardship maps under gas and electricity price crises
 
 Yunfei Bai, Aaron Tesfa Tsion, Raúl Rosales, Barbara Shollock and Wei He
 
-This release accompanies the heat-pump conversion manuscript of 2 December 2026. It prices heating, hot water and lighting for 15,890,923 English homes at April–September 2021 regional tariffs, then applies the 2021–2022 and January–March 2027 price shocks to the same housing and income baseline. Coverage spans 296 authorities and 33,755 neighbourhoods. Local hotspot rankings use 32,398 assessable neighbourhoods. The cross-country analysis ranks neighbourhoods within 294 English authorities, 88 metropolitan French départements and 677 US counties with at least 20 eligible neighbourhoods apiece.
+This release accompanies the price-case manuscript of 4 December 2026. It prices heating, hot water and lighting for 15,890,923 English homes at April–September 2021 regional tariffs, then applies the 2021–2022 and January–March 2027 price shocks to the same housing and income baseline. Coverage spans 296 authorities and 33,755 neighbourhoods. Local hotspot rankings use 32,398 assessable neighbourhoods. The cross-country analysis ranks neighbourhoods within 294 English authorities, 88 metropolitan French départements and 677 US counties with at least 20 eligible neighbourhoods apiece.
 
 ## Reproduce the paper
 
-From the repository root, use Python 3.13 and the pinned environment. The public reproduction runs offline from aggregate records.
+Run from the repository root with Python 3.13. The public reproduction uses the aggregate files in this repository.
 
 ```bash
 python -m pip install -r england/requirements.txt
@@ -14,34 +14,26 @@ python england/reproduce.py --verify-only
 python england/reproduce.py --recompute
 ```
 
-`--verify-only` checks the release files, reconstructs English hotspot membership, reranks French and US neighbourhoods within every system, recalculates heat-pump exposure and neighbourhood turnover, and checks the numerical rows of all 17 supplementary tables against the final manuscript. `--recompute` also recalculates the English scenario summaries, income and price sensitivities, authority outcomes and turnover curves before drawing the figures. Running without either flag redraws the figures with the archived English summaries and performs the same table and country checks.
+The first command after installation checks the archived files and calculates the local hotspot rankings, four price cases, dated international comparisons and heat-pump conversion results. It compares all 55 numerical cells of main Table 1 and the rows of all 20 supplementary tables with the manuscript, including both panels of Supplementary Table 17. The second command also recomputes the English baseline and sensitivity summaries from neighbourhood data and writes six main figures, eight supplementary figures, main Table 1 as CSV and the supplementary tables as LaTeX. To redraw with the archived English baseline summaries, run `python england/reproduce.py`. Arial is the manuscript’s typeface.
 
-The output directory defaults to `outputs/england/`. It contains Figures 1–6 and Supplementary Figures 1–4 as PDF and PNG, and the 17 supplementary tables as LaTeX in manuscript order. The paper's table layouts and captions are applied once the calculated rows agree. To include a table in LaTeX, load `booktabs`, `tabularx`, `array`, `graphicx` and `textcomp`, and input `supplementary-tables/table-values.tex` once. Use `--output DIRECTORY` for another destination.
-
-The original artwork uses Arial. Figure 5a was typeset separately with Matplotlib 3.9.4. For its original lettering, install the root `requirements.txt` in a second Python 3.9 environment, then pass that environment’s interpreter to the main Python 3.13 command. The figures use the same plotted data in both modes.
-
-```bash
-python england/reproduce.py --recompute --panel-a-python /path/to/python3.9
-```
+Outputs go to `outputs/england/` by default. Pass `--output DIRECTORY` for another destination. To use the supplementary tables in LaTeX, load `booktabs`, `tabularx`, `array`, `graphicx` and `textcomp`, then input `supplementary-tables/table-values.tex` once.
 
 ## Figures and tables
 
-| Item | What to reproduce | Principal inputs under `data/` |
+| Figures or tables | Analysis | Main inputs in `data/` |
 | --- | --- | --- |
-| Figure 1 | Who crosses the high-burden threshold at the two gas-led shocks and under other price combinations | `extension/england-reference-tariff.csv`, `extension/regional-tabulations.csv`, `summaries/price_surface_england.csv` |
-| Figure 2 | Hotspots shared, new or dropped in 2027, geography and the comparison with the official fuel-poverty rule | `primary/neighbourhood-aggregates.parquet`, `derived/authority-summary.csv`, `derived/authority-outlines.gpkg`, `derived/official-rule-neighbourhoods.csv` |
-| Figure 3 | Turnover as the relative fuel price changes, neighbourhood membership and profiles | `summaries/turnover_2021_basis.csv`, primary neighbourhood data, `derived/electricity-transition-profiles.csv` |
-| Figure 4 | Burden thresholds, baseline components and regional housing profiles | `extension/neighbourhood-extension.parquet`, `derived/regional-profiles.csv`, `derived/housing-profile-standard-deviations.csv`, `summaries/v1_results.json` |
-| Figure 5 | Predicted and reranked turnover, observed price moves, and which heating groups the shocks reach in each country | `summaries/england_systems.csv`, `summaries/england_turnover_curve.csv`, `france/results/`, `us/results/` |
-| Figure 6 | High-burden reach as houses convert to heat pumps, gas-to-electricity price pass-through and turnover of the most exposed quarter | `electrification/` national counts and neighbourhood burden components, and the England reference tariff |
-| Supplementary Figures 1–4 | Neighbourhood maps for the six English urban case studies (Supplementary Figure 1), the official-rule comparison, exposure distributions and cross-country turnover gradients | Case-area boundaries, `official_rule/`, `extension/regional-tabulations.csv`, local system records. [Detailed case studies](../README.md#six-english-urban-case-studies) |
-| Supplementary Tables 1–7 | Tariffs, 17 price states, changes in membership, sensitivity, hidden counts and fixed groups | `primary/`, `extension/`, `derived/` |
-| Supplementary Tables 8–12 | Income pairing, relative-price turnover, critical multipliers, housing profiles and block contributions | `sensitivity/`, `summaries/`, `derived/` |
-| Supplementary Tables 13–14 | Cross-country system results and cost-share groups | Country system records |
-| Supplementary Table 15 | High-burden shares by conversion fraction, seasonal performance and tariff | `electrification/national-tabulations.csv` |
-| Supplementary Tables 16–17 | English sample coverage and baseline restatement | English neighbourhoods and `sensitivity/national-restatement.csv` |
-
-**How to read Figure 5a.** Each point is a local housing system. Its axes show predicted turnover and turnover calculated by reranking neighbourhoods for the same shock. Supplementary Table 13 reports their Pearson correlation across systems. Figure 2a uses “New” for the 320 English hotspots entering in 2027 and “Dropped” for the 306 leaving since the earlier crisis.
+| Figure 1 and Table 1 | Burden and local turnover under the four price cases and dated tariffs | England reference tariffs, price surface, neighbourhood burdens and heating-group counts |
+| Figures 2 and 3 | Hotspots shared, entering or leaving under the 2027 cap and single-fuel stresses | Neighbourhood burdens, official fuel-poverty rates, authority outlines and transition profiles |
+| Figure 4 | Burden thresholds, income and housing across the electric-heating gradient | Primary and extension neighbourhood aggregates and official-rule comparisons |
+| Figure 5 | Local turnover across England, France and the United States | Country system records, turnover curves, dated prices and England’s price surface |
+| Figure 6 | Heat-pump conversion by housing efficiency, income and order of conversion | National conversion effects, conversion-order tabulations and neighbourhood rankings |
+| Supplementary Figures 1–4 | Hotspot ranks, six English case-area maps, the official-rule comparison and turnover from the 2021 baseline | Neighbourhood burdens, boundaries, official-rule rates and turnover curves |
+| Supplementary Figures 5–8 | Regional and housing exposure, regional hotspot profiles, cross-country turnover and heat-pump performance | Regional tabulations, housing profiles, country records and conversion aggregates |
+| Supplementary Tables 1–6 | Tariffs, burden, comparison groups and sensitivity of hotspot membership | Primary and extension neighbourhood records, reference tariffs and regional counts |
+| Supplementary Tables 7–13 | Income pairing, classification, relative prices, critical multipliers, housing profiles, model contributions and electric heating | Neighbourhoods, income bounds, price sensitivities and model summaries |
+| Supplementary Tables 14–15 | Turnover under single-fuel stresses and dated prices in three countries | English authorities, French départements, US counties and their underlying neighbourhoods and tariffs |
+| Supplementary Tables 16–18 | Who gains from conversion, the order of uptake and seasonal performance | `electrification/` national totals, group effects and local rank inputs |
+| Supplementary Tables 19–20 | English sample coverage and restatement of the baseline energy cost | English neighbourhood records and `sensitivity/national-restatement.csv` |
 
 ## Data sources
 
@@ -53,9 +45,9 @@ python england/reproduce.py --recompute --panel-a-python /path/to/python3.9
 
 The CREATE run covers 15,890,923 homes in 296 English authorities. The conversion pool contains 10,574,866 gas-heated houses and bungalows. The model retains the same delivered heat and income, uses boiler efficiency 0.90 and evaluates seasonal performance factors of 2.5, 2.8 and 3.5. The central case samples conversion shares of 0, 10, 25, 50, 75 and 100% within authorities. Gas-heated flats and maisonettes retain their boilers.
 
-The three national CSV files in `data/electrification/` contain heating-group counts and sums by tariff and conversion scenario, paired conversion effects, and housing-stock summaries. The neighbourhood Parquet contains one row per assessable neighbourhood and conversion scenario (32,398 areas × ten scenarios). The three baseline burden components are divided by the local tenth-percentile income. Columns prefixed `p90_` give mean burden under the named tariff and `above10_` gives the number of homes reaching the 10% threshold. The scenario encodes conversion fraction and seasonal performance. National reach uses all core homes. The map compares each authority’s most exposed quarter with the same authority’s quarter at the 2027 unit rates before conversion.
+National CSVs in `data/electrification/` contain tariff and heating-group totals, conversion effects by income, tenure and dwelling characteristics, counts by order of conversion, and break-even price histograms. The public Parquet files contain the conversion pool in each of 32,398 assessable neighbourhoods, burden inputs for ten random-order scenarios, and corresponding inputs for nine conversion variants. The local list is the most exposed quarter within each authority with at least 20 eligible neighbourhoods. For the conversion-order comparison, turnover uses the 2021 list of the same converted stock as its reference.
 
-The source checksums from CREATE job 39013233 are in `data/electrification/manifest.json`. The authorised upstream run requires the existing restated property panels and regional multi-register tariffs. From the FPaR root, set `FUEL_RISK_ROOT` to the project path and submit `england/code/run_electrify.sh` with Slurm. `england/code/export_electrification.py` projects its output to the public data schema. The standard reproduction command recalculates the national percentages, manuscript conversion values, the Figure 6 map shifts and interquartile ranges, and all rows in Supplementary Table 15.
+The detailed run on King’s College London CREATE supplied the aggregates and file hashes in `data/electrification/manifest.json`. To rerun from authorised property inputs, set `FUEL_RISK_ROOT` to the original project and submit `sbatch england/code/run_electrify_detail.sh` from the FPaR root. The export program verifies the source hashes and writes the public neighbourhood and national files. The public reproduction begins with those files.
 
 ## Upstream calculations
 

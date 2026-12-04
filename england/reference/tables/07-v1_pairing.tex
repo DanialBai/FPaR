@@ -1,0 +1,19 @@
+\begin{table}[htbp]
+\centering\footnotesize\setlength{\tabcolsep}{3pt}
+\caption{Hidden hotspots under the 2027 cap when homes are tested at other income positions.}
+\label{tab:v1-pairing}
+\resizebox{\ifdim\width>\linewidth\linewidth\else\width\fi}{!}{%
+\begin{tabular}{@{}lrrr@{}}
+\toprule
+Income position & Hidden & Jaccard with tenth percentile & Rank $\rho$ with tenth percentile \\
+\midrule
+25th percentile of local income & 4,387 & 0.73 & 0.956 \\
+Median local income & 4,484 & 0.56 & 0.843 \\
+Mean probability over all incomes & 4,401 & 0.65 & 0.936 \\
+Incomes in the order of costs (bound) & 4,288 & 0.58 & 0.876 \\
+Incomes in reverse order of costs (bound) & 4,390 & 0.69 & 0.946 \\
+\bottomrule
+\end{tabular}}
+\medskip
+\begin{minipage}{0.98\linewidth}\footnotesize\textit{Notes:} Jaccard indices compare hidden lists, and Spearman's $\rho$ compares neighbourhood exposure ranks. Both use the 2027 cap at the local income tenth percentile as their reference. The two bounds pair costs and income quantiles within each neighbourhood, in the same or reverse order.\end{minipage}
+\end{table}

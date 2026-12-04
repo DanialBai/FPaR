@@ -1,0 +1,12 @@
+Measure,S0,S3,S4,S6d,S7
+Price case,1,2,2,1,2
+Gas unit rate (2021 = 1),1.0,4.4,3.1,2.4,3.3
+Electricity unit rate (2021 = 1),1.0,2.8,1.8,1.4,1.7
+Relative price move,1.00,0.62,0.58,0.58,0.53
+Electricity-to-gas price per kWh,5.7,3.5,3.3,3.3,3.0
+Heat-pump-to-gas-boiler heat cost,1.82,1.13,1.06,1.06,0.96
+Homes at high burden (%),10.6,86.9,70.4,55.8,73.8
+Homes at high burden in the least electric neighbourhoods (%),7,87,71,56,75
+Homes at high burden in the most electric neighbourhoods (%),23,85,63,50,63
+Most exposed quarter replaced since 2021 (%),0,10,11,11,13
+Most electric neighbourhoods in the most exposed quarter (%),56,37,32,31,28

@@ -11,7 +11,13 @@ import pandas as pd
 def export(source, frame_path, destination):
     manifest = json.loads((source / "manifest.json").read_text(encoding="utf-8"))
     national_tables = ("national-tabulations.csv", "stock-groups.csv", "conversion-effects.csv")
-    for name in (*national_tables, "neighbourhood-scenarios.parquet"):
+    detailed = "neighbourhood-variants.parquet" in manifest["sha256"]
+    if detailed:
+        national_tables += ("variant-tabulations.csv", "variant-converted.csv", "conversion-effects-detail.csv", "break-even.csv")
+    neighbourhood_files = ["neighbourhood-scenarios.parquet"]
+    if detailed:
+        neighbourhood_files.append("neighbourhood-variants.parquet")
+    for name in (*national_tables, *neighbourhood_files):
         with (source / name).open("rb") as stream:
             if hashlib.file_digest(stream, "sha256").hexdigest() != manifest["sha256"][name]:
                 raise ValueError(f"CREATE checksum mismatch for {name}")
@@ -34,6 +40,18 @@ def export(source, frame_path, destination):
 
     destination.mkdir(parents=True, exist_ok=True)
     ranked.to_parquet(destination / "neighbourhood-rank-inputs.parquet", compression="zstd", index=False)
+    if detailed:
+        pool = pd.read_parquet(source / "neighbourhood-scenarios.parquet", columns=["lsoa21cd", "gas_houses"])
+        pool = pool.loc[pool.lsoa21cd.isin(eligible)].drop_duplicates().sort_values("lsoa21cd")
+        if pool.lsoa21cd.duplicated().any() or set(pool.lsoa21cd) != set(eligible):
+            raise ValueError("Conversion pool must be fixed across scenarios and cover all ranked areas")
+        columns = ["lsoa21cd", "variant", "converted", "burden_gas_s0", "burden_electricity_s0", "burden_fixed_s0"]
+        variants = pd.read_parquet(source / "neighbourhood-variants.parquet", columns=columns)
+        variants = variants.loc[variants.lsoa21cd.isin(eligible)].sort_values(["variant", "lsoa21cd"])
+        if variants.duplicated(["variant", "lsoa21cd"]).any() or not variants.groupby("variant").size().eq(len(eligible)).all():
+            raise ValueError("Incomplete neighbourhood conversion variants")
+        pool.to_parquet(destination / "neighbourhood-conversion-pool.parquet", compression="zstd", index=False)
+        variants.to_parquet(destination / "neighbourhood-variant-rank-inputs.parquet", compression="zstd", index=False)
     for name in (*national_tables, "manifest.json"):
         shutil.copyfile(source / name, destination / name)
 

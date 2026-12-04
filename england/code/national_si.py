@@ -133,14 +133,18 @@ def build_tables(out: Path) -> dict:
 
     # price states
     rows = []
+    dates = dict(S0="Apr--Sep 2021", S1="Oct 2021--Mar 2022", S2="Apr--Sep 2022",
+                 S3="late 2022, unmitigated", S4="late 2022, guarantee", S6a="Jan--Mar 2026",
+                 S6b="Apr--Jun 2026", S6c="Jul--Sep 2026", S6d="Oct--Dec 2026", S7="Jan--Mar 2027")
     for s in ALL_STATES:
-        rows.append(row(STATE_LABEL[s], STATE_NOTE[s], p(frame["above10_" + s].sum() / n), p(frame["above20_" + s].sum() / n),
+        label = f"{s} ({dates[s]})" if s in dates else STATE_LABEL[s]
+        rows.append(row(label, p(frame["above10_" + s].sum() / n), p(frame["above20_" + s].sum() / n),
                         p(frame["mass_" + s].sum() / n), p(np.average(core["p90_" + s], weights=core.core_properties)),
                         c(nv.half_risk(frame, s).sum())))
     rows.insert(TARIFFS, r"\midrule")
     (out / "table_states.tex").write_text(table(
-        "Seventeen price states on the fixed England baseline.", "tab:supp-states", "l>{\\raggedright\\arraybackslash}p{0.36\\linewidth}rrrrr",
-        row("State", "Definition", "\\shortstack{P90 burden\\\\$\\geq10\\%$ (\\%)}", "\\shortstack{P90 burden\\\\$\\geq20\\%$ (\\%)}",
+        "Seventeen price states on the fixed England baseline.", "tab:supp-states", "lrrrrr",
+        row("Tariff or price stress", "\\shortstack{P90 burden\\\\$\\geq10\\%$ (\\%)}", "\\shortstack{P90 burden\\\\$\\geq20\\%$ (\\%)}",
             "\\shortstack{Mean\\\\probability (\\%)}", "\\shortstack{Mean P90\\\\burden (\\%)}", "\\shortstack{Half-risk\\\\LSOAs}"), rows,
         f"Shares and means are over the {c(n)} core properties under actual-region Direct Debit tariffs. Mean probability integrates over the fitted local income distributions. Half-risk LSOAs sum, over authorities, the neighbourhoods carrying half of each authority's modelled exceedance mass, of {c(len(core))} with core properties.", sep="2.6pt"), encoding="utf-8")
 

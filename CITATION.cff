@@ -2,9 +2,9 @@ cff-version: 1.2.0
 message: "Cite the accompanying study and identify the Git commit used for the analysis."
 type: software
 title: "FPaR: data and code for household fuel price risk in England, France and the United States"
-version: "2026-12-02"
-doi: "10.5281/zenodo.24760434"
-date-released: "2026-12-02"
+version: "2026-12-04"
+doi: "10.5281/zenodo.24692672"
+date-released: "2026-12-04"
 url: "https://github.com/DanialBai/FPaR"
 repository-code: "https://github.com/DanialBai/FPaR"
 authors:
@@ -18,7 +18,7 @@ authors:
     given-names: Barbara
   - family-names: He
     given-names: Wei
-abstract: "Analysis code and aggregate data for Hardship maps from one energy crisis hold in the next only when the fuel repeats. The release includes the England heat-pump conversion scenarios and detailed case studies of household fuel price risk in six English urban areas."
+abstract: "Analysis code and aggregate data for Hardship maps under gas and electricity price crises. Four fuel-price cases, local rankings in England, France and the United States, and the order and performance of heat-pump conversions in England. Includes the six English urban case studies."
 keywords:
   - fuel poverty
   - energy burden

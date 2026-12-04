@@ -3,6 +3,7 @@
 import argparse
 import hashlib
 import json
+import re
 import shutil
 import subprocess
 import sys
@@ -24,18 +25,13 @@ import national_analysis as analysis
 import national_figures as graphics
 import national_si as supplement
 
-FIGURES = [
-    ("fig_v1_01_2027_shock", "figure-1"),
-    ("fig_v1_02_hidden_map", "figure-2"),
-    ("fig_v1_03_fuel_turnover", "figure-3"),
-    ("fig_v1_04_mechanism", "figure-4"),
-    ("fig_v1_05_transfer", "figure-5"),
-    ("fig_v1_06_electrification", "figure-6"),
-    ("fig_s03_continuous_gap", "supplementary-figure-1"),
-    ("fig_s05_official_rule", "supplementary-figure-2"),
-    ("fig_s02_exposure_distributions", "supplementary-figure-3"),
-    ("fig_s_systems", "supplementary-figure-4"),
-]
+MAIN_FIGURES = ["fig_v2_01_price_cases", "fig_v2_02_hidden_map", "fig_v2_03_stress_tests",
+                "fig_v2_04_mechanism", "fig_v2_05_transfer", "fig_v2_06_conversion"]
+SUPPLEMENTARY_FIGURES = ["fig_v2_s_hotspot_quadrants", "fig_s03_continuous_gap", "fig_s05_official_rule",
+                         "fig_v2_s_turnover_curve", "fig_v2_s_exposure_distributions", "fig_v2_s_regional_profiles",
+                         "fig_v2_s_systems", "fig_v2_s_conversion_performance"]
+FIGURES = [(stem, f"figure-{i}") for i, stem in enumerate(MAIN_FIGURES, 1)]
+FIGURES += [(stem, f"supplementary-figure-{i}") for i, stem in enumerate(SUPPLEMENTARY_FIGURES, 1)]
 
 
 def verify_files():
@@ -104,9 +100,49 @@ def prepare_results(work, recompute):
 
 
 def table_rows(path):
-    body = path.read_text(encoding="utf-8-sig").split("\\midrule\n", 1)[1].split("\\bottomrule", 1)[0]
-    return [[cell.strip() for cell in line.strip()[:-2].split(" & ")]
-            for line in body.splitlines() if line.strip().endswith(r"\\")]
+    # The conversion-order table has two independent tabular environments.
+    rows = []
+    for part in path.read_text(encoding="utf-8-sig").split(r"\bottomrule")[:-1]:
+        body = part.split("\\midrule\n", 1)[1]
+        rows.extend([[cell.strip() for cell in re.split(r"(?<!\\)&", line.strip()[:-2])]
+                     for line in body.splitlines() if line.strip().endswith(r"\\")])
+    if not rows:
+        raise ValueError(f"No numerical rows found in {path}")
+    return rows
+
+
+def verify_macros(path):
+    def macros(p):
+        return [line for line in p.read_text(encoding="utf-8-sig").splitlines() if line.startswith(r"\newcommand")]
+    expected = macros(REFERENCE / path.name)
+    if not expected or macros(path) != expected:
+        raise ValueError(f"Manuscript values differ in {path.name}")
+
+
+def main_table(work):
+    cases = json.loads((work / "cases_results.json").read_text(encoding="utf-8"))
+    housing = json.loads((work / "v5_results.json").read_text(encoding="utf-8"))
+    heat = json.loads((DATA / "electrification/manifest.json").read_text(encoding="utf-8"))
+    result = {}
+    for state in ("S0", "S3", "S4", "S6d", "S7"):
+        tariff = cases["dated_states"][state]
+        turnover = cases["points"][state.lower()]["replaced_since_2021"]["mean"]
+        result[state] = {
+            "Price case": str(tariff["case"]),
+            "Gas unit rate (2021 = 1)": f"{tariff['gas']:.1f}",
+            "Electricity unit rate (2021 = 1)": f"{tariff['electricity']:.1f}",
+            "Relative price move": f"{tariff['relative_price_move']:.2f}",
+            "Electricity-to-gas price per kWh": f"{tariff['price_ratio']:.1f}",
+            "Heat-pump-to-gas-boiler heat cost": f"{tariff['price_ratio'] * heat['eta'] / heat['spf_central']:.2f}",
+            "Homes at high burden (%)": f"{100 * tariff['homes_high']:.1f}",
+            "Homes at high burden in the least electric neighbourhoods (%)": f"{100 * housing['homes_high_least_electric'][state]:.0f}",
+            "Homes at high burden in the most electric neighbourhoods (%)": f"{100 * housing['homes_high_most_electric'][state]:.0f}",
+            "Most exposed quarter replaced since 2021 (%)": f"{100 * turnover:.0f}",
+            "Most electric neighbourhoods in the most exposed quarter (%)": f"{100 * housing['most_electric_on_list'][state]:.0f}",
+        }
+    calculated = pd.DataFrame(result).rename_axis("Measure")
+    pd.testing.assert_frame_equal(calculated, pd.read_csv(REFERENCE / "table-1.csv", dtype=str, index_col="Measure"))
+    calculated.to_csv(work / "table-1.csv")
 
 
 def build_tables(work):
@@ -116,19 +152,30 @@ def build_tables(work):
     run("v1_tables.py", work, tables)
     run("systems_values.py", work, work / "country-values.tex", tables)
     run("restatement_table.py", DATA / "sensitivity/national-restatement.csv", tables / "table_restatement.tex")
+
     heat = work / "heat-pumps"
-    run("electrification_analysis.py", DATA / "electrification", DATA, heat)
-    run("electrification_values.py", heat, heat / "values.tex", tables)
-    published = (REFERENCE / "values_electrification.tex").read_text(encoding="utf-8").splitlines()
-    calculated = (heat / "values.tex").read_text(encoding="utf-8").splitlines()
-    if [v for v in calculated if v.startswith(r"\newcommand")] != [v for v in published if v.startswith(r"\newcommand")]:
-        raise ValueError("Heat-pump values differ from the manuscript")
+    for script in ["electrification_analysis.py", "electrification_detail_analysis.py"]:
+        run(script, DATA / "electrification", DATA, heat)
+    run("electrification_values.py", heat, heat / "values_electrification.tex", tables)
+    run("electrification_detail_values.py", heat, heat / "values_electrification_detail.tex", tables)
+    verify_macros(heat / "values_electrification.tex")
+    verify_macros(heat / "values_electrification_detail.tex")
     pd.testing.assert_frame_equal(pd.read_csv(heat / "map_shift_by_share.csv"),
                                   pd.read_csv(REFERENCE / "figure-6-map-shift.csv"), rtol=1e-10, atol=1e-12)
-    print("Recalculated heat-pump exposure and hotspot turnover, including the Figure 6c intervals.", flush=True)
+
+    for script in ["v4_analysis.py", "v5_analysis.py"]:
+        run(script, DATA, work)
+    run("cases_analysis.py", DATA, work, DATA / "electrification")
+    run("v4_values.py", work, work / "values_v4.tex", tables)
+    run("v5_values.py", work, work / "values_v5.tex")
+    run("cases_values.py", work, work / "values_cases.tex")
+    run("systems_dated.py", work, work / "values_systems_dated.tex", tables)
+    for name in ["v4", "v5", "cases", "systems_dated"]:
+        verify_macros(work / f"values_{name}.tex")
+    main_table(work)
     references = sorted((REFERENCE / "tables").glob("*.tex"))
-    if [p.name[:2] for p in references] != [f"{n:02d}" for n in range(1, 18)]:
-        raise ValueError("Expected Supplementary Tables 1–17 in manuscript order")
+    if [p.name[:2] for p in references] != [f"{n:02d}" for n in range(1, 21)]:
+        raise ValueError("Expected Supplementary Tables 1–20 in manuscript order")
     for ref in references:
         calculated = tables / ("table_" + ref.stem.split("-", 1)[1] + ".tex")
         actual, expected = table_rows(calculated), table_rows(ref)
@@ -136,22 +183,28 @@ def build_tables(work):
             index = next((i for i, (a, b) in enumerate(zip(actual, expected)) if a != b), min(len(actual), len(expected)))
             raise ValueError(f"Supplementary Table {ref.name[:2]}, row {index + 1} differs: "
                              f"{actual[index:index + 1]} vs {expected[index:index + 1]}")
-    print("All numerical rows match Supplementary Tables 1–17, including confidence intervals and correlations.", flush=True)
+    print("Recalculated the four price cases, dated system rankings and conversion orders. "
+          "Main Table 1, all 20 supplementary tables and the reference value macros match the manuscript.", flush=True)
     return analyses
 
 
-def draw_figures(work, analyses, panel_python):
+def draw_figures(work, analyses):
     rendered = work / "figures"
+    rendered.mkdir()
     graphics.configure_style()
-    graphics.threshold_panel(work)
     supplement.figures(rendered, analyses)
-    run("v1_figures.py", DATA, work, work, rendered)
-    if panel_python:
-        run("systems_figure.py", work, rendered, "--panel-a-only", python=panel_python)
-        run("systems_figure.py", work, rendered, "--panel-a-file", rendered / "panel-a.pdf")
-    else:
-        run("systems_figure.py", work, rendered)
-    run("electrification_figure.py", work / "heat-pumps", rendered)
+    shared = ["--output", rendered]
+    run("figure_one.py", "--cases", work, "--summaries", work, *shared)
+    run("figure_two.py", "--release", DATA, "--summaries", work, *shared)
+    run("figure_three.py", "--release", DATA, *shared)
+    run("figure_four.py", "--release", DATA, "--summaries", work, "--cases", work, *shared)
+    run("figure_five.py", "--summaries", work, "--cases", work, *shared)
+    run("figure_six.py", "--data", work / "heat-pumps", *shared)
+    run("supplementary_figure_four.py", "--summaries", work, *shared)
+    run("supplementary_figure_five.py", "--release", DATA, *shared)
+    run("supplementary_figure_six.py", "--release", DATA, *shared)
+    run("supplementary_figure_seven.py", "--summaries", work, *shared)
+    run("supplementary_figure_eight.py", "--summaries", work / "heat-pumps", *shared)
     return rendered
 
 
@@ -160,7 +213,7 @@ def main():
     parser.add_argument("--verify-only", action="store_true", help="Check data, hotspot counts, country rankings and table rows.")
     parser.add_argument("--recompute", action="store_true", help="Recalculate English scenario and local-system summaries from neighbourhoods.")
     parser.add_argument("--output", type=Path, default=ROOT / "outputs/england")
-    parser.add_argument("--panel-a-python", type=Path, metavar="PYTHON", help="Use the original Matplotlib 3.9.4 renderer for Figure 5a.")
+    parser.add_argument("--panel-a-python", type=Path, metavar="PYTHON", help=argparse.SUPPRESS)
     args = parser.parse_args()
     if not analysis.PUBLIC_DATA:
         parser.error("Unset FUEL_RISK_ANALYSIS_ROOT to reproduce this release.")
@@ -176,23 +229,33 @@ def main():
         analyses = build_tables(work)
         if args.verify_only:
             return
-        rendered = draw_figures(work, analyses, args.panel_a_python.resolve() if args.panel_a_python else None)
+        rendered = draw_figures(work, analyses)
         output.mkdir(parents=True, exist_ok=True)
         for source, name in FIGURES:
             for suffix in (".pdf", ".png"):
                 folder = rendered if (rendered / (source + suffix)).exists() else work
                 shutil.copyfile(folder / (source + suffix), output / (name + suffix))
+        shutil.copyfile(work / "table-1.csv", output / "table-1.csv")
         tables = output / "supplementary-tables"
         tables.mkdir(exist_ok=True)
-        # The previous release used numbers 15 and 16 for the last two tables.
-        for previous, current in (("15-coverage.tex", "16-coverage.tex"), ("16-restatement.tex", "17-restatement.tex")):
-            old = tables / previous
-            if old.is_file() and old.read_bytes() == (REFERENCE / "tables" / current).read_bytes():
-                old.unlink()
+        # Remove superseded files from older runs if their bytes match the released tables.
+        old_tables = {
+            "07-classification.tex": "2067fcc61545a7ceee62f734c6ab17487d3ca35d6f7f03d7a22539a94a1dd2fb",
+            "08-v1_pairing.tex": "0811d286313c635c7a80d00a0a6970b06973d4eb77a3c9373360258d4a710aec",
+            "13-sys_overview.tex": "c30be62b34e32d1ecd017e35991ae561ed280cf9da9d8e06e65381d79d268a6d",
+            "14-sys_groups.tex": "fc6fc0be93e571a08b7889b06d77c8decbc85822d6c26e26aefa43782f418106",
+            "15-electrification.tex": "f3e4a9e8b03f02f0bbf2c13a4c5a13d29afe7cb745f7fd0abc2c52dbc7146965",
+            "16-coverage.tex": "cc88cfa30032a4f506ac82a810b3c0d482fc4706d37fdc7d7596b2778d50ba02",
+            "17-restatement.tex": "a7456f9f2d089ae2bebb6ce20755f6acc1e4b9069017b36461695002da6d2c69",
+        }
+        for name, sha in old_tables.items():
+            path = tables / name
+            if path.is_file() and hashlib.sha256(path.read_bytes()).hexdigest() == sha:
+                path.unlink()
         for ref in sorted((REFERENCE / "tables").glob("*.tex")):
             shutil.copyfile(ref, tables / ref.name)
         shutil.copyfile(REFERENCE / "table-values.tex", tables / "table-values.tex")
-    print(f"Six main figures, four supplementary figures and seventeen supplementary tables written to {output}.", flush=True)
+    print(f"Six main figures, eight supplementary figures and twenty supplementary tables written to {output}.", flush=True)
 
 
 if __name__ == "__main__":

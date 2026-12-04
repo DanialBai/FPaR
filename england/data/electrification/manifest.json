@@ -19,6 +19,45 @@
  "mean_gas_standing_s0": 97.09350000000003,
  "baseline_reach_gap": 0.0,
  "baseline_max_relative_gap": 6.3876987769217455e-16,
+ "graded_spf": {
+  "AB": 3.2,
+  "C": 3.0,
+  "D": 2.8,
+  "EFG": 2.5
+ },
+ "income_cuts": [
+  11576.5,
+  13521.0,
+  14955.4,
+  16393.7
+ ],
+ "rules": [
+  "least_efficient",
+  "most_efficient",
+  "low_income",
+  "high_income",
+  "owner",
+  "social",
+  "high_burden"
+ ],
+ "rule_shares": [
+  0.25,
+  0.5,
+  0.75
+ ],
+ "variant_states": [
+  "S0",
+  "S3",
+  "S4",
+  "S6b",
+  "S6c",
+  "S6d",
+  "S7",
+  "gas_3x",
+  "electricity_3x",
+  "common_3x",
+  "gas_S0_electricity_S7"
+ ],
  "reach": {
   "0.00|2.8": {
    "S0": 0.1062665145378906,
@@ -291,11 +330,16 @@
    "gas_3x_pass_9": 0.7703159218630661
   }
  },
- "seconds": 6959.2999999999965,
+ "seconds": 3736.300000000001,
  "sha256": {
-  "neighbourhood-scenarios.parquet": "06432db927e48af66dd289df5b418273fc89395c9c3901fae33aa763b0220aff",
+  "neighbourhood-scenarios.parquet": "e6487395fad086022b9f58013e4a1127f79b900b6d9f5c12f8aedefb98b5ec08",
   "national-tabulations.csv": "65c64d8fceed604a5a016a31ef11ba3c09e1406ed47b8faf1b71a10118490708",
   "conversion-effects.csv": "69c1bf3991655fa568895fdf9efd8ad860533fb380cf1c6f3dab22ab3eb1e271",
-  "stock-groups.csv": "e3173f39990eef67a4df90f2ed9c23b26859476d99f951b8cdc82f7b6ca82ad9"
+  "stock-groups.csv": "e3173f39990eef67a4df90f2ed9c23b26859476d99f951b8cdc82f7b6ca82ad9",
+  "neighbourhood-variants.parquet": "bdd4f91a5d93a0fb35a04c3d92cd01062f30d7166eaa037df3f893f564974555",
+  "variant-tabulations.csv": "fa5d2a8bdefcaec740b4ee37610c74d8257b60ad51c44129a8a280ab4e827bcf",
+  "conversion-effects-detail.csv": "afa0e198e4e2845757a59a6a61c937355d7080d51e382318ba5fcd9e2be0a5e9",
+  "variant-converted.csv": "ca97b8ef90c0ef0965390d334fe125de2fcf14b67d8e1e06803e7d3b42f284a8",
+  "break-even.csv": "d9cc3798384fe1789e89bccbfc3bed84410478da1c865a6c279642a7d9b1a683"
  }
 }
