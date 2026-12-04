@@ -52,7 +52,7 @@ After reviewed changes to release files, run `python scripts/refresh_metadata.py
 
 ## Citation and rights
 
-Choose version `2026-12-04` when citing the data and code for this paper. [FPaR archive on Zenodo](https://doi.org/10.5281/zenodo.24692672) · [Citation metadata](CITATION.cff)
+Cite the archived data and code for version `2026-12-04` alongside the accompanying paper. [Version DOI 10.5281/zenodo.24838202](https://doi.org/10.5281/zenodo.24838202) · [Citation metadata](CITATION.cff)
 
 See [RIGHTS.md](RIGHTS.md) for author-created material and third-party rights. Git preserves the exact stored bytes to keep checksums stable across Windows and Unix checkouts.
 
