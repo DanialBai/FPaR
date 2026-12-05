@@ -29,7 +29,7 @@ MAIN_FIGURES = ["fig_v2_01_price_cases", "fig_v2_02_hidden_map", "fig_v2_03_stre
                 "fig_v2_04_mechanism", "fig_v2_05_transfer", "fig_v2_06_conversion"]
 SUPPLEMENTARY_FIGURES = ["fig_v2_s_hotspot_quadrants", "fig_s03_continuous_gap", "fig_s05_official_rule",
                          "fig_v2_s_turnover_curve", "fig_v2_s_exposure_distributions", "fig_v2_s_regional_profiles",
-                         "fig_v2_s_systems", "fig_v2_s_conversion_performance"]
+                         "fig_v2_s_systems", "fig_v2_s_conversion_performance", "fig_v2_s_retail_price_moves"]
 FIGURES = [(stem, f"figure-{i}") for i, stem in enumerate(MAIN_FIGURES, 1)]
 FIGURES += [(stem, f"supplementary-figure-{i}") for i, stem in enumerate(SUPPLEMENTARY_FIGURES, 1)]
 
@@ -119,6 +119,23 @@ def verify_macros(path):
         raise ValueError(f"Manuscript values differ in {path.name}")
 
 
+def prepare_retail(work, recompute):
+    archived = DATA / "retail"
+    source = archived
+    if recompute:
+        source = work / "retail"
+        run("retail_strip_compute.py", "--raw", archived / "raw", "--output", source)
+        table = "retail_relative_price_moves.csv"
+        pd.testing.assert_frame_equal(pd.read_csv(source / table), pd.read_csv(archived / table), check_exact=True)
+        summary = "retail_strip_summary.json"
+        if json.loads((source / summary).read_text(encoding="utf-8")) != json.loads((archived / summary).read_text(encoding="utf-8")):
+            raise ValueError("Eurostat or EIA retail price summaries differ from the archive.")
+    run("retail_values.py", source, work / "values_retail.tex")
+    verify_macros(work / "values_retail.tex")
+    print("Verified the 20 retail price values used in the manuscript and supplement.", flush=True)
+    return source
+
+
 def main_table(work):
     cases = json.loads((work / "cases_results.json").read_text(encoding="utf-8"))
     housing = json.loads((work / "v5_results.json").read_text(encoding="utf-8"))
@@ -188,7 +205,7 @@ def build_tables(work):
     return analyses
 
 
-def draw_figures(work, analyses):
+def draw_figures(work, analyses, retail):
     rendered = work / "figures"
     rendered.mkdir()
     graphics.configure_style()
@@ -198,20 +215,21 @@ def draw_figures(work, analyses):
     run("figure_two.py", "--release", DATA, "--summaries", work, *shared)
     run("figure_three.py", "--release", DATA, *shared)
     run("figure_four.py", "--release", DATA, "--summaries", work, "--cases", work, *shared)
-    run("figure_five.py", "--summaries", work, "--cases", work, *shared)
+    run("figure_five.py", "--summaries", work, "--cases", work, "--retail", retail, *shared)
     run("figure_six.py", "--data", work / "heat-pumps", *shared)
     run("supplementary_figure_four.py", "--summaries", work, *shared)
     run("supplementary_figure_five.py", "--release", DATA, *shared)
     run("supplementary_figure_six.py", "--release", DATA, *shared)
     run("supplementary_figure_seven.py", "--summaries", work, *shared)
     run("supplementary_figure_eight.py", "--summaries", work / "heat-pumps", *shared)
+    run("supplementary_figure_nine.py", "--retail", retail, "--cases", work, *shared)
     return rendered
 
 
 def main():
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument("--verify-only", action="store_true", help="Check data, hotspot counts, country rankings and table rows.")
-    parser.add_argument("--recompute", action="store_true", help="Recalculate English scenario and local-system summaries from neighbourhoods.")
+    parser.add_argument("--recompute", action="store_true", help="Recalculate English neighbourhood summaries and the Eurostat and EIA retail price series.")
     parser.add_argument("--output", type=Path, default=ROOT / "outputs/england")
     parser.add_argument("--panel-a-python", type=Path, metavar="PYTHON", help=argparse.SUPPRESS)
     args = parser.parse_args()
@@ -226,10 +244,11 @@ def main():
     with tempfile.TemporaryDirectory(prefix="fpar-restated-") as directory:
         work = Path(directory)
         prepare_results(work, args.recompute)
+        retail = prepare_retail(work, args.recompute)
         analyses = build_tables(work)
         if args.verify_only:
             return
-        rendered = draw_figures(work, analyses)
+        rendered = draw_figures(work, analyses, retail)
         output.mkdir(parents=True, exist_ok=True)
         for source, name in FIGURES:
             for suffix in (".pdf", ".png"):
@@ -255,7 +274,7 @@ def main():
         for ref in sorted((REFERENCE / "tables").glob("*.tex")):
             shutil.copyfile(ref, tables / ref.name)
         shutil.copyfile(REFERENCE / "table-values.tex", tables / "table-values.tex")
-    print(f"Six main figures, eight supplementary figures and twenty supplementary tables written to {output}.", flush=True)
+    print(f"Six main figures, nine supplementary figures and twenty supplementary tables written to {output}.", flush=True)
 
 
 if __name__ == "__main__":

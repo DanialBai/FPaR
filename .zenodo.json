@@ -1,7 +1,7 @@
 {
   "title": "FPaR: data and code for household fuel price risk in England, France and the United States",
   "upload_type": "software",
-  "version": "2026-12-04",
+  "version": "2026-12-05",
   "access_right": "open",
   "license": "notspecified",
   "creators": [
@@ -26,7 +26,7 @@
       "affiliation": "King's College London"
     }
   ],
-  "description": "<p>Aggregate data and analysis code for <em>Hardship maps under gas and electricity price crises</em>. The study compares local exposure under four gas and electricity price cases in England, France and the United States. The English analysis follows 15.9 million homes, including the effect of converting gas-heated houses to heat pumps in different orders and at different seasonal performance levels. The archive also includes detailed case studies of six English urban areas.</p><p>The release reproduces the six main figures, main Table 1, eight supplementary figures and twenty supplementary tables. The <a href=\"https://github.com/DanialBai/FPaR/blob/v2026-12-04/RIGHTS.md\">rights and reuse statement</a> covers the authors’ material and third-party data.</p>",
+  "description": "<p>Aggregate data and analysis code for <em>Hidden heating hardship in energy price crises</em>. The study compares local exposure under four gas and electricity price cases in England, France and the United States. The retail price comparison uses Eurostat household energy prices and US Energy Information Administration state data. The English analysis follows 15.9 million homes, including the effect of converting gas-heated houses to heat pumps in different orders and at different seasonal performance levels. The archive also includes detailed case studies of six English urban areas.</p><p>The release reproduces the six main figures, main Table 1, nine supplementary figures and twenty supplementary tables. The <a href=\"https://github.com/DanialBai/FPaR/blob/v2026-12-05/RIGHTS.md\">rights and reuse statement</a> covers the authors’ material and third-party data.</p>",
   "keywords": [
     "fuel poverty",
     "energy burden",

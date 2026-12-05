@@ -1,4 +1,4 @@
-"""Draw Figure 5 from the three countries' system tables and the Figure 1 price cases."""
+"""Draw Figure 5 from the three countries' system tables, the Figure 1 price cases and household prices abroad."""
 import argparse
 import json
 from pathlib import Path
@@ -26,6 +26,33 @@ COUNTRIES = (
 GAS_HEAT, ELEC_HEAT = "#344C59", "#087D68"
 CASE_COLOUR = "#607883"
 RATIO_TICKS = [.25, .5, 1, 2, 4]
+# Household prices abroad: one row of panel b for each group of jurisdictions and period.
+# European Union countries share the colour of the English price cases and United States
+# states the colour of the United States; Supplementary Fig. 9 imports the same styles.
+ABROAD_STYLES = {"Eurostat": (CASE_COLOUR, "o", 3.5), "EIA": ("#126DA0", "s", 3.1)}
+ABROAD_ROWS = (
+    ("EU, second half of 2022", "Eurostat", "peak"),
+    ("EU, first half of 2026", "Eurostat", "latest"),
+    ("United States, 2022", "EIA", "peak"),
+    ("United States, 2025–26", "EIA", "latest"),
+)
+ROW_HEIGHT = 11
+# Height added to the canvas by the rows of household prices abroad, in points.
+ABROAD = 17 + ROW_HEIGHT * len(ABROAD_ROWS)
+
+
+def abroad_moves(retail):
+    """Relative price moves of EU countries (typical electricity band) and US states, by row."""
+    table = pd.read_csv(retail / "retail_relative_price_moves.csv")
+    eu = table.source.eq("Eurostat") & table.elec_band.eq("typical") & table.eu27
+    table = table[eu | table.source.eq("EIA")]
+    moves = {}
+    for label, source, period in ABROAD_ROWS:
+        values = table.loc[table.source.eq(source) & table.period.eq(period), "relative_move"]
+        if values.empty or not np.isfinite(values).all() or (values <= 0).any():
+            raise ValueError(f"No valid relative price moves for {label}.")
+        moves[label] = np.sort(values.to_numpy())
+    return moves
 
 
 def read_json(path):
@@ -56,8 +83,9 @@ def rule_panel(fig, systems):
     cols = [col for stress, _ in stresses for col in ("rule_" + stress, stress)]
     largest = max(table[cols].max().max() for table in systems.values()) * 100
     limit = 5 * np.ceil((largest + .6) / 5)
-    for (stress, label), top in zip(stresses, (43, 134)):
-        ax = axes_at(fig, 37, top, 131, 75)
+    plot_height = 75 + ABROAD // 2
+    for (stress, label), top in zip(stresses, (43, 134 + ABROAD // 2)):
+        ax = axes_at(fig, 37, top, 131, plot_height)
         ax.set(xlim=(0, limit), ylim=(0, limit), xticks=np.arange(0, limit + 1, 20),
                yticks=np.arange(0, limit + 1, 20))
         open_axes(ax)
@@ -75,7 +103,7 @@ def rule_panel(fig, systems):
             ax.set_xlabel("Predicted turnover (%)", labelpad=3)
         else:
             ax.tick_params(axis="x", labelbottom=False)
-    text_at(fig, 8, 126, "Turnover from reranking neighbourhoods (%)", rotation=90,
+    text_at(fig, 8, 126 + ABROAD // 2, "Turnover from reranking neighbourhoods (%)", rotation=90,
             ha="center", fontsize=7.45)
 
 
@@ -103,7 +131,7 @@ def dated_moves(england, france, usa):
     }
 
 
-def price_panel(fig, curves, moves, cases, ranges):
+def price_panel(fig, curves, moves, cases, ranges, abroad):
     heading(fig, 180, 10, "b", "Turnover and relative fuel prices")
     appliance_colour = "#728088"
     handles = [
@@ -116,6 +144,10 @@ def price_panel(fig, curves, moves, cases, ranges):
     ax = axes_at(fig, left, 39, width, 103)
     rows = axes_at(fig, left, 159, width, 44)
     rows.sharex(ax)
+    # The rows of household prices abroad start below the English price cases.
+    block = 203
+    strip = axes_at(fig, left, block + 17, width, ROW_HEIGHT * len(ABROAD_ROWS))
+    strip.sharex(ax)
     ax.set_xscale("log", base=2)
     xmin = min(min(r[1] for r in ranges), min(c.rho.min() for c in curves.values()))
     xmax = max(max(r[2] for r in ranges), max(c.rho.max() for c in curves.values()))
@@ -161,8 +193,8 @@ def price_panel(fig, curves, moves, cases, ranges):
     rows.set_yticks([])
     rows.set_xticks(RATIO_TICKS, ["¼", "½", "1", "2", "4"])
     rows.minorticks_off()
-    rows.spines[["left", "top", "right"]].set_visible(False)
-    rows.tick_params(axis="x", length=2.5, width=.55, pad=3)
+    rows.spines[["left", "top", "right", "bottom"]].set_visible(False)
+    rows.tick_params(axis="x", bottom=False, labelbottom=False)
     rows.grid(axis="x", color=GRID, lw=.45)
     rows.axvline(1, lw=.7, color="#92A1A7", ls=(0, (2.5, 2)), zorder=1)
     for i, (label, lo, hi, states) in enumerate(ranges):
@@ -174,7 +206,32 @@ def price_panel(fig, curves, moves, cases, ranges):
             dated = state["dated"]
             rows.plot(state["relative_price_move"], i, ls="none", marker="o" if dated else "D",
                       mfc=CASE_COLOUR if dated else "white", mec=CASE_COLOUR, ms=4.2, mew=.8, zorder=3)
-    rows.set_xlabel("Electricity price multiple ÷ gas price multiple, since 2021", labelpad=3)
+
+    # Household prices abroad on the same axis: one point for each country or state.
+    text_at(fig, 180, block + 9, "Household prices abroad", fontsize=7.05, fontweight="bold")
+    handles = [Line2D([], [], marker=marker, color=colour, ms=size, mec="white", mew=.3, lw=0, label=label)
+               for (colour, marker, size), label in zip(ABROAD_STYLES.values(), ("EU country", "US state"))]
+    handles.append(Line2D([], [], marker="|", color=INK, ms=7, mew=1.1, lw=0, label="Median"))
+    key(fig, handles, 287, block + 9, spacing=1.6)
+    strip.set_ylim(len(ABROAD_ROWS) - .5, -.5)
+    strip.set_yticks([])
+    strip.spines[["left", "top", "right"]].set_visible(False)
+    strip.tick_params(axis="x", length=2.5, width=.55, pad=3)
+    strip.grid(axis="x", color=GRID, lw=.45)
+    strip.set_axisbelow(True)
+    strip.axvline(1, lw=.7, color="#92A1A7", ls=(0, (2.5, 2)), zorder=1)
+    jitter = np.random.default_rng(3)
+    for i, (label, source, _) in enumerate(ABROAD_ROWS):
+        values = abroad[label]
+        colour, marker, size = ABROAD_STYLES[source]
+        text_at(fig, 180, block + 17 + (i + .5) * ROW_HEIGHT, label, fontsize=6.75)
+        strip.plot(values, i + jitter.uniform(-.24, .24, len(values)), ls="none", marker=marker, ms=size,
+                   mfc=colour, mec="white", mew=.3, alpha=.8, zorder=3)
+        median = float(np.median(values))
+        strip.plot([median, median], [i - .4, i + .4], color=INK, lw=1.1, solid_capstyle="butt", zorder=4)
+        strip.text(2.1, i, f"{int((values < 1).sum())} of {len(values)} gas-led", va="center", ha="left",
+                   fontsize=6.6, color=MUTED)
+    strip.set_xlabel("Electricity price multiple ÷ gas price multiple, since 2021", labelpad=3)
 
 
 def burden_by_fuel(england, france, usa):
@@ -189,15 +246,15 @@ def burden_by_fuel(england, france, usa):
 
 
 def reach_panel(fig, burden):
-    heading(fig, 4, 242, "c", "Share at high burden by heating fuel (%)")
+    heading(fig, 4, 242 + ABROAD, "c", "Share at high burden by heating fuel (%)")
     key(fig, [Line2D([], [], marker="o", color=GAS_HEAT, ms=3.8, lw=0, label="Gas-heated"),
               Line2D([], [], marker="D", color=ELEC_HEAT, mfc="none", ms=5.5, mew=1,
-                     lw=0, label="Electrically heated")], 344, 242)
-    top, height, width = 262, 43, 130
+                     lw=0, label="Electrically heated")], 344, 242 + ABROAD)
+    top, height, width = 262 + ABROAD, 43, 130
     for i, label in enumerate(("Gas stress test", "Electricity stress test")):
         text_at(fig, 3.5, top + (i + .5) * height / 2, label, fontsize=6.8)
     for (country, _, _, _), left in zip(COUNTRIES, (71, 223, 375)):
-        text_at(fig, left + width / 2, 256, country, fontsize=7.85, fontweight="bold", ha="center")
+        text_at(fig, left + width / 2, 256 + ABROAD, country, fontsize=7.85, fontweight="bold", ha="center")
         ax = axes_at(fig, left, top, width, height)
         ax.set(xlim=(0, 100), ylim=(1.5, -.5), yticks=[], xticks=[0, 50, 100])
         open_axes(ax)
@@ -220,7 +277,7 @@ def reach_panel(fig, burden):
                             ha="center", va="bottom", fontsize=6.6, color=colour)
 
 
-def draw_figure(summaries, cases_dir, france_dir, us_dir, output):
+def draw_figure(summaries, cases_dir, france_dir, us_dir, retail_dir, output):
     england = pd.read_csv(summaries / "england_systems.csv")
     systems = {"England": england.loc[england.basis.eq("heating")],
                "France": pd.read_csv(france_dir / "france_systems.csv", dtype={"departement": str}),
@@ -237,12 +294,13 @@ def draw_figure(summaries, cases_dir, france_dir, us_dir, output):
     cases = read_json(cases_dir / "cases_results.json")
     surface = pd.read_csv(cases_dir / "price_surface_england.csv", index_col=0)
     with mpl.rc_context(STYLE):
-        fig = plt.figure(figsize=(520 / 72, 320 / 72))
+        fig = plt.figure(figsize=(520 / 72, (320 + ABROAD) / 72))
         rule_panel(fig, systems)
-        price_panel(fig, curves, dated_moves(eng, fra, usa), cases, english_case_ranges(cases, surface))
+        price_panel(fig, curves, dated_moves(eng, fra, usa), cases, english_case_ranges(cases, surface),
+                    abroad_moves(retail_dir))
         reach_panel(fig, burden_by_fuel(eng, fra, usa))
         output.mkdir(parents=True, exist_ok=True)
-        title = "Turnover and exposure under fuel price shocks in three countries"
+        title = "Turnover and exposure under fuel price shocks in three countries, with household prices abroad"
         fig.savefig(output / (STEM + ".pdf"), metadata={"Title": title})
         fig.savefig(output / (STEM + ".svg"), metadata={"Title": title})
         fig.savefig(output / (STEM + ".png"), dpi=300)
@@ -255,6 +313,7 @@ if __name__ == "__main__":
     parser.add_argument("--cases", type=Path, required=True)
     parser.add_argument("--france", type=Path, default=HERE.parent / "data/france/results")
     parser.add_argument("--us", type=Path, default=HERE.parent / "data/us/results")
+    parser.add_argument("--retail", type=Path, default=HERE.parent / "data/retail")
     parser.add_argument("--output", type=Path, default=HERE.parents[1] / "outputs/england")
     args = parser.parse_args()
-    draw_figure(args.summaries, args.cases, args.france, args.us, args.output)
+    draw_figure(args.summaries, args.cases, args.france, args.us, args.retail, args.output)

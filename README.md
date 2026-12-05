@@ -2,7 +2,7 @@
 
 ## Study overview
 
-**Hardship maps under gas and electricity price crises** compares England’s 2021–2022 and January–March 2027 gas-led price shocks with single-fuel stresses on the same 15.9 million homes. It tests how fuel prices change the ranking of neighbourhoods in 294 English authorities, 88 French départements and 677 US counties, and how the order and performance of heat-pump conversions change exposure. The public data and code reproduce the six main figures, main Table 1, eight supplementary figures and twenty supplementary tables. [Study data and reproduction instructions](england/)
+**Hidden heating hardship in energy price crises** compares England’s 2021–2022 and January–March 2027 gas-led price shocks with single-fuel stresses on the same 15.9 million homes. It tests how fuel prices change the ranking of neighbourhoods in 294 English authorities, 88 French départements and 677 US counties, and how the order and performance of heat-pump conversions change exposure. The price comparison uses Eurostat and US Energy Information Administration household prices from 2021 onward. The public data and code reproduce the six main figures, main Table 1, nine supplementary figures and twenty supplementary tables. [Study data and reproduction instructions](england/)
 
 ```bash
 python -m pip install -r england/requirements.txt
@@ -52,7 +52,7 @@ After reviewed changes to release files, run `python scripts/refresh_metadata.py
 
 ## Citation and rights
 
-Cite the archived data and code for version `2026-12-04` alongside the accompanying paper. [Version DOI 10.5281/zenodo.24838202](https://doi.org/10.5281/zenodo.24838202) · [Citation metadata](CITATION.cff)
+This release is version `2026-12-05`. Zenodo lists all versions of the archive. [FPaR on Zenodo](https://doi.org/10.5281/zenodo.24692672) · [Citation metadata](CITATION.cff)
 
 See [RIGHTS.md](RIGHTS.md) for author-created material and third-party rights. Git preserves the exact stored bytes to keep checksums stable across Windows and Unix checkouts.
 

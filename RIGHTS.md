@@ -11,3 +11,5 @@ Public statistical boundaries are derived from the ONS December 2021 LSOA BGC V5
 Provider access routes and dataset citations are listed in [docs/third_party_data.md](docs/third_party_data.md).
 
 The current study includes English authority outlines derived from the ONS boundaries above. The French aggregates draw on ADEME certificates, INSEE income and geography, and CRE tariffs. US aggregates draw on the Department of Energy’s LEAD Tool and Energy Information Administration residential prices. These providers’ source pages give their access and attribution terms. [Study data sources](england/README.md#data-sources)
+
+The retail price inputs are published statistics from Eurostat and the U.S. Energy Information Administration. The derived table uses these sources to compare electricity and gas price changes since 2021. Cite the original providers when reusing their series. [Source files and attribution](england/data/retail/README.md) · [Eurostat reuse notice](https://ec.europa.eu/eurostat/help/copyright-notice) · [EIA reuse notice](https://www.eia.gov/about/copyrights_reuse.php)

@@ -1,0 +1,178 @@
+{
+ "EU27_peak": {
+  "n": 24,
+  "gas_led": 24,
+  "electricity_led": 0,
+  "median": 0.634,
+  "q25": 0.54,
+  "q75": 0.782,
+  "min": [
+   "BG",
+   0.351
+  ],
+  "max": [
+   "HR",
+   0.952
+  ]
+ },
+ "EU27_peak_gas_heating_10pct": {
+  "n": 19,
+  "gas_led": 19,
+  "electricity_led": 0,
+  "median": 0.633,
+  "q25": 0.529,
+  "q75": 0.821,
+  "min": [
+   "LT",
+   0.39
+  ],
+  "max": [
+   "HR",
+   0.952
+  ]
+ },
+ "EU27_peak_high_band": {
+  "n": 24,
+  "gas_led": 22,
+  "electricity_led": 2,
+  "median": 0.704,
+  "q25": 0.582,
+  "q75": 0.743,
+  "min": [
+   "LT",
+   0.335
+  ],
+  "max": [
+   "DK",
+   1.134
+  ]
+ },
+ "EU27_after": {
+  "n": 24,
+  "gas_led": 21,
+  "electricity_led": 3,
+  "median": 0.668,
+  "q25": 0.534,
+  "q75": 0.819,
+  "min": [
+   "LT",
+   0.316
+  ],
+  "max": [
+   "NL",
+   1.432
+  ]
+ },
+ "EU27_after_gas_heating_10pct": {
+  "n": 19,
+  "gas_led": 16,
+  "electricity_led": 3,
+  "median": 0.68,
+  "q25": 0.577,
+  "q75": 0.845,
+  "min": [
+   "LT",
+   0.316
+  ],
+  "max": [
+   "NL",
+   1.432
+  ]
+ },
+ "EU27_after_high_band": {
+  "n": 24,
+  "gas_led": 19,
+  "electricity_led": 5,
+  "median": 0.702,
+  "q25": 0.555,
+  "q75": 0.868,
+  "min": [
+   "LT",
+   0.329
+  ],
+  "max": [
+   "NL",
+   1.369
+  ]
+ },
+ "EU27_latest": {
+  "n": 23,
+  "gas_led": 20,
+  "electricity_led": 3,
+  "median": 0.794,
+  "q25": 0.699,
+  "q75": 0.947,
+  "min": [
+   "LU",
+   0.519
+  ],
+  "max": [
+   "NL",
+   1.176
+  ]
+ },
+ "EU27_latest_gas_heating_10pct": {
+  "n": 18,
+  "gas_led": 15,
+  "electricity_led": 3,
+  "median": 0.803,
+  "q25": 0.717,
+  "q75": 0.975,
+  "min": [
+   "LU",
+   0.519
+  ],
+  "max": [
+   "NL",
+   1.176
+  ]
+ },
+ "EU27_latest_high_band": {
+  "n": 23,
+  "gas_led": 19,
+  "electricity_led": 4,
+  "median": 0.831,
+  "q25": 0.698,
+  "q75": 0.912,
+  "min": [
+   "LV",
+   0.555
+  ],
+  "max": [
+   "HU",
+   1.313
+  ]
+ },
+ "US_peak": {
+  "n": 51,
+  "gas_led": 46,
+  "electricity_led": 5,
+  "median": 0.921,
+  "q25": 0.842,
+  "q75": 0.955,
+  "min": [
+   "WY",
+   0.738
+  ],
+  "max": [
+   "ME",
+   1.053
+  ]
+ },
+ "US_latest": {
+  "n": 46,
+  "gas_led": 21,
+  "electricity_led": 25,
+  "median": 1.005,
+  "q25": 0.922,
+  "q75": 1.062,
+  "min": [
+   "AR",
+   0.662
+  ],
+  "max": [
+   "DC",
+   1.538
+  ]
+ }
+}
