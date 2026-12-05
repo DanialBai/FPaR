@@ -3,7 +3,7 @@ message: "Cite the accompanying study and identify the Git commit used for the a
 type: software
 title: "FPaR: data and code for household fuel price risk in England, France and the United States"
 version: "2026-12-05"
-doi: "10.5281/zenodo.24692672"
+doi: "10.5281/zenodo.24869879"
 date-released: "2026-12-05"
 url: "https://github.com/DanialBai/FPaR"
 repository-code: "https://github.com/DanialBai/FPaR"
